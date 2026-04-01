@@ -1,0 +1,190 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "54c040bc-620f-4f80-a658-65c52643aae0": {
+      "type": "module-mini-banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/Blog_Header_BG_2x_e3af6392-b914-4e98-9a93-58d0ee016102.png",
+        "bg_image_mobile": "shopify://shop_images/Blog_Header_BG_2x_4174dee2-4bcf-40bc-b956-bb50a9a06748.png",
+        "h_color": "#373737",
+        "b_color": "",
+        "heading": "From Our Digest",
+        "subheading": ""
+      }
+    },
+    "8b4a7e4f-1d1c-4d6e-8847-bd93cd8c6d89": {
+      "type": "module-page-navigation",
+      "disabled": true,
+      "settings": {
+        "bg_color": "#f4f7c3"
+      }
+    },
+    "01557f8a-49d0-42cd-b4f2-f7fb66bf3862": {
+      "type": "module-blog-slider",
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Uniquely crafted,  ",
+        "heading_without_background_color": "just for you",
+        "header_text_background_color": "",
+        "header_text_with_background_color": "",
+        "blog_subheading": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'",
+        "blog_category": "health-nutrition",
+        "blog_count": 6,
+        "blog_default": "shopify://shop_images/Image.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#ede3d8",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    },
+    "630350d7-f74a-462a-b5ba-38472f17b397": {
+      "type": "module-blog-slider",
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Uniquely crafted,  ",
+        "heading_without_background_color": "just for you",
+        "header_text_background_color": "",
+        "header_text_with_background_color": "",
+        "blog_subheading": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'",
+        "blog_category": "ingredients",
+        "blog_count": 3,
+        "blog_default": "shopify://shop_images/Image-1.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#ede3d8",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#c2e1c2"
+      }
+    },
+    "c940fda8-644b-489d-84d7-ee9340d51afb": {
+      "type": "module-blog-slider",
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Uniquely crafted,  ",
+        "heading_without_background_color": "just for you",
+        "header_text_background_color": "",
+        "header_text_with_background_color": "",
+        "blog_subheading": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'",
+        "blog_category": "research",
+        "blog_count": 3,
+        "blog_default": "shopify://shop_images/Image-2.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#ede3d8",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#fac5af"
+      }
+    },
+    "bcbefc4f-23b9-4109-a9b3-c3a545495f31": {
+      "type": "module-blog-slider",
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Uniquely crafted,  ",
+        "heading_without_background_color": "just for you",
+        "header_text_background_color": "",
+        "header_text_with_background_color": "",
+        "blog_subheading": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'",
+        "blog_category": "videos",
+        "blog_count": 3,
+        "blog_default": "shopify://shop_images/Image-3.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#ede3d8",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#e1dfa3"
+      }
+    },
+    "f85eaa22-6fd1-456e-b355-d86002df8d66": {
+      "type": "blog-slider-full-width",
+      "settings": {
+        "section_id": "health_nutrition",
+        "blog_heading": "All Posts",
+        "blog_subheading": "",
+        "heading_text_alignment": "flex-start",
+        "blog_category": "health-nutrition",
+        "blog_default": "shopify://shop_images/Image.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#f9fae5",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    },
+    "0c143083-3080-43c9-8743-1ab2f5d34d54": {
+      "type": "blog-slider-full-width",
+      "disabled": true,
+      "settings": {
+        "section_id": "ingredients",
+        "image_icon": "shopify://shop_images/Ingredient.svg",
+        "blog_heading": "Ingredients",
+        "blog_subheading": "",
+        "heading_text_alignment": "flex-start",
+        "blog_category": "ingredients",
+        "blog_default": "shopify://shop_images/Image-1.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#f9fae5",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    },
+    "4103254e-d76a-4566-82f1-ac4734c8674a": {
+      "type": "blog-slider-full-width",
+      "disabled": true,
+      "settings": {
+        "section_id": "research",
+        "image_icon": "shopify://shop_images/Research.svg",
+        "blog_heading": "Research",
+        "blog_subheading": "",
+        "heading_text_alignment": "flex-start",
+        "blog_category": "research",
+        "blog_default": "shopify://shop_images/Image-2.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#f9fae5",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    },
+    "81bc487c-0458-41fb-87a5-16849acdb3fd": {
+      "type": "blog-slider-full-width",
+      "disabled": true,
+      "settings": {
+        "section_id": "videos",
+        "image_icon": "shopify://shop_images/Videos.svg",
+        "blog_heading": "Videos",
+        "blog_subheading": "",
+        "heading_text_alignment": "flex-start",
+        "blog_category": "videos",
+        "blog_default": "shopify://shop_images/Image-3.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#f9fae5",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "54c040bc-620f-4f80-a658-65c52643aae0",
+    "8b4a7e4f-1d1c-4d6e-8847-bd93cd8c6d89",
+    "01557f8a-49d0-42cd-b4f2-f7fb66bf3862",
+    "630350d7-f74a-462a-b5ba-38472f17b397",
+    "c940fda8-644b-489d-84d7-ee9340d51afb",
+    "bcbefc4f-23b9-4109-a9b3-c3a545495f31",
+    "f85eaa22-6fd1-456e-b355-d86002df8d66",
+    "0c143083-3080-43c9-8743-1ab2f5d34d54",
+    "4103254e-d76a-4566-82f1-ac4734c8674a",
+    "81bc487c-0458-41fb-87a5-16849acdb3fd"
+  ]
+}

@@ -1,0 +1,185 @@
+{{ 'module-experts.css' | asset_url | stylesheet_tag }}
+{% liquid
+  assign heading = section.settings.heading
+  assign subheading = section.settings.subheading
+  assign h_color = section.settings.h_color
+  assign s_color = section.settings.s_color
+%}
+ 
+<section class="experts" id="our_experts"> 
+    <div class="experts_wrapper container max_section_width">
+        <h2 class="experts_heading text-xxxl remove-spacing" style="color: {{ h_color }}">{{ heading }}</h2>
+        {%- if subheading != blank -%}
+        <p class="experts_sub remove-spacing text-lg" style="color: {{ s_color }}">{{ subheading }}</p>
+        {%- endif -%}
+        <div class="shop-products show_mobile">
+          {% for block in section.blocks %}
+            {%liquid
+              assign icon = block.settings.icon
+              assign name = block.settings.name
+            %}
+              <img class="experts_img_tab" src="{{ icon | image_url }}" onclick="openExpert(event, '{{ name }}')" />
+          {% endfor %}
+        </div>
+        <div class="experts_grid show_mobile">
+            {%- for block in section.blocks -%}
+                {% assign icon = block.settings.icon %}
+                {% assign name = block.settings.name %}
+                {% assign position = block.settings.position %}
+                {% assign r_image = block.settings.r_image %}
+                {% assign t_color = block.settings.t_color %}
+                <div class="experts_grid_column-mobile" id="{{ name }}" >
+                    <div class="experts_text">
+                        <img class="experts_img" src="{{ icon | image_url }}" />
+                        <div class="experts_text_rev">
+                            <p class="experts_name remove-spacing text-lg" style="color: {{ t_color }}">{{ name }}</p>
+                            <p class="experts_pos remove-spacing text-md-2" style="color: {{ t_color }}">{{ position }}</p>
+                        </div>
+                    </div>
+                    <div class="experts_image">
+                        <img class="experts_img" src="{{ r_image | image_url }}" />
+                    </div>
+                </div>
+            {%- endfor -%}
+        </div>
+        <div class="experts_grid show_desktop">
+          {%- for block in section.blocks -%}
+              {% assign icon = block.settings.icon %}
+              {% assign name = block.settings.name %}
+              {% assign position = block.settings.position %}
+              {% assign r_image = block.settings.r_image %}
+              {% assign t_color = block.settings.t_color %}
+              <div class="experts_grid_column" >
+                  <div class="experts_text">
+                      <img class="experts_img" src="{{ icon | image_url }}" />
+                      <div class="experts_text_rev">
+                          <p class="experts_name remove-spacing text-lg" style="color: {{ t_color }}">{{ name }}</p>
+                          <p class="experts_pos remove-spacing text-md-2" style="color: {{ t_color }}">{{ position }}</p>
+                      </div>
+                  </div>
+                  <div class="experts_image">
+                      <img class="experts_img" src="{{ r_image | image_url }}" />
+                  </div>
+              </div>
+          {%- endfor -%}
+      </div>
+    </div>
+</section>
+
+<script>
+  function hideAllExceptFirst() {
+    var expertItems = document.getElementsByClassName("experts_grid_column-mobile");
+    for (var i = 1; i < expertItems.length; i++) {
+      expertItems[i].style.display = "none";
+    }
+  
+    // Add the "active-product" class to the first item
+    var expertButton = document.getElementsByClassName("experts_img_tab");
+    expertButton[0].style.display = "block";
+    expertButton[0].classList.add("active-expert");
+}
+
+window.onload = hideAllExceptFirst;
+
+function openExpert(evt, expertName) {
+    var i, x, tablinks;
+    x = document.getElementsByClassName("experts_grid_column-mobile");
+    for (i = 0; i < x.length; i++) {
+      x[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("experts_img_tab");
+    for (i = 0; i < x.length; i++) {
+      tablinks[i].className = tablinks[i].className.replace("active-expert", "");
+    }
+    document.getElementById(expertName).style.display = "block";
+    evt.currentTarget.classList.add("active-expert");
+}
+</script>
+
+<style>
+    .experts {
+        background: url('{{ section.settings.section_bg | image_url }}');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+</style>
+
+{% schema %}
+    {
+    "name": "Our Experts",
+    "class": "experts",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "section_bg",
+            "label": "Background Image"
+            },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Developed by nutritional experts and doctors"
+      },
+      {
+        "type": "text",
+        "id": "subheading",
+        "label": "Sub Heading"
+      },
+      {
+        "type": "color",
+        "id": "h_color",
+        "label": "Heading Color",
+        "default": "#131313"
+    },
+    {
+        "type": "color",
+        "id": "s_color",
+        "label": "Sub heading Color",
+        "default": "#0d0e13"
+    }
+    ],
+    "max_blocks": 3,
+    "blocks": [
+      {
+        "name": "Our Story",
+        "type": "our_story",
+        "settings": [
+            {
+            "type": "image_picker",
+            "id": "icon",
+            "label": "Icon"
+            },
+          {
+            "type": "text",
+            "id": "name",
+            "label": "Name",
+            "default": "Dr. Smith"
+          },
+          {
+            "type": "text",
+            "id": "position",
+            "label": "Position",
+            "default": "Pain Management Specialist, M.D."
+          },
+          {
+            "type": "image_picker",
+            "id": "r_image",
+            "label": "Image"
+            },
+            {
+                "type": "color",
+                "id": "t_color",
+                "label": "Text Color",
+                "default": "#0d0e13"
+            }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Our Experts"
+      }
+    ]
+  }  
+  {% endschema %}

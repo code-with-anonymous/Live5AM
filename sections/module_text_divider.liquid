@@ -1,0 +1,71 @@
+{% liquid
+    assign icon = section.settings.icon
+    assign heading = section.settings.heading
+    assign subheading = section.settings.subheading
+    assign h_color = section.settings.h_color
+    assign s_color = section.settings.s_color
+    assign back_color = section.settings.back_color
+%}
+{{ 'module_text_divider.css' | asset_url | stylesheet_tag }}
+
+<section class="text_divider" id="{{ section.id }}" style="background-color:{{ back_color }} "> 
+    <div class="text_divider_wrapper container max_section_width">
+        <div class="divider_column">
+            <img class="divider_img" src="{{ icon | image_url }}" />
+            <div class="column_text">
+                <h2 class="divider_heading text-xxxl remove-spacing">{{ heading }}</h2>
+                <p class="divider_sub remove-spacing text-lg">{{ subheading }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Module Text Divider",
+    "class": "module_text_divider",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "icon",
+            "label": "Icon Image"
+        },
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Fuel Your Ambition, Nourish Your Life."
+        },
+        {
+            "type": "text",
+            "id": "subheading",
+            "label": "Sub Heading",
+            "default": "Discover personalized nutrition for high achievers."
+        },
+        {
+            "type": "color",
+            "id": "h_color",
+            "label": "Heading Color",
+            "default": "#131313"
+        },
+        {
+            "type": "color",
+            "id": "s_color",
+            "label": "Sub Heading Color",
+            "default": "#0d0e13"
+        },
+        {
+            "type": "color",
+            "id": "back_color",
+            "label": "Background Color",
+            "default": "#d8e7ed"
+        }
+    ],
+    "presets": [
+      {
+        "name": "Module Text Divider",
+        "category": "banner"
+      }
+    ]
+  }
+{% endschema %}

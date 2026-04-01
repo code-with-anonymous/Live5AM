@@ -1,0 +1,101 @@
+{{ 'module-usp.css' | asset_url | stylesheet_tag }}
+{%liquid
+    assign bg_image = section.settings.bg_image
+    assign h_color = section.settings.h_color
+    assign b_color = section.settings.b_color
+    assign heading = section.settings.heading
+    assign m_image = section.settings.m_image
+%}
+
+<section class="module_usp" id="USP" style="background: {{ b_color }}">  
+    <div class="module_usp_container" style="background: url({{ bg_image| image_url }})">
+    <div class="module_usp_wrapper container max_section_width">
+        <div class="module_usp_col1" >
+        <h2 class="module_usp_heading text-xxxl remove-spacing" style="color: {{ h_color }}">{{ heading }}</h2>
+        <img class="module_usp_image show_mobile" src="{{ m_image | image_url }}" />
+        <div class="module_usp_content">
+            {%- for block in section.blocks -%}
+                {% assign usp_heading = block.settings.usp_heading %}
+                {% assign usp_description = block.settings.usp_description %}
+                {% assign uh_color = block.settings.uh_color %}
+                {% assign ud_color = block.settings.ud_color %}
+                <div class="module_usp_text">
+                            <p class="module_usp_head remove-spacing " style="color: {{ uh_color }}">{{ usp_heading }}</p>
+                            <p class="module_usp_desc remove-spacing text-md-2" style="color: {{ ud_color }}">{{ usp_description }}</p>
+                </div>
+            {%- endfor -%}
+        </div>
+         </div>  
+    </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Module Product USP",
+    "class": "module",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "bg_image",
+            "label": "Background Image"
+        },
+        {
+            "type": "image_picker",
+            "id": "m_image",
+            "label": "Mobile Image"
+        },
+        {
+            "type": "textarea",
+            "id": "heading",
+            "label": "Heading",
+            "default": "We know you have a lot of choices when it comes to supplements. <b>Here’s how we’re different.</b>"
+        }, {
+            "type": "color",
+            "id": "h_color",
+            "label": "Heading Color",
+            "default": "#131313"
+        }, {
+            "type": "color",
+            "id": "b_color",
+            "label": "Background Color",
+            "default": "#d8edd8"
+        }
+    ],
+    "max_blocks": 4,
+    "blocks": [
+      {
+        "type": "USP",
+        "name": "USP",
+        "settings": [
+          {
+            "type": "text",
+            "id": "usp_heading",
+            "label": "USP Heading",
+            "default": "Better Sourcing"
+          }, {
+            "type": "textarea",
+            "id": "usp_description",
+            "label": "USP Description",
+            "default": "We scour the globe for the most effective ingredients, both natural and lab-grown. Bonus: they’re in forms that your body can actually use."
+          }, {
+            "type": "color",
+            "id": "uh_color",
+            "label": "USP Heading Color",
+            "default": "#0d0e13"
+        }, {
+            "type": "color",
+            "id": "ud_color",
+            "label": "USP Description Color",
+            "default": "#373737"
+        }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Module Product USP",
+        "category": "banner"
+      }
+    ]
+  }
+{% endschema %}

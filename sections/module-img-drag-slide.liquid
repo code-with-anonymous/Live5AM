@@ -1,0 +1,606 @@
+<style>
+  .drag-slider__slide .slick-dots li.slick-active button:before {
+    width: 35px;
+    content: "";
+    background: #F26522;
+    height: 5px;
+    border-radius: 50px;
+    opacity: 1;
+}
+.drag-slider__slide .slick-dots li button:before {
+    content: "";
+    background: #F26522;
+    height: 5px;
+    border-radius: 50px;
+    width: 15px;
+}
+.drag-slider__slide ul.slick-dots {
+    display: flex!important;
+    justify-content: center;
+    gap: 0px;
+    align-items: center;
+}
+.drag-slider__slide .slick-dots li {
+    width: 15px;
+}
+.drag-slider__slide .slick-dots li button {
+    width: 15px!important;
+}
+
+.drag-slider__slide li.slick-active {
+    width: 35px;
+}
+    .cd-image-container {
+        position: relative;
+        width: 100%;
+        {% comment %} max-width: 768px; {% endcomment %}
+        margin: 0em auto;
+      }
+      .cd-image-container img {
+        display: block;
+        width: 100%;
+      }
+      
+      .cd-image-label {
+        position: absolute;
+        font-weight: 500;
+        letter-spacing: 1px;
+        top: 0;
+        right: 0;
+        color: #ffffff;
+        padding: 1em;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        opacity: 0;
+        -webkit-transform: translateY(20px);
+        -moz-transform: translateY(20px);
+        -ms-transform: translateY(20px);
+        -o-transform: translateY(20px);
+        transform: translateY(20px);
+        -webkit-transition: -webkit-transform 0.3s 0.7s, opacity 0.3s 0.7s;
+        -moz-transition: -moz-transform 0.3s 0.7s, opacity 0.3s 0.7s;
+        transition: transform 0.3s 0.7s, opacity 0.3s 0.7s;
+      }
+      .cd-image-label.is-hidden {
+        visibility: hidden;
+      }
+      .is-visible .cd-image-label {
+        opacity: 1;
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+        transform: translateY(0);
+      }
+      
+      .cd-resize-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        overflow: hidden;
+        /* Force Hardware Acceleration in WebKit */
+        -webkit-transform: translateZ(0);
+        -moz-transform: translateZ(0);
+        -ms-transform: translateZ(0);
+        -o-transform: translateZ(0);
+        transform: translateZ(0);
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+      .cd-resize-img img {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: block;
+        height: 100%;
+        width: auto;
+        max-width: none;
+      }
+      .cd-resize-img .cd-image-label {
+        right: auto;
+        left: 0;
+        position: relative;
+      }
+      .is-visible .cd-resize-img {
+        width: 50%;
+        /* bounce in animation of the modified image */
+        -webkit-animation: cd-bounce-in 0.7s;
+        -moz-animation: cd-bounce-in 0.7s;
+        animation: cd-bounce-in 0.7s;
+      }
+      
+      @-webkit-keyframes cd-bounce-in {
+        0% {
+          width: 0;
+        }
+        60% {
+          width: 55%;
+        }
+        100% {
+          width: 50%;
+        }
+      }
+      @-moz-keyframes cd-bounce-in {
+        0% {
+          width: 0;
+        }
+        60% {
+          width: 55%;
+        }
+        100% {
+          width: 50%;
+        }
+      }
+      @keyframes cd-bounce-in {
+        0% {
+          width: 0;
+        }
+        60% {
+          width: 55%;
+        }
+        100% {
+          width: 50%;
+        }
+      }
+      .is-visible .cd-resize-img::before {
+        content: "";
+        position: absolute;
+        top: 21.5%;
+        right: 0;
+        width: 1px;
+        height: 70%; 
+        margin: auto;
+        background-color: #373737; 
+        z-index: 1;
+    }
+      .cd-handle {
+        position: absolute;
+        height: 44px;
+        width: 44px;
+        /* center the element */
+        left: 50%;
+        top: 55%;
+        margin-left: -22px;
+        margin-top: -22px;
+        border-radius: 50%;
+        background:url("https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Slider.svg?v=1697781132") no-repeat center center;
+        cursor: move;
+        {% comment %} box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.2), 0 0 10px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.3); {% endcomment %}
+        opacity: 0;
+        -webkit-transform: translate3d(0, 0, 0) scale(0);
+        -moz-transform: translate3d(0, 0, 0) scale(0);
+        -ms-transform: translate3d(0, 0, 0) scale(0);
+        -o-transform: translate3d(0, 0, 0) scale(0);
+        transform: translate3d(0, 0, 0) scale(0);
+      }
+      .cd-handle.draggable {
+        /* change background color when element is active */
+        background-color: #445b7c;
+      }
+      .is-visible .cd-handle {
+        opacity: 1;
+        -webkit-transform: translate3d(0, 0, 0) scale(1);
+        -moz-transform: translate3d(0, 0, 0) scale(1);
+        -ms-transform: translate3d(0, 0, 0) scale(1);
+        -o-transform: translate3d(0, 0, 0) scale(1);
+        transform: translate3d(0, 0, 0) scale(1);
+        -webkit-transition: -webkit-transform 0.3s 0.7s, opacity 0s 0.7s;
+        -moz-transition: -moz-transform 0.3s 0.7s, opacity 0s 0.7s;
+        transition: transform 0.3s 0.7s, opacity 0s 0.7s;
+      }
+      #module-drag-slider-{{ section.id }} .title-with-bg-drag {
+        background-color: {{ section.settings.heading_bcolor }}
+        ;
+        border-radius: 25px;
+        padding: 0 10px 0 10px;
+      }
+</style>
+
+{%liquid
+  assign bg_image = section.settings.bg_image
+  assign bg_color = section.settings.bg_color
+  assign heading = section.settings.heading
+  assign heading_bcolor = section.settings.heading_bcolor
+  assign n_heading = section.settings.n_heading
+  assign desciption = section.settings.desciption
+%}
+
+<div id="module-drag-slider-{{ section.id }}" class="module-drag-slider">
+  <div class="drag-slider__wrapper">
+    <div class="drag-slider__container container">
+      <h1 class="drag-slider__heading">
+        <span class="flex justify-center">
+          <p class="m-0 text-xxxl font-bold">{{ heading }}
+          </p>
+          &nbsp;
+          <p class="title-with-bg-drag m-0 text-xxxl font-bold">{{ n_heading }}
+          </p>
+        </span>
+      </h1>
+      <p class="drag-slider__description">{{ desciption }}</p>
+      
+      <div class="drag-slider__slide">
+        {% for block in section.blocks %}
+          {%liquid
+            assign comparison_image_brand = block.settings.comparison_image_brand
+            assign comparison_image_brand-mobile = block.settings.comparison_image_brand-mobile
+            assign brand_logo = block.settings.brand_logo
+            assign brand_description1 = block.settings.brand_description1
+            assign brand_description2 = block.settings.brand_description2
+            assign brand_description3 = block.settings.brand_description3
+            assign comparison_image_other = block.settings.comparison_image_other
+            assign comparison_image_other-mobile = block.settings.comparison_image_other-mobile
+            assign other_heading = block.settings.other_heading
+            assign other_description1 = block.settings.other_description1
+            assign other_description2 = block.settings.other_description2
+            assign other_description3 = block.settings.other_description3
+            assign other_description4 = block.settings.other_description4
+            assign other_description5 = block.settings.other_description5
+          %}
+          <div class="drag-slider__slide-item cd-image-container">
+            <div class="drag-slider__brand-item">
+              <div class="drag-slider__brand-image desktop-image">
+                <img src="{{ comparison_image_other | image_url }}">
+              </div>
+              {% comment %} <div class="drag-slider__brand-image mobile-image">
+                <img src="{{ comparison_image_other-mobile | image_url }}">
+              </div> {% endcomment %}
+             <div class="cd-image-label drag-slider__other-contents" data-type="original">
+                {% comment %} <p class="drag-slider__other-heading">{{ other_heading }}</p>
+                <p class="drag-slider__other-desc">{{ other_description1 }}</p>
+                <p class="drag-slider__other-desc">{{ other_description2 }}</p>
+                <p class="drag-slider__other-desc">{{ other_description3 }}</p>
+                <p class="drag-slider__other-desc">{{ other_description4 }}</p>
+                <p class="drag-slider__other-desc">{{ other_description5 }}</p> {% endcomment %}
+              </div>
+            </div>
+            <div class="drag-slider__other-item cd-resize-img">
+              <div class="drag-slider__other-image desktop-image">
+                <img src="{{ comparison_image_brand | image_url }}">
+              </div>
+              {% comment %} <div class="drag-slider__other-image mobile-image">
+                <img src="{{ comparison_image_brand-mobile | image_url }}" class="desktop-image">
+              </div> {% endcomment %}
+               <div class="cd-image-label drag-slider__brand-contents" data-type="modified">
+                {% comment %} <img src="{{ brand_logo | image_url }}">
+                
+                <p class="drag-slider__brand-desc">{{ brand_description1 }}</p>
+                <p class="drag-slider__brand-desc">{{ brand_description2 }}</p>
+                <p class="drag-slider__brand-desc">{{ brand_description3 }}</p>
+                <p class="drag-slider__brand-desc">{{ brand_description2 }}</p> {% endcomment %}
+              </div> 
+            </div>
+            <span class="cd-handle"></span>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  #module-drag-slider-{{ section.id }} .drag-slider__wrapper {
+    background-image: url('{{ bg_image | image_url }}');
+    background-color: {{ bg_color }};
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+  }
+  .drag-slider__container {
+    max-width: 1280px;
+    padding: 80px 0 50px 0;
+  }
+  .drag-slider__heading, .drag-slider__description, .drag-slider__brand-desc {
+    margin: 0;
+  }
+  .drag-slider__slide {
+    margin-top: -100px;
+  }
+  .drag-slider__brand-contents, .drag-slider__other-contents {
+    top: 100px;
+    height: calc(100% - 100px);
+    padding: 0;
+    display: none;
+  }
+  .drag-slider__brand-contents img {
+    width: 100%;
+    height: 76px;
+    position: unset;
+    margin-top: 40px;
+  }
+  .drag-slider__brand-desc {
+    font-size: 20px;
+    line-height: 28px;
+    background: #00aeef;
+    padding: 10px 20px;
+    border-radius: 25px;
+    position: absolute;
+  }
+  .drag-slider__brand-desc:nth-child(2) {
+    top: 30%;
+  }
+  .drag-slider__brand-desc:nth-child(3) {
+    top: 45%;
+  }
+  .drag-slider__brand-desc:nth-child(4) {
+    top: 60%;
+  }
+  .drag-slider__brand-desc:nth-child(5) {
+    position: unset!important;
+    visibility: hidden;
+  }
+  .drag-slider__brand-desc:nth-child(2):after, .drag-slider__brand-desc:nth-child(3):after, .drag-slider__brand-desc:nth-child(4):after {
+    content: '';
+    width: 500px;
+    height: 3px;
+    background: #00aeef;
+    position: absolute;
+    top: 50%;
+    left: 60px;
+    z-index: -1;
+  }
+  .drag-slider__other-desc {
+    font-size: 18px;
+    line-height: 20px;
+    text-align: center;
+    color: #0d0e13;
+    margin: 30px 0 40px;
+}
+.drag-slider__other-heading {
+    margin-top: 40px;
+    font-size: 20px;
+    line-height: 28px;
+    color: #979797;
+    text-align: center;
+}
+.drag-slider__heading {
+    text-align: center;
+    font-size: 30px;
+    line-height: 34px;
+    letter-spacing: 0.3px;
+    font-weight: 700;
+}
+.drag-slider__description {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    letter-spacing: 0.4px;
+    margin-top: 10px;
+}
+.drag-slider__slide .slick-prev {
+    left: 0;
+    z-index: 9;
+}
+.drag-slider__slide .slick-next {
+    right: 0;
+    z-index: 9;
+}
+.drag-slider__slide .slick-prev:before, .drag-slider__slide .slick-next:before {
+  color: #979797!important;
+  font-size: 28px;
+  font-family: unset!important;
+  background: #979797;
+  border-radius: 50%;
+  line-height: 28px;
+  padding: 14px;
+  color: #FFFFFF!important;
+  opacity: 0.5;
+}
+.mobile-image {
+  display: none;
+}
+@media (max-width: 768px) {
+  .is-visible .cd-resize-img::before {
+    top: 20%;
+    height: 75%; 
+}
+  .cd-handle { 
+    top: 60%;
+  }
+  .drag-slider__description {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.28px;
+    width: 75%;
+    margin: 10px auto;
+}
+  .drag-slider__container {
+    padding:50px 0;
+  }
+    .drag-slider__other-desc, .drag-slider__brand-desc {
+        display: none;
+    }
+
+    .drag-slider__slide .slick-prev {
+        left: 10px;
+    }
+    .drag-slider__slide .slick-next {
+        left: 10px;
+    }
+    .drag-slider__slide .slick-prev:before, .drag-slider__slide .slick-next:before {
+        font-size: 20px;
+    }
+    .drag-slider__brand-contents, .drag-slider__other-contents {
+      display: block
+    }
+    .drag-slider__brand-contents p, .drag-slider__other-contents p:not(:first-child) {
+        display: none
+      }
+      .drag-slider__brand-contents img {
+        height: 60px;
+        margin-top: 0;
+        position: absolute;
+    }
+    .drag-slider__other-heading {
+        margin-top: 0;
+        font-size: 15px;
+        line-height: 20px;
+        position: relative;
+        right: 30px;
+    }
+      #module-drag-slider-{{ section.id }} .drag-slider__wrapper {
+        background-position: right;
+      }
+      .drag-slider__brand-contents, .drag-slider__other-contents{
+        top: 0;
+      }
+}
+@media (max-width: 580px) {
+  .drag-slider__slide {
+    margin-top: -40px;
+    margin-bottom: -15px;
+}
+.mobile-image {
+  display: block;
+}
+{% comment %} .desktop-image {
+  display: none;
+} {% endcomment %}
+}
+</style>
+
+{% schema %}
+{
+  "name": "Image Drag Slider",
+  "class": "module",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Title with Background Color",
+      "default": "Title here"
+    },
+    {
+      "type": "color",
+      "id": "heading_bcolor",
+      "label": "Title background color"
+    },
+    {
+      "type": "text",
+      "id": "n_heading",
+      "label": "Title without Background Color"
+    },
+    {
+      "type": "textarea",
+      "id": "desciption",
+      "label": "Description",
+      "default": "Lorem Ipsum Dolor Sit Met"
+    }
+  ],
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "type": "comparison-item",
+      "name": "Comparison Item",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Brand Contents"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_image_brand",
+          "label": "Comparison Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_image_brand-mobile",
+          "label": "Comparison Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "brand_logo",
+          "label": "Brand Logo"
+        },
+        {
+          "type": "text",
+          "id": "brand_description1",
+          "label": "Brand Desciption 1",
+          "default": "Lorem Ipsum Dolor 1"
+        },
+        {
+          "type": "text",
+          "id": "brand_description2",
+          "label": "Brand Desciption 2",
+          "default": "Lorem Ipsum Dolor 2"
+        },
+        {
+          "type": "text",
+          "id": "brand_description3",
+          "label": "Brand Desciption 3",
+          "default": "Lorem Ipsum Dolor 3"
+        },
+        {
+          "type": "header",
+          "content": "Other Brand Contents"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_image_other",
+          "label": "Comparison Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "comparison_image_other-mobile",
+          "label": "Comparison Image"
+        },
+        {
+          "type": "text",
+          "id": "other_heading",
+          "label": "Other Heading",
+          "default": "Other OTC Brands"
+        },
+        {
+          "type": "text",
+          "id": "other_description1",
+          "label": "Other Description 1",
+          "default": "Lorem Ipsum Dolor 1"
+        },
+        {
+          "type": "text",
+          "id": "other_description2",
+          "label": "Other Description 2",
+          "default": "Lorem Ipsum Dolor 2"
+        },
+        {
+          "type": "text",
+          "id": "other_description3",
+          "label": "Other Description 3",
+          "default": "Lorem Ipsum Dolor 3"
+        },
+        {
+          "type": "text",
+          "id": "other_description4",
+          "label": "Other Description 4",
+          "default": "Lorem Ipsum Dolor 4"
+        },
+        {
+          "type": "text",
+          "id": "other_description5",
+          "label": "Other Description 5",
+          "default": "Lorem Ipsum Dolor 5"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image Drag Slider",
+      "category": "module"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,292 @@
+<style>
+    #{{ section.id }}.module-transparency {
+      background: url('{{ section.settings.section_bg | image_url }}');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+    }
+    .module-transparency .list-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+      margin-top: 20px;
+  }
+  section#template--21316939874619__a49e4ebc-168c-4647-9425-b2d2373710a1 .transparency-container {
+    max-width: 1040px;
+  }
+    .transparency-container {
+      padding: 80px 0;
+      max-width: 905px;
+      gap: 50px;
+      margin:auto;
+    }
+    #{{ section.id }} .list-wrapper-column .list-item-heading + .list-item-content{
+        width: 318px;
+        margin-top: 0px;
+    }
+    #{{ section.id }} .transparency-column:last-child, .transparency-text-container{
+        margin: 0;
+    }
+    #{{ section.id }} .transparency-column{
+        position: relative;
+    }
+    #{{ section.id }} .transparency-column:first-child>img{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        overflow: visible;
+    }
+    #{{ section.id }} .transparency-column:last-child img{
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 25px;
+    }
+    .list-item__icon-number {
+      width: 33px;
+      height: 33px;
+      background: #00aeef;
+      text-align: center;
+      line-height: 35px;
+      border-radius: 50px;
+      margin: 0;
+      color: #fff;
+    }
+    .list-wrapper {
+      gap: 20px;
+    }
+    .list-item-heading {
+      margin: 5px 0;
+      font-weight: 700;
+    }
+    .transparency__description {
+      margin: 0;
+      font-size: 14px;
+      line-height: 18px;
+    }
+    .transparency-text {
+      margin-bottom: 10px;
+    }
+    {% comment %} .transparency-column.flex-basis:nth-child(1) {
+      max-width: 400px;
+    } {% endcomment %}
+    .transparency__wrapper.container {
+      background-image: url('{{ section.settings.bg_image | image_url }}');
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: left;
+    }    
+    @media(max-width: 768px) {
+      .transparency__wrapper.container {
+        background-image: unset;
+      }
+      .transparency-column {
+        background-image: url('{{ section.settings.bg_image | image_url }}');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+      h3.list-item-heading.text-lg.odo {
+        font-size: 16px!important;
+    }
+      div#shopify-section-template--21316939874619__a49e4ebc-168c-4647-9425-b2d2373710a1 h2.transparency-text span {
+        display: unset;
+        font-size: 20px;
+        line-height: 24px;
+    }
+    div#shopify-section-template--21316939874619__a49e4ebc-168c-4647-9425-b2d2373710a1 p.transparency__description {
+      margin: 15px 0;
+  }
+      h2.transparency-text span {
+        font-size: 16px;
+        line-height: 20px;
+        width: 85%;
+        margin: auto;
+        margin-top: 15px;
+        display: block;
+    }
+      section#template--21316939972923__6531a03d-0b1b-4065-93c9-f1138fa6a865 {
+        padding: 30px 0;
+    }
+    
+    section#template--21316939972923__6531a03d-0b1b-4065-93c9-f1138fa6a865  h2.transparency-text.font-bold-2 {
+        padding-top: 40px;
+        display: block;
+    }
+      .transparency-column img.transparency-img {
+        padding: 0 10%;
+        margin-bottom: 50px;
+    }
+    #{{ section.id }}.module-transparency {
+      background: unset;
+      padding-bottom: 0px;
+    }
+
+      p.featured-product__expect-header {
+        margin-top: 0;
+        margin-bottom: 5px;
+    }
+    
+    .product__info-wrapper .row_button {
+        padding-top: 15px;
+    }
+    
+    .featured-custom .container-spacer-50.m-auto {
+        padding: 25px 0;
+    }
+    
+    
+    .transparency-column.flex-basis:nth-child(1) {
+        max-width: 100%;
+    }
+      .module-transparency .list-container {
+        width: 100%;
+      }
+      .transparency-container {
+        padding: 0;
+        flex-direction: column;
+        gap:15px;
+      }
+      #{{ section.id }} .transparency-column:last-child {
+        margin: 0;
+      }
+      .transparency-text-container {
+        margin: 0;
+        padding: 0px 20px 0;
+      }
+      p.transparency__description {
+        text-align: center;
+        margin: 25px;
+    }
+    
+    .module-transparency .list-item-heading {
+        font-weight: 700;
+    }
+      #{{ section.id }} .transparency-column:last-child img{
+        position: unset;
+      }
+      #{{ section.id }} .list-wrapper-column .list-item-heading + .list-item-content{
+        width: 100%;
+      }
+      .transparency-text{
+        text-align: center;
+      }
+      .list-item-content{
+        font-size: 14px;
+      }
+    }
+    img.transparency-img.show_mobile {
+      width: 100%;
+  }
+</style>
+
+<section id="{{ section.id }}" class="module-transparency">
+  <div class="transparency__wrapper container">
+    <div class="transparency-container flex">
+      <div class="transparency-column flex-basis">  
+        <div class="transparency-text-container">
+          <h2 class="transparency-text font-bold-2">{{ section.settings.heading }}</h2>
+          <p class="transparency__description">{{ section.settings.description }}</p>
+          <div class="list-container">
+              {%- for block in section.blocks -%}
+                  <div class="list-wrapper flex">
+                      <div class="list-wrapper-column">
+                        <p class="list-item__icon-number text-xl">{{ block.settings.list_number }}</p>
+                      </div>
+                      <div class="list-wrapper-column">
+                          <h3 class="list-item-heading text-lg odo">{{ block.settings.heading }}</h3>
+                          <p class="list-item-content text-md-2 ">{{ block.settings.content }}</p>
+                      </div>
+                  </div>
+              {%- endfor -%}
+          </div>
+        </div>
+      </div>
+      <div class="transparency-column flex-basis">
+        {% if section.settings.image != blank %}
+          <img src="{{ section.settings.image | image_url }}" alt="" class="transparency-img">
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% if section.settings.section_mobile_bg != blank %}
+    <img src="{{ section.settings.section_mobile_bg | image_url }}" alt="" class="transparency-img show_mobile">
+  {% endif %}
+</section>
+
+{% schema %}
+    {
+    "name": "Transparency",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "section_bg",
+        "label": "Section Background Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "section_mobile_bg",
+        "label": "Section Mobile Background Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "bg_image",
+        "label": "Background Image"
+      },
+      {
+        "type": "html",
+        "id": "heading",
+        "label": "Main Heading",
+        "info": "Add a 'highlight' class. e.g: <span class='highlight'></span>"
+      },
+      {
+        "type": "textarea",
+        "id": "content",
+        "label": "Content"
+      },
+      {
+        "type": "textarea",
+        "id": "description",
+        "label": "Description"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "List",
+        "type": "list",
+        "settings": [
+          {
+            "type": "text",
+            "id": "list_number",
+            "label": "List Number",
+            "default": "n"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading"
+          },
+          {
+            "type": "textarea",
+            "id": "content",
+            "label": "Content"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Transparency"
+      }
+    ]
+  }  
+  {% endschema %}

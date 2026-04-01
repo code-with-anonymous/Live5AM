@@ -1,0 +1,266 @@
+<style>
+
+  #{{ section.id }}{
+    padding: 100px 20px 50px 20px;
+    background-color: {{ section.settings.background_color }};
+  }
+  #{{ section.id }} .testimonial-container{
+    text-align: center;
+  }
+  #{{ section.id }} .testimonial-wrapper{
+    margin-top: 50px;
+    width: 100%;
+    gap: 30px;
+    align-items: center;
+  }
+  #{{ section.id }} .testimonial-item {
+    text-align: left;
+    padding: 40px;
+    border-radius: 25px;
+    align-self: center;
+  }
+  #template--21316939972923__cb7d9506-8c7a-4251-aa7a-a399abc493d5 .testimonial-item {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform: scale(0.9);
+  }
+  
+  .testimonial-item.slick-current.slick-active.slick-center {
+    transform: scale(1)!important;
+  }
+  .testimonial-item.slick-current.slick-active.slick-center {
+    transform: scale(1)!important;
+}
+
+.testimonial-item.flex-basis.slick-slide {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.testimonial-item.flex-basis.slick-slide.slick-active {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+  #{{ section.id }} .testimonial-item--column:last-child img {
+      width: 90px;
+      aspect-ratio: 1;
+  }
+  #{{ section.id }} .testimonial-item--column:first-child {
+      width: 75%;
+  }
+  #{{ section.id }} .testimonial-name {
+      margin: 0;
+  }
+  #{{ section.id }} .testimonial-item--row:last-child{
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.35px;
+    font-family: var(--font-heading-family);
+  }
+  .stars {
+    --percent: calc(var(--rating) / 5 * 100%);
+    display: flex;
+    font-size: 18px;
+    line-height: 1;
+    animation-duration: 2s;
+  }
+  p.text-sm.light-grey.remove-spacing {
+    margin: 5px 0;
+ }
+  .stars::before {
+    content: "★ ★ ★ ★ ★";
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, var(--star-color) var(--percent), var(--star-no-color) var(--percent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+    -webkit-text-stroke: 1px var(--star-color);
+  }
+  .announcement_star {
+    line-height: 16px;
+    margin-left: 2px;
+    font-size: 13px;
+    font-weight: 300 !important;
+    letter-spacing: 1px;
+    color: #1C1812;
+  }
+  .testimonial-title {
+    margin: 0;
+    font-weight: 700;
+  }
+
+  #testimonial-container {
+    scroll-behavior: smooth;
+  }
+  .testimonial-title {
+      color: #131313;
+  }
+  @media screen and (max-width: 768px) {
+    #template--21316939972923__cb7d9506-8c7a-4251-aa7a-a399abc493d5 .testimonial-item {
+      height: unset;
+      display: block;
+    }
+    .testimonial_sl .slick-dots li.slick-active button:before {
+      width: 35px;
+      content: "";
+      background: #F26522;
+      height: 5px;
+      border-radius: 50px;
+      opacity: 1;
+  }
+  .testimonial_sl .slick-dots li button:before {
+      content: "";
+      background: #F26522;
+      height: 5px;
+      border-radius: 50px;
+      width: 15px;
+  }
+  .testimonial_sl ul.slick-dots {
+      display: flex!important;
+      justify-content: center;
+      gap: 0px;
+      align-items: center;
+      bottom: -50px;
+  }
+  .testimonial_sl .slick-dots li {
+      width: 15px;
+  }
+  .testimonial_sl .slick-dots li button {
+      width: 15px!important;
+  }
+  
+  .testimonial_sl li.slick-active {
+      width: 35px;
+  }
+  #{{ section.id }}.testimonial_sl{
+    padding: 25px 40px 55px;
+  }
+  #{{ section.id }} .testimonial-wrapper{
+    margin-top: 25px;
+  }
+  
+  h2.testimonial-title {
+    width: 85%;
+    margin: auto;
+  }
+  .testimonial_sl .slick-prev:before {
+      font-family: unset;
+      content: "\2039";
+      opacity: 1!important;
+      color: #373737;
+      font-size: 80px;
+      font-weight:300;
+      stroke-width:100;
+  }
+  .testimonial_sl .slick-next:before{
+      font-family: unset;
+      content: "\203A";
+      opacity: 1!important;
+      color: #373737;
+      font-size: 80px;
+      font-weight:300;
+      stroke-width:100;
+  }
+
+}
+</style>
+
+<section id="{{ section.id }}" class="testimonial_sl">
+    <div class="testimonial-container container" id="testimonial-container">
+        <h2 class="testimonial-title">{{ section.settings.heading }}</h2>
+        <div class="testimonial-wrapper testimonial-slider-wrapper flex">
+          {%- for block in section.blocks -%}
+            <div class="testimonial-item flex-basis" style="background-color: {{ block.settings.background_color }};">
+              <div class="testimonial-item--row flex">
+                <div class="testimonial-item--column">
+                  <h3 class="testimonial-name text-lg odo font-medium">{{ block.settings.name }}</h3>
+                  <p class="text-sm light-grey remove-spacing ">{{ block.settings.subject }}</p>
+                  <div class="stars" style="--rating: {{ block.settings.rating_count }}; --star-color: {{ block.settings.star_color }}; --star-no-color: {{ block.settings.background_color }};"> </div>
+                </div>
+                <div class="testimonial-item--column">
+                  <img src="{{ block.settings.image | image_url: master }}" alt="">
+                </div>
+              </div>
+              <div class="testimonial-item--row main_black font-medium">
+                {{ block.settings.review }}
+              </div>
+            </div>
+          {%- endfor -%}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+    {
+    "name": "Testimonial",
+    "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Testimonial",
+      "type": "testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name"
+        },
+        {
+          "type": "text",
+          "id": "subject",
+          "label": "Subject"
+        },
+        {
+          "type": "textarea",
+          "id": "review",
+          "label": "Review"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text color"
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Background color"
+        },
+        {
+          "type": "color",
+          "id": "star_color",
+          "label": "Star color"
+        },
+        {
+          "type": "number",
+          "id": "rating_count",
+          "label": "Rating count"
+        }
+      ]
+    }
+  ],
+    "presets": [
+      {
+        "name": "Testimonial"
+      }
+    ]
+  }  
+  {% endschema %}

@@ -1,0 +1,99 @@
+{{ 'section-blog-post.css' | asset_url | stylesheet_tag }}
+
+<style>
+  .article-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    align-items: flex-start;
+  }
+
+  .article-main article {
+    background-image: url('{{ section.settings.background | image_url }}');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+  }
+
+  .article-sidebar {
+    position: sticky;
+    top: 100px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .article-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .article-sidebar {
+      position: static;
+      margin-top: 40px;
+    }
+  }
+</style>
+
+
+<div class="article-layout">
+  <div class="article-main">
+    <article class="article-template" itemscope itemtype="http://schema.org/BlogPosting">
+     
+
+      {% if article.image %}
+        <div class="article-template__hero-container">
+          <div class="article-template__hero media">
+            <img src="{{ article.image | image_url: width: 1100 }}"
+                 width="{{ article.image.width }}"
+                 height="{{ article.image.height }}"
+                 alt="{{ article.image.alt | escape }}"
+                 loading="eager">
+          </div>
+        </div>
+      {% endif %}
+
+      <div class="article-template__content page-width page-width--narrow rte" itemprop="articleBody">
+        {{ article.content }}
+      </div>
+    </article>
+  </div>
+
+  <div class="article-sidebar">
+    {% render 'sidebar-products' %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Main Article with Sidebar",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background",
+      "label": "Background Image"
+    },
+    {
+      "type": "product",
+      "id": "product_1",
+      "label": "Sidebar Product 1"
+    },
+    {
+      "type": "product",
+      "id": "product_2",
+      "label": "Sidebar Product 2"
+    },
+    {
+      "type": "product",
+      "id": "product_3",
+      "label": "Sidebar Product 3"
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Main Article with Sidebar"
+    }
+  ]
+}
+{% endschema %}

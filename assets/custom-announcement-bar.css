@@ -1,0 +1,111 @@
+#c-announcement {
+    background-color: var(--global-color-d8e7ed);
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
+li.nav-li a {
+    text-decoration: none;
+    color:#373737;
+}
+
+li.nav-li {
+    list-style: none;
+    color:#373737;
+    
+}
+
+.nav-divider{
+    margin:0;
+    padding: 0px 10px 0px 10px;
+}
+
+.header__icon--menu .icon-close {
+    height: 20px;
+    position: absolute;
+    top: -50px;
+    z-index: 200;
+    left: 80%;
+    color: #fff!important;
+    width: 20px;
+    stroke-opacity: 1;
+    stroke-width: 900;
+    font-weight: bold;
+}
+
+@media (max-width: 768px){
+    .announcement__wrapper {
+        flex-direction: column;
+    }
+    #c-announcement {
+        height: fit-content;
+        padding: 15px 0 10px 0;
+    }
+    .nav-divider {
+        display:none;
+}
+.ribbon-footer .nav-divider {
+    display:block;
+}
+}
+@media (max-width: 580px){
+    .shopify-section-group-header-group.custom-announcement-bar {
+        z-index: 3;
+    }
+    .sticky-header__wrapper {
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 6px 14px!important;
+    }
+    img.header__heading-logo.motion-reduce {
+        height: 70px;
+        width: 70px;
+    }
+    
+    .header__icon, .header__icon--cart .icon {
+        height: 40px;
+        width: 40px;
+    }
+    
+    .header__icon--menu .icon {
+        stroke-width: 700;
+        width: 18px;
+        height: 18px;
+        fill: #000!important;
+        color: #000!important;
+    }
+    
+    li.nav-li a {
+        font-weight: 600;
+    }
+    
+    header.header.header--middle-left.header--mobile-center {
+        overflow: hidden;
+        padding: 0 25px 0 15px!important;
+    }
+    .header__icon--menu .icon-close {
+        height: 20px;
+        position: absolute;
+        top: 25px;
+        z-index: 200;
+        left: 77%;
+        color: #fff!important;
+        width: 20px;
+        stroke-opacity: 1;
+        stroke-width: 900;
+        font-weight: bold;
+    }
+}
+@media (max-width: 340px){
+    .announcement__wrapper {
+        width: 80%;
+        margin: auto;
+        text-align: center;
+        gap: 5px;
+    }
+    .section-header {
+        top: 107px;
+    }
+}

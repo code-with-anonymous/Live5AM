@@ -1,0 +1,227 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "54c1f9ba-a377-4b06-b218-db91d5e1eef2": {
+      "type": "module-mini-banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/FAQ_Header_BG_mobile_2x_f8ec8a3f-f2ea-4375-af52-2334401252ab.png",
+        "bg_image_mobile": "shopify://shop_images/FAQ_Header_Image_2xad.png",
+        "h_color": "#373737",
+        "b_color": "#d9eed9",
+        "heading": "Frequently Asked Questions",
+        "subheading": ""
+      }
+    },
+    "387fbd4d-d17c-43d7-878b-1bb233a1bf8c": {
+      "type": "module-faq-filtering",
+      "blocks": {
+        "42e596b9-27bb-46ca-9d28-0aa64ef26c76": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "Product",
+            "separator-heading-actual": "Product Information",
+            "expand-answer": false,
+            "faq-question": "How should I store the product?",
+            "faq-answer": "Store the product in a cool, dry place away from direct sunlight. Make sure the lid is tightly sealed to maintain freshness."
+          }
+        },
+        "6e7e1974-ea9f-4e28-85af-19c9141cd9a6": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "What are the active ingredients in your",
+            "faq-answer": "Magnesium L-Threonate supplement?\nThe active ingredient in our Magnesium L-Threonate supplement is Magnesium L-Threonate. It's an all-natural, highly bioavailable form of magnesium specifically designed for better brain absorption."
+          }
+        },
+        "8ddd8615-5c76-415a-aa71-0295a00b36a8": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "How long does one bottle last?",
+            "faq-answer": "The duration one bottle lasts depends on the recommended dosage, which can be found on the product label. Typically, one bottle is designed to last one month when taken as directed."
+          }
+        },
+        "2b5cd487-667d-4d94-ac53-8b1f687b3670": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Can I take this product while pregnant or nursing?",
+            "faq-answer": "If you are pregnant, nursing, or have a medical condition, it's essential to consult with a healthcare provider before starting any new supplement."
+          }
+        },
+        "612133f2-5ff0-4f1b-b7eb-da8ca45fcca3": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Is your Magnesium L-Threonate supplement vegan and gluten-free?",
+            "faq-answer": "Yes, our Magnesium L-Threonate supplement is vegan and free from gluten, dairy, and other common allergens."
+          }
+        },
+        "1722e130-27b7-4832-820e-d397bc6f723b": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "Order",
+            "separator-heading-actual": "Orders, Shipping and Returns",
+            "expand-answer": false,
+            "faq-question": "How long does shipping take?",
+            "faq-answer": "Standard shipping typically takes 5-7 business days. Expedited options are also available."
+          }
+        },
+        "0650c450-3c23-49c6-acae-659ed8e17d5c": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Do you offer international shipping?",
+            "faq-answer": "Yes, we do offer international shipping. Additional fees and longer shipping times may apply."
+          }
+        },
+        "0ba82e06-1ed3-4e8c-a5ba-f004c617ca27": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "What is your return policy?",
+            "faq-answer": "We offer a 30-day money-back guarantee. If you're not satisfied with the product, you can return it within 30 days for a full refund."
+          }
+        },
+        "10d996e3-cc2e-42c5-9f94-fd0701634abd": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "How can I track my order?",
+            "faq-answer": "Once your order is shipped, you'll receive a tracking number via email, which you can use to track your package."
+          }
+        },
+        "e36c680a-8c0d-4d16-ac95-1677cf0ec627": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Can I modify or cancel my order?",
+            "faq-answer": "Orders can be modified or canceled within 24 hours of placing the order. Please contact our customer service for assistance."
+          }
+        },
+        "beee1638-615c-4f1e-8a87-d8052979b19f": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "Subscription",
+            "separator-heading-actual": "About Subscriptions",
+            "expand-answer": false,
+            "faq-question": "How do subscriptions work?",
+            "faq-answer": "Our subscription service allows you to receive your favorite Live 5AM products at a regular interval of your choice, with the added benefit of a discount."
+          }
+        },
+        "513686a4-7b66-4c58-98e1-b35ce74bbd0f": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Can I pause or cancel my subscription?",
+            "faq-answer": "Yes, you can pause or cancel your subscription at any time through your account dashboard or by contacting customer service."
+          }
+        },
+        "8f7c71d7-9956-4cfb-be23-73f75eb15fb7": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "How do I update my subscription preferences?",
+            "faq-answer": "You can update your subscription preferences, such as delivery frequency and payment method, through your account dashboard."
+          }
+        },
+        "af3ea0b9-113a-49b4-8f6c-ddc31a878f9c": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Will I be notified before my subscription renews?",
+            "faq-answer": "Yes, you'll receive an email notification a few days before your subscription renews, giving you the option to modify or cancel."
+          }
+        },
+        "64aaf281-c6ec-48c7-9e9c-b234bf62bc39": {
+          "type": "page-custom-faqs",
+          "settings": {
+            "separator-heading": "",
+            "separator-heading-actual": "",
+            "expand-answer": false,
+            "faq-question": "Are subscription orders eligible for returns?",
+            "faq-answer": "Yes, subscription orders are subject to the same 30-day money-back guarantee as one-time purchases."
+          }
+        }
+      },
+      "block_order": [
+        "42e596b9-27bb-46ca-9d28-0aa64ef26c76",
+        "6e7e1974-ea9f-4e28-85af-19c9141cd9a6",
+        "8ddd8615-5c76-415a-aa71-0295a00b36a8",
+        "2b5cd487-667d-4d94-ac53-8b1f687b3670",
+        "612133f2-5ff0-4f1b-b7eb-da8ca45fcca3",
+        "1722e130-27b7-4832-820e-d397bc6f723b",
+        "0650c450-3c23-49c6-acae-659ed8e17d5c",
+        "0ba82e06-1ed3-4e8c-a5ba-f004c617ca27",
+        "10d996e3-cc2e-42c5-9f94-fd0701634abd",
+        "e36c680a-8c0d-4d16-ac95-1677cf0ec627",
+        "beee1638-615c-4f1e-8a87-d8052979b19f",
+        "513686a4-7b66-4c58-98e1-b35ce74bbd0f",
+        "8f7c71d7-9956-4cfb-be23-73f75eb15fb7",
+        "af3ea0b9-113a-49b4-8f6c-ddc31a878f9c",
+        "64aaf281-c6ec-48c7-9e9c-b234bf62bc39"
+      ],
+      "settings": {
+        "bg_image": "shopify://shop_images/FAQ_BG_2x_6cbddea8-b130-4604-8a51-d81afaeb0ab3.png",
+        "heading_color": "#131313",
+        "enable_search": false
+      }
+    },
+    "4534b328-3f87-4e7b-bd0b-937072f5ea99": {
+      "type": "module-have-questions",
+      "settings": {
+        "bg_color": "#d8e7ed",
+        "txt_color": "#131313",
+        "heading": "Have more questions?",
+        "subheading": "We stand by our quality! If you don't feel a difference within 30 days, let us know and we'll refund you in full, even if your bottle is empty.",
+        "btn_color": "#00aeef",
+        "btn_text": "TALK TO US",
+        "btn_link": "shopify://pages/contact"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "54c1f9ba-a377-4b06-b218-db91d5e1eef2",
+    "387fbd4d-d17c-43d7-878b-1bb233a1bf8c",
+    "4534b328-3f87-4e7b-bd0b-937072f5ea99"
+  ]
+}

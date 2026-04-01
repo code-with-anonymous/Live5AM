@@ -1,0 +1,37 @@
+<section class="l5am-article-header">
+  <div class="l5am-article-header__title">
+    {% if section.settings.show_tags and article.tags.size > 0 %}
+      <span class="l5am-pill">{{ article.tags.first }}</span>
+    {% endif %}
+    <h1>{{ article.title }}</h1>
+    <p class="l5am-meta">
+      {{ article.author }} • {{ article.published_at | date: "%B %d, %Y" }}
+    </p>
+  </div>
+
+  {% if article.image %}
+    <div class="l5am-article-header__image">
+      <img
+        src="{{ article.image | img_url: '800x' }}"
+        alt="{{ article.title | escape }}"
+        width="800"
+        height="{{ 800 | divided_by: article.image.aspect_ratio | round }}"
+        loading="lazy"
+      >
+    </div>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Article header (split)",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_tags",
+      "label": "Show first tag as pill",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,96 @@
+{%liquid
+  assign bg_color = section.settings.bg_color
+  assign testimonial_quote = section.settings.testimonial_quote
+%}
+
+{{ 'module-testimonial.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  #module-testimonial-{{ section.id }}.testimonial__wrapper {
+    background: {{ bg_color }}
+    ;
+  }
+  #module-testimonial-{{ section.id }}.testimonial__slide:after {
+    content: '';
+    background: url('{{ testimonial_quote | image_url }}');
+  }
+{% endstyle %}
+
+<div id="module-testimonial-{{ section.id }}" class="module-testimonial">
+  <div class="testimonial__wrapper">
+    <div class="testimonial__container">
+      <div class="tesimonial__quote-icon">
+        {% render 'icon-quote' %}
+      </div>
+      <div class="testimonial__slide">
+        {% for block in section.blocks %}
+          {%liquid
+            assign testimonial_content = block.settings.testimonial_content
+            assign star_rating = block.settings.star_rating
+            assign testimonial_author = block.settings.testimonial_author
+            assign testimonial_cta = block.settings.testimonial_cta
+          %}
+          <div class="testimonial__slide-item">
+            <h2 class="testimonial__conent">{{ testimonial_content }}</h2>
+            <img src="{{ star_rating | image_url }}">
+            <p class="testimonial__author">{{ testimonial_author }}</p>
+            <p class="testimonial__cta">{{ testimonial_cta }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Module Testimonial Slider",
+    "class": "module",
+    "settings": [
+      {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background Color",
+        "default": "#F9FAE5"
+      }, {
+        "type": "image_picker",
+        "id": "testimonial_quote",
+        "label": "Testimonial Quote"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "testimonial-item",
+        "name": "Testimonial Item",
+        "settings": [
+          {
+            "type": "textarea",
+            "id": "testimonial_content",
+            "label": "Testimonial Content",
+            "default": "Lorem Ipsum Dolor"
+          }, {
+            "type": "image_picker",
+            "id": "star_rating",
+            "label": "Star Rating"
+          }, {
+            "type": "text",
+            "id": "testimonial_author",
+            "label": "Testimonial Author",
+            "default": "John Doe"
+          }, {
+            "type": "text",
+            "id": "testimonial_cta",
+            "label": "Testimonial CTA",
+            "default": "Originally posted on Magnesium L.Threonate"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Module Testimonial Slider",
+        "category": "module"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,366 @@
+{{ 'section-featured-product.css' | asset_url | stylesheet_tag }}
+
+<style>
+    #{{ section.id }}{
+        background-image: url('https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Social_BG_2x_9ebd2e61-255f-4285-b886-f947ac2f66fd.png?v=1697016606');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .container-featured .row:first-child{
+        border-bottom: 1px solid #373737;
+        padding-bottom: 20px;
+    }
+    .container-featured .row:last-child{
+        gap: 40px;
+        padding-top: 30px;
+    }
+    #{{ section.id }} h1, #{{ section.id }} h2{
+        margin: 0;
+    }
+    #{{ section.id }} h3{
+        font-weight: 600;
+    }
+    #{{ section.id }} .testimonial-wrapper{
+        justify-content: flex-end;
+        position: relative;
+        padding-top: 30px;
+        margin-top: 30px;
+    }
+    #{{ section.id }} .testimonial-item {
+        text-align: left;
+        padding: 40px;
+        border-radius: 25px;
+        align-self: center;
+        flex-basis: 90%;
+    }
+    #{{ section.id }} .testimonial-item--column:last-child img {
+        width: 90px;
+        aspect-ratio: 1;
+    }
+    #{{ section.id }} .testimonial-item--column:first-child {
+        width: 75%;
+    }
+    #{{ section.id }} .testimonial-name {
+        margin: 0;
+    }
+    #{{ section.id }} .testimonial-item--row:last-child{
+        font-size: 14px;
+        line-height: 18px;
+        letter-spacing: 0.35px;
+        font-family: var(--font-heading-family);
+    }
+    .stars {
+        --percent: calc(var(--rating) / 5 * 100%);
+        display: flex;
+        font-size: 18px;
+        line-height: 1;
+        animation-duration: 2s;
+    }
+    .stars::before {
+        content: "★★★★★";
+        letter-spacing: 1px;
+        background: linear-gradient(90deg, var(--star-color) var(--percent), var(--star-no-color) var(--percent));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 27px;
+        -webkit-text-stroke: 1px var(--star-color);
+    }
+    .announcement_star {
+        line-height: 16px;
+        margin-left: 2px;
+        font-size: 13px;
+        font-weight: 300 !important;
+        letter-spacing: 1px;
+        color: #1C1812;
+    }
+    img.quote {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 15%;
+    }
+    button.needsclick.go1440880871.kl-private-reset-css-Xuajs1{
+        width: 40%!important;
+        border: 2px solid #00AEEF;
+    }
+    #{{ section.id }} p{
+        margin: 0;
+    }
+    #{{ section.id }} .checklist-heading{
+        margin: 10px 0;
+    }
+    #{{ section.id }} .form-description{
+        margin: 10px 0 0px;
+    }
+    .social-heading{
+        font-size: 42px;
+        line-height:50px;
+    }
+    h2.form-heading {
+        font-weight: 700;
+    }
+
+    @media screen and (max-width: 768px){
+        p.form-description {
+            font-size: 12px;
+            line-height: 18px;
+            width: 90%;
+            margin: 10px auto 0!important;
+        }
+        h2.form-heading {
+            text-align: center;
+            font-size: 24px;
+            line-height: 30px;
+        }
+        .social-heading{
+            font-size: 30px;
+            line-height:40px;
+            width: 85%;
+            margin: auto!important;
+            text-align: center;
+        }
+        #{{ section.id }}{
+            background-position: left;
+        }
+        .container-featured .row:last-child{
+            flex-direction: column;
+        }
+        .container-featured .row:last-child .w-50{
+            width: 100%;
+        }
+        .social-logo{
+            width: 108px;
+        }
+        p.social-description, h3.checklist-heading, .container-fluid .expect-item p.ml-10.x-0.text-md-2 {
+            font-size: 14px;
+            line-height: 18px;
+        }
+        
+        p.social-description {
+            margin-top: 25px!important;
+            margin-bottom: 15px!important;
+        }
+        
+        .container-fluid 
+        .container-fluid .expect-block {
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+        
+        .container-fluid .expect-item p {
+            margin-left: 10px!important;
+        }
+        #{{ section.id }} .testimonial-wrapper{
+            margin-top: 15px;
+        }
+        .container-featured .row:last-child {
+            gap: 80px;
+        }
+    }
+</style>
+
+<section id="{{ section.id }}" class="container-fluid">
+    <div class="container-spacer-50 m-auto">
+        <div class="container-featured w-90 m-auto">
+            <div class="row flex center-center">
+                <a href="https://live5am.com/">
+                <img src="{{ section.settings.logo | image_url }}" alt="" class="social-logo">
+                </a>
+            </div>
+            <div class="row flex">
+                <div class="w-50">
+                    <h2 class="social-heading head_col">{{ section.settings.heading }}</h2>
+                    {%- for block in section.blocks -%}
+                        {%- case block.type -%}
+                            {%- when 'description' -%}
+                                <p class="social-description">{{ block.settings.upper_text }}</p>
+                            {%- endcase -%}
+                    {%- endfor -%}
+                    <h3 class="checklist-heading">Here's what you can look forward to:</h3>
+                    <div class="expect-block">
+                        {%- for block in section.blocks -%}
+                            {% if block.type == 'checklist' %}
+                                <div class="expect-item">
+                                    <span class="flex">
+                                        <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        height="30px"
+                                        width="30px"
+                                        class=""
+                                        fill="#f26522"
+                                        viewBox="0 0 512 512">
+                                        <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z" />
+                                        </svg>
+                                        <p class="ml-10 x-0 text-md-2">{{ block.settings.list }}</p>
+                                    </span>
+                                </div>
+                            {% endif %}
+                        {%- endfor -%}
+                    </div>
+                    {%- for block in section.blocks -%}
+                        {%- case block.type -%}
+                            {%- when 'description' -%}
+                                <p class="social-description main_black">{{ block.settings.lower_text }}</p>
+                            {%- endcase -%}
+                    {%- endfor -%}
+                    <div class="testimonial-wrapper flex">
+                        {%- for block in section.blocks -%}
+                            {% if block.type == 'testimonials' %}
+                                <img src="{{ block.settings.quote | image_url }}" alt="" class="quote">
+                                <div class="testimonial-item" style="background-color: {{ block.settings.background_color }};">
+                                    <div class="testimonial-item--row flex">
+                                        <div class="testimonial-item--column">
+                                            <h3 class="testimonial-name">{{ block.settings.name }}</h3>
+                                            {{ block.settings.subject }}
+                                        <div class="stars" style="--rating: {{ block.settings.rating_count }}; --star-color: {{ block.settings.star_color }}; --star-no-color: {{ block.settings.background_color }};"> </div>
+                                        </div>
+                                            <div class="testimonial-item--column">
+                                            <img src="{{ block.settings.image | image_url }}" alt="">
+                                        </div>
+                                    </div>
+                                    <div class="testimonial-item--row">
+                                        {{ block.settings.review }}
+                                    </div>
+                                </div>
+                            {% endif %}
+                        {%- endfor -%}
+                    </div>
+                </div>
+                <div class="w-50">
+                    <h2 class="form-heading head_col">{{ section.settings.form_heading }}</h2>
+                    <p class="form-description">{{ section.settings.form_description }}</p>
+                    <!-- <div class="powr-form-builder" id="4adaee26_1697595520"></div><script src="https://www.powr.io/powr.js?platform=shopify"></script> -->
+                    <div>&nbsp;</div>
+                    {%- for block in section.blocks -%}
+                        {%- case block.type -%}
+                            {%- when '@app' -%}
+                                {% render block %}
+                            {%- endcase -%}
+                    {%- endfor -%}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+    {
+    "name": "Social One Page",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "html",
+        "id": "form",
+        "label": "Form"
+      },
+      {
+        "type": "text",
+        "id": "form_heading",
+        "label": "Form Heading"
+      },
+      {
+        "type": "text",
+        "id": "form_description",
+        "label": "Form Description"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "@app"
+      }, 
+      { 
+        "name": "Description",
+        "type": "description",
+        "settings": [
+          {
+            "type": "textarea",
+            "id": "upper_text",
+            "label": "Upper text"
+          },
+          {
+            "type": "textarea",
+            "id": "lower_text",
+            "label": "Lower text"
+          }
+        ]
+      },
+      {
+        "name": "Checklist",
+        "type": "checklist",
+        "settings": [
+          {
+            "type": "text",
+            "id": "list",
+            "label": "List"
+          }
+        ]
+      },
+      {
+        "name": "Testimonial",
+        "type": "testimonials",
+        "settings": [
+            {
+                "type": "image_picker",
+                "id": "quote",
+                "label": "Quote"
+            },
+            {
+                "type": "image_picker",
+                "id": "image",
+                "label": "Image"
+            },
+            {
+                "type": "text",
+                "id": "name",
+                "label": "Name"
+            },
+            {
+                "type": "text",
+                "id": "subject",
+                "label": "Subject"
+            },
+            {
+                "type": "textarea",
+                "id": "review",
+                "label": "Review"
+            },
+            {
+                "type": "color",
+                "id": "text_color",
+                "label": "Text color"
+            },
+            {
+                "type": "color",
+                "id": "background_color",
+                "label": "Background color"
+            },
+            {
+                "type": "color",
+                "id": "star_color",
+                "label": "Star color"
+            },
+            {
+                "type": "number",
+                "id": "rating_count",
+                "label": "Rating count"
+            }
+        ]
+        }
+    ],
+    "presets": [
+      {
+        "name": "Social One Page"
+      }
+    ]
+  }  
+  {% endschema %}

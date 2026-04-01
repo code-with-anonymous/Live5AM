@@ -1,0 +1,93 @@
+{%- style -%}
+.three-column-container {
+    width: 33.33%;
+}
+.three-column-main-container .container {
+    display: flex;
+    flex-direction: row;
+}
+ .blue{
+    background-color: #D8E7ED;
+    padding: 30px;
+}
+.yellow{
+    background-color: #F4F7C3;
+    padding: 30px;
+}
+.green{
+    background-color: #D8EDD8;
+    padding: 30px;
+}
+{%- endstyle -%}
+
+
+<section id="{{ section.id }}" class="three-column-main-container">
+<div class="container">
+  <div class="three-column-container blue">
+    <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/all_in_one_Supplement_Bottle_Mock-Up.png?v=1694424702 | image_url: width: master ">
+    <div class="rate-price">
+        <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Stars_a232cb08-d5b8-4521-ae80-ef579b8a37cf.png?v=1694425057 | image_url: width: master ">
+        <span>$60.00</span>
+    </div>
+    <div class="product-description">
+        <h2>Magnesium L-Threonate</h2>
+        <span>(144mg)</span>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+    <div class="button-container">
+        <button>VIEW PRODUCT</button>
+        <button>ADD TO CART</button>
+    </div>
+  </div>
+  <div class="three-column-container yellow">
+    <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/all_in_one_Supplement_Bottle_Mock-Up3.png?v=1694424702 | image_url: width: master ">
+    <div class="rate-price">
+        <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Stars_a232cb08-d5b8-4521-ae80-ef579b8a37cf.png?v=1694425057 | image_url: width: master ">
+        <span>$60.00</span>
+    </div>
+    <div class="product-description">
+        <h2>Omega-3</h2>
+        <span>(144mg)</span>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+    <div class="button-container">
+        <button>VIEW PRODUCT</button>
+        <button>ADD TO CART</button>
+    </div>
+  </div>
+  <div class="three-column-container green">
+    <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/all_in_one_Supplement_Bottle_Mock-Up3.png?v=1694424702 | image_url: width: master ">
+    <div class="rate-price">
+        <img src=" https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Stars_a232cb08-d5b8-4521-ae80-ef579b8a37cf.png?v=1694425057 | image_url: width: master ">
+        <span>$60.00</span>
+    </div>
+    <div class="product-description">
+        <h2>Vitamin D</h2>
+        <span>(144mg)</span>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+    <div class="button-container">
+        <button>VIEW PRODUCT</button>
+        <button>ADD TO CART</button>
+    </div>
+  </div>
+</div>
+</section>
+
+{% schema %}
+{
+  "name": "3 Column Product Section",
+  "settings": [
+  {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading1"
+  }
+  ],
+  "presets": [
+    {
+      "name": "3 Column Product Section"
+    }
+  ]
+}
+{% endschema %}

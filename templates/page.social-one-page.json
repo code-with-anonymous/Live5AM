@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "de1e4ac8-1eca-4682-8697-df44959dc8b9": {
+      "type": "social-one-page",
+      "blocks": {
+        "11d8a662-f003-485f-a971-3bb4149d5381": {
+          "type": "description",
+          "settings": {
+            "upper_text": "Welcome to Live 5AM, a place where every second is an opportunity for growth and wellness! <br>\nIt's fantastic to have you with us. Joining Live 5AM means you're part of a community that values more than just health supplements; we embrace a mindset of constant growth, balance, and making the most of life's every moment.",
+            "lower_text": ""
+          }
+        },
+        "2931cd3f-5713-4eb8-b02a-2b8f11962cf7": {
+          "type": "checklist",
+          "settings": {
+            "list": "Upcoming Product Releases & Deep Discounts"
+          }
+        },
+        "6505e114-4e44-464f-97be-93e19b828028": {
+          "type": "checklist",
+          "settings": {
+            "list": "FREE Additional Information"
+          }
+        },
+        "4cec3657-f74f-4f22-9872-f371622e0fb0": {
+          "type": "checklist",
+          "settings": {
+            "list": "Blueprint for Aging Healthy"
+          }
+        },
+        "ead3e069-fa41-4439-ad43-be35a824d004": {
+          "type": "checklist",
+          "settings": {
+            "list": "Access to our discounts and promos"
+          }
+        },
+        "b803e0be-0c8d-40a1-a93a-c7e27c2ad232": {
+          "type": "testimonials",
+          "settings": {
+            "quote": "shopify://shop_images/Quote_2x_80646d06-95bb-4b69-be00-1e90c6df2535.png",
+            "image": "shopify://shop_images/happy-woman-athlete-and-bicycle-in-nature-for-exe-2023-04-20-19-26-08-utc_2x_31cb0c50-876a-42ce-9894-212e4782f0c8.png",
+            "name": "Mark, Athlete",
+            "subject": "Painful muscle cramps",
+            "review": "\"I was skeptical at first, but Live 5AM has won me over. The quality is unmatched, and I appreciate the transparency. It's now a staple in my daily routine.\"",
+            "text_color": "",
+            "background_color": "#d8edd8",
+            "star_color": "#8cc68c",
+            "rating_count": 5
+          }
+        },
+        "54b60c11-75c0-413f-b226-d6ad94df4aef": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "54066",
+            "text_color": "#202020",
+            "button_background_color": "#00aeef",
+            "button_label_color": "#ffffff",
+            "links_color": "#1878b9",
+            "errors_color": "#e02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "padding_right": 0,
+            "padding_left": 0
+          }
+        }
+      },
+      "block_order": [
+        "11d8a662-f003-485f-a971-3bb4149d5381",
+        "2931cd3f-5713-4eb8-b02a-2b8f11962cf7",
+        "6505e114-4e44-464f-97be-93e19b828028",
+        "4cec3657-f74f-4f22-9872-f371622e0fb0",
+        "ead3e069-fa41-4439-ad43-be35a824d004",
+        "b803e0be-0c8d-40a1-a93a-c7e27c2ad232",
+        "54b60c11-75c0-413f-b226-d6ad94df4aef"
+      ],
+      "settings": {
+        "logo": "shopify://shop_images/Logo_2.svg",
+        "heading": "Thank You for Choosing Live 5AM!",
+        "form": "",
+        "form_heading": "Get Your Exclusive Discount & Free Healthy Aging PDF",
+        "form_description": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "de1e4ac8-1eca-4682-8697-df44959dc8b9"
+  ]
+}

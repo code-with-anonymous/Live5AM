@@ -1,0 +1,341 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "module-about-banner",
+      "disabled": true,
+      "settings": {}
+    },
+    "4997af07-067e-4643-ba54-7603d7b57546": {
+      "type": "module-mini-banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/Header_BG.png",
+        "bg_image_mobile": "shopify://shop_images/Header_BG_2xnew.png",
+        "h_color": "#373737",
+        "b_color": "#f4f8c5",
+        "heading": "Why Live 5AM?",
+        "subheading": "Your personalized supplement give you exacly what your body needs. Nothing else"
+      }
+    },
+    "47a5dbcb-78dc-48d0-a7c8-8476bc1ce551": {
+      "type": "module-page-navigation",
+      "blocks": {
+        "6dd4337f-a461-49b7-8725-0ec7cf372fa5": {
+          "type": "nav-item",
+          "settings": {
+            "nav_text": "HOW WE'RE DIFFERENT",
+            "nav_url": "#USP"
+          }
+        },
+        "589482bd-a52b-4f68-a825-36286bc52f45": {
+          "type": "nav-item",
+          "settings": {
+            "nav_text": "OUR MISSION",
+            "nav_url": "#mission_section"
+          }
+        },
+        "b8e1783a-831f-4f40-859c-8258e3676d64": {
+          "type": "nav-item",
+          "settings": {
+            "nav_text": "OUR VALUES",
+            "nav_url": "#our_values"
+          }
+        },
+        "40f29dea-af03-490b-908a-696e6104e999": {
+          "type": "nav-item",
+          "settings": {
+            "nav_text": "OUR EXPERTS",
+            "nav_url": "#our_experts"
+          }
+        }
+      },
+      "block_order": [
+        "6dd4337f-a461-49b7-8725-0ec7cf372fa5",
+        "589482bd-a52b-4f68-a825-36286bc52f45",
+        "b8e1783a-831f-4f40-859c-8258e3676d64",
+        "40f29dea-af03-490b-908a-696e6104e999"
+      ],
+      "settings": {
+        "bg_color": "#f9fae5"
+      }
+    },
+    "7613a744-bdd0-4b28-8b8b-4c41bfca9fc7": {
+      "type": "module-mission",
+      "blocks": {
+        "31df4d37-585c-40a3-a8c0-cc1681e20b3b": {
+          "type": "our_story",
+          "settings": {
+            "subheading": "OUR STORY",
+            "heading": "Just the good stuff.",
+            "content": "Empowering high achievers to reach their fullest potential through science-backed, personalized nutrition. At Live 5AM, we craft supplements that align with your unique lifestyle, fostering well-being, peak performance, and a harmonious balance between work and family.",
+            "text_alignment": "left"
+          }
+        },
+        "dd80ea89-54c9-44fa-851c-9b3d64c412cf": {
+          "type": "our_mission",
+          "settings": {
+            "subheading": "OUR MISSION",
+            "heading": "Empowering success, health, and happiness",
+            "content": "To become a global leader in personalized nutrition, inspiring a community of entrepreneurs, professionals, athletes, and working parents to embrace a life of achievement, health, and happiness. We envision a world where nutrition is not one-size-fits-all but an individualized pathway to success.",
+            "text_alignment": "right"
+          }
+        }
+      },
+      "block_order": [
+        "31df4d37-585c-40a3-a8c0-cc1681e20b3b",
+        "dd80ea89-54c9-44fa-851c-9b3d64c412cf"
+      ],
+      "settings": {
+        "right_image": "shopify://shop_images/Image_1_2x_c4f19e2c-e711-4d1a-8ddb-46629bbf6615.png",
+        "bg_image": "shopify://shop_images/Ingredients_BG.jpg"
+      }
+    },
+    "4d6ecd5e-b80c-4d6c-8565-e0680514f663": {
+      "type": "module_text_divider",
+      "settings": {
+        "icon": "shopify://shop_images/Quote_9db5b983-308c-4c00-8827-1ae9dd4d0a1f.svg",
+        "heading": "Fuel Your Ambition, Nourish Your Life.",
+        "subheading": "Discover personalized nutrition for high achievers.",
+        "h_color": "#131313",
+        "s_color": "#0d0e13",
+        "back_color": "#d8e7ed"
+      }
+    },
+    "45966d6d-387b-43db-a75e-2ea0a2474b88": {
+      "type": "uniquely-crafted",
+      "blocks": {
+        "634f9919-7f66-4317-a129-99dfcfd14456": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Health-goals.gif",
+            "title": "Quality"
+          }
+        },
+        "d560ea76-f991-4e50-8f1e-845e116482ae": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Lifestyle-_-habits.gif",
+            "title": "Life Balance"
+          }
+        },
+        "a2c39ef0-5a88-4331-955c-74c3511cfc3c": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Emotional-Well-being.gif",
+            "title": "Achievement"
+          }
+        },
+        "393b6226-0699-4538-aa5a-f5688383cb8f": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Daily.gif",
+            "title": "Education"
+          }
+        },
+        "1003c72c-2053-4ce6-9779-5e3f7717bcd5": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Science.gif",
+            "title": "Science-Backed<br> Products"
+          }
+        }
+      },
+      "block_order": [
+        "634f9919-7f66-4317-a129-99dfcfd14456",
+        "d560ea76-f991-4e50-8f1e-845e116482ae",
+        "a2c39ef0-5a88-4331-955c-74c3511cfc3c",
+        "393b6226-0699-4538-aa5a-f5688383cb8f",
+        "1003c72c-2053-4ce6-9779-5e3f7717bcd5"
+      ],
+      "custom_css": [
+        ".crafted-container {max-width: 900px; display: block; margin-inline: auto;}"
+      ],
+      "settings": {
+        "heading_with_background_color": "We believe in more than just supplements... we believe in a way of life.",
+        "heading_without_background_color": "",
+        "header_text_background_color": "rgba(0,0,0,0)",
+        "header_text_with_background_color": "rgba(0,0,0,0)",
+        "content": "<p>Our values guide every decision we make, from the ingredients we choose to the relationships we build with our community.</p>",
+        "blocks_heading": "",
+        "top_heading": "OUR VALUES"
+      }
+    },
+    "55269daa-2d4e-4875-b06e-3e4cb6ecc75c": {
+      "type": "module-testimonial-slider",
+      "blocks": {
+        "a4faca7f-ec11-4ec7-9b4a-843a55e0a2dc": {
+          "type": "testimonial-item",
+          "settings": {
+            "testimonial_content": "Fuel Your Ambition, Nourish Your Life.",
+            "testimonial_author": "",
+            "testimonial_cta": ""
+          }
+        }
+      },
+      "block_order": [
+        "a4faca7f-ec11-4ec7-9b4a-843a55e0a2dc"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "#d8e7ed",
+        "testimonial_quote": "shopify://shop_images/Quote_a34d6af2-e718-468e-81d3-bfb31f3c8b95.svg"
+      }
+    },
+    "b6fa1659-1d66-4747-981b-312782d9446c": {
+      "type": "module-product-description",
+      "blocks": {
+        "e68cd97d-6abc-4a0f-aae9-cd1fd6c73066": {
+          "type": "USP",
+          "settings": {
+            "usp_heading": "Better Sourcing",
+            "usp_description": "We scour the globe for the most effective ingredients, both natural and lab-grown. Bonus: they’re in forms that your body can actually use.",
+            "uh_color": "#0d0e13",
+            "ud_color": "#373737"
+          }
+        },
+        "d4399dec-48d6-42b7-b3be-d2d51bfc4214": {
+          "type": "USP",
+          "settings": {
+            "usp_heading": "Rigorous Quality",
+            "usp_description": "We verify ingredients and every batch of finished goods using in-house and third party labs. We’ll never use fillers, bulking agents or proprietary blends.",
+            "uh_color": "#0d0e13",
+            "ud_color": "#373737"
+          }
+        },
+        "3b9ad323-b94e-4997-8b56-654c5ce144fc": {
+          "type": "USP",
+          "settings": {
+            "usp_heading": "Expert Formulations",
+            "usp_description": "We consult registered dieticians and biochemists to ensure that our formulas are balanced, effective, easy for your body to absorb and complementary.",
+            "uh_color": "#0d0e13",
+            "ud_color": "#373737"
+          }
+        },
+        "31377470-9173-47c1-95ca-47333374d59b": {
+          "type": "USP",
+          "settings": {
+            "usp_heading": "Real Transparency",
+            "usp_description": "You can trace every single batch we make on our site! We’ll show you what goes into your vitamins and how they did in our quality tests (hint: flying colors).",
+            "uh_color": "#0d0e13",
+            "ud_color": "#373737"
+          }
+        }
+      },
+      "block_order": [
+        "e68cd97d-6abc-4a0f-aae9-cd1fd6c73066",
+        "d4399dec-48d6-42b7-b3be-d2d51bfc4214",
+        "3b9ad323-b94e-4997-8b56-654c5ce144fc",
+        "31377470-9173-47c1-95ca-47333374d59b"
+      ],
+      "settings": {
+        "bg_image": "shopify://shop_images/Mission_BG_2x_b92b9e47-706b-447d-8235-bb5f8d21317e.png",
+        "m_image": "shopify://shop_images/Mission_BG_2xnew.png",
+        "heading": "We know you have a lot of choices when it comes to supplements. <b>Here’s how we’re different.</b>",
+        "h_color": "#131313",
+        "b_color": "#d8edd8"
+      }
+    },
+    "5fc51184-9d45-4579-8048-026d3346f877": {
+      "type": "module_experts",
+      "blocks": {
+        "34d5b9c5-863d-4d02-9ee2-4bb0f8f72c60": {
+          "type": "our_story",
+          "settings": {
+            "icon": "shopify://shop_images/Ellipse_-1.png",
+            "name": "Dr. Smith",
+            "position": "Pain Management Specialist, M.D.",
+            "r_image": "shopify://shop_images/smiling-healthy-middle-aged-50s-woman-taking-suppl-2021-09-02-14-46-44-utc_2x_f2722366-7216-4d55-80fa-98820391772f.png",
+            "t_color": "#0d0e13"
+          }
+        },
+        "d3d2b683-499d-41c4-bf79-da9bbd37b97d": {
+          "type": "our_story",
+          "settings": {
+            "icon": "shopify://shop_images/Ellipse_193.png",
+            "name": "Dr. John Adams",
+            "position": "Founder, Chief Medical Officer Hudson Medical Group",
+            "r_image": "shopify://shop_images/doctor-giving-patient-some-medicine-2021-08-29-04-27-37-utc_2x_82f5dc8e-15ad-4749-a4a8-7eb0993e4bed.png",
+            "t_color": "#0d0e13"
+          }
+        },
+        "a9f1f746-a5e3-481a-894d-3061dfa327fa": {
+          "type": "our_story",
+          "settings": {
+            "icon": "shopify://shop_images/Ellipse_-2.png",
+            "name": "Dr. Wilson",
+            "position": "Interventional Pain Physician",
+            "r_image": "shopify://shop_images/patient-listening-to-a-doctor-2021-10-20-03-37-37-utc_2x_1091dcb8-f5b4-415e-9f88-c6fcf2a3f1b1.png",
+            "t_color": "#0d0e13"
+          }
+        }
+      },
+      "block_order": [
+        "34d5b9c5-863d-4d02-9ee2-4bb0f8f72c60",
+        "d3d2b683-499d-41c4-bf79-da9bbd37b97d",
+        "a9f1f746-a5e3-481a-894d-3061dfa327fa"
+      ],
+      "settings": {
+        "section_bg": "shopify://shop_images/Comparison_BG_2x_1d88a25a-285d-484e-a741-fb79f5c0d0fe.png",
+        "heading": "Developed by nutritional experts and doctors",
+        "subheading": "",
+        "h_color": "#131313",
+        "s_color": "#0d0e13"
+      }
+    },
+    "eda363b2-15e1-4537-b2fd-5bd9bebb013b": {
+      "type": "newsletter",
+      "blocks": {
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Live 5AM community",
+            "heading_size": "h2"
+          }
+        },
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up for our newsletter and be the first to get exclusive offers, expert wellness tips, and insider access to new product launches.</p>"
+          }
+        },
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-heading-1",
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-paragraph-1",
+        "template--21270744531259__eda363b2-15e1-4537-b2fd-5bd9bebb013b-email_form-1"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subscription_BG_2x_9d027940-ac7b-4e88-9bb0-7f88b89fc88f.png",
+        "background_image_mobile": "shopify://shop_images/Subscription_BG_2x_cc084d46-73f5-433c-a915-fd01de9324f0.png",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "4997af07-067e-4643-ba54-7603d7b57546",
+    "47a5dbcb-78dc-48d0-a7c8-8476bc1ce551",
+    "7613a744-bdd0-4b28-8b8b-4c41bfca9fc7",
+    "4d6ecd5e-b80c-4d6c-8565-e0680514f663",
+    "45966d6d-387b-43db-a75e-2ea0a2474b88",
+    "55269daa-2d4e-4875-b06e-3e4cb6ecc75c",
+    "b6fa1659-1d66-4747-981b-312782d9446c",
+    "5fc51184-9d45-4579-8048-026d3346f877",
+    "eda363b2-15e1-4537-b2fd-5bd9bebb013b"
+  ]
+}

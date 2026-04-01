@@ -1,0 +1,101 @@
+<style>
+  .container-benefit {
+    background-color: {{ section.settings.background_color }}
+    ;
+  }
+  .conatiner-block-benefit img {
+    width: 50px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.icon_texts {
+    width: 69%;
+    margin: auto;
+    text-align: center;
+}
+@media(max-width: 768px) {
+.conatiner-block-benefit {
+  width: 36%;
+}
+
+.icon_container {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 30px;
+  justify-content: space-evenly;
+  column-gap: 2%;
+}
+.conatiner-block-benefit:nth-child(odd) {
+  margin-left: auto;
+}
+.benefits.container-spacer-50 {
+  padding: 15px 0;
+}
+.conatiner-block-benefit:nth-child(even) {
+  margin-right: auto;
+}
+.benefits.container-spacer-50 {
+  padding: 35px 0;
+}
+}
+</style>
+
+<div class="container-fluid container-benefit">
+  <div class="benefits container-spacer-50">
+    <div class="row flex space-evenly icon_container">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'benefits_content' -%}
+          <div class="conatiner-block-benefit">
+            {%- assign benefits_image = block.settings.benefits_image -%}
+            <span class="flex center-center pb-10">
+              <img
+                src="{{ benefits_image | image_url }}"
+                alt=""
+                height="30px"
+                width="50px">
+            </span>
+            <p class="text-md-2 m-0 icon_texts main_black">
+              {{ block.settings.title }}
+            </p>
+          </div>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Custom Benefit Ribbon",
+    "settings": [
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Benefits Content",
+        "type": "benefits_content",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "benefits_image",
+            "label": "Benefits Image"
+          }, {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Custom Benefit Ribbon"
+      }
+    ]
+  }
+{% endschema %}

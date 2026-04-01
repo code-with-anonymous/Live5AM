@@ -1,0 +1,1719 @@
+{% comment %}
+  High Performance Swiper Section
+  Tabs: Slide 1 (Productivity), Slide 2 (Sleep), Slide 3 (Habit Streak), Slide 4 (Energy)
+{% endcomment %}
+
+<style>
+    .hp-section {
+      padding-top: {{ section.settings.padding_top_desktop }}px;
+      padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+      background-color: {{ section.settings.section_bg_color }};
+    }
+
+    @media (max-width: 768px) {
+      .hp-section {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+    }
+
+    .hp-section  .page-width {
+      padding-right: 0px;
+    }
+
+    /* ─── Header Row ─── */
+    .hp-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-right:50px;
+    }
+
+    .hp-heading {
+      color: var(--black, #333);
+  font-family: "Josefin Sans";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 56px; /* 116.667% */
+  letter-spacing: -2px;
+  text-transform: capitalize;
+      {% comment %} color: {{ section.settings.heading_color }}; {% endcomment %}
+      max-width: 566px;
+      margin: 0;
+    }
+
+    /* ─── Swiper Nav Buttons ─── */
+    .hp-swiper-nav {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .hp-nav-btn {
+
+      background: white;
+      cursor: pointer;
+      border:0px;
+      padding:0px;
+    }
+
+
+
+  .hp-nav-btn svg {
+      width: 100%;
+      height: auto;
+      display: block;
+  }
+
+    /* ─── Swiper ─── */
+    .hp-swiper-wrap {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hp-swiper {
+      overflow: visible;
+    }
+
+    .hp-swiper .swiper-slide {
+      width: 260px;
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 3/4;
+      flex-shrink: 0;
+    }
+
+    /* ─── Slide Image ─── */
+    .slide-img-wrap {
+      position: absolute;
+      inset: 0;
+    }
+
+    .slide-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .slide-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.10) 55%, transparent 100%);
+    }
+
+    /* ─── Slide Content ─── */
+  .slide-content {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column-reverse;
+      padding: 0px;
+      color: #fff;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      gap: 24px;
+  }
+
+    /* Top Tag */
+  .slide-tag {
+  display: flex;
+  padding: 17px 24px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  border-radius: 600px;
+  border: 1px solid rgba(255, 255, 255, 0.23);
+  background: rgba(0, 0, 0, 0.30);
+  backdrop-filter: blur(17px);
+      top: 24px;
+      right: 24px;
+      position: absolute;
+color: #FFF;
+text-align: center;
+font-family: Poppins;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 15px; /* 93.75% */
+z-index:2;
+}
+
+/* Background */
+.arc-bg {
+  stroke: #C2C2C2;
+  stroke-width: 8.3232;
+  fill: none;
+  stroke-linecap: round;
+}
+
+.arc-progress {
+  stroke: #ffffff;
+  stroke-width: 8.3232;
+  fill: none;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1.5s ease;
+  transform: scaleX(-1);
+  transform-origin: center;
+  transform-box: fill-box;
+}
+    /* Bottom block */
+  .slide-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 24px;
+}
+
+    .slide-above-heading {
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.8;
+      margin-bottom: 4px;
+    }
+    .slide-heading { margin:0px;}
+
+    .slide-heading p {
+      color: var(--Color-3, #FFF);
+      font-family: Poppins;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 26px; /* 130% */
+      margin:0px;
+    }
+
+    /* ─── SLIDE 1 – Productivity Bar ─── */
+    .productivity-block {
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.23);
+      background: rgba(0, 0, 0, 0.20);
+      backdrop-filter: blur(17px);
+      padding: 17px 24px;
+    }
+
+    .prod-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 7px;
+    }
+
+    .prod-label {
+      color: var(--Color-3, #FFF);
+      text-align: center;
+      font-family: Poppins;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 26px; /* 162.5% */
+    }
+
+   .prod-delta {
+    color: var(--Color-3, #FFF);
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 0px;
+    margin: 0px;
+    position: absolute;
+    right: 28px;
+    top: 50%;
+    transform: translateY(-50%);
+        display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.cs-cd {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+    .prod-bar-track {
+      height: 5px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .prod-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #7EE8A2, #4FC3F7);
+      border-radius: 99px;
+      transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .prod-bar-fill.animated {
+      width: {{ section.blocks[0].settings.bar_percent | default: 70 }}%;
+    }
+
+    .prod-number {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .prod-value-row span {
+       color: var(--Color-3, #FFF);
+        font-family: Poppins;
+        font-size: 24.573px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 30.066px; /* 122.353% */
+    }
+    .prod-value-row {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        position: absolute;
+        justify-content: center;
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    div#progressSection {
+        position: relative;
+    }
+
+
+    /* ─── SLIDE 2 – Sleep (Icon + Number + Text) ─── */
+    .sleep-block {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 12px;
+      align-self: stretch;
+    }
+
+    .sleep-icon {
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.23);
+      background: rgba(0, 0, 0, 0.20);
+      backdrop-filter: blur(17px);
+      padding: 17px 24px;
+    }
+    .sleepy {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+
+
+    .sleep-info {
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.23);
+    background: rgba(0, 0, 0, 0.20);
+    backdrop-filter: blur(17px);
+    display: flex;
+    padding: 17px 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 10px;
+}
+.sleep-number-row span, .habit-number-row span {
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; /* 45px */
+    margin:0px;
+}
+
+    .sleep-delta {
+     color: var(--Color-3, #FFF);
+      font-family: Poppins;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 26px; /* 162.5% */
+      margin:0px;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .sleep-number-row {
+      display: flex;
+      align-items: baseline;
+      gap: 3px;
+    }
+
+    .sleep-number {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+
+
+    /* ─── SLIDE 3 – Habit Streak (Image + Richtext + Input Bar) ─── */
+    .habit-block {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+    }
+
+    .habit-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .habit-label {
+      color: #FFF;
+      font-family: Poppins;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 150%; /* 24px */
+      margin:0px;
+      min-width:max-content;
+    }
+
+    .habit-record-badge {
+      color: #FFF;
+      font-family: Poppins;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal; /* 18px */
+    }
+    .habit-record-top {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-start;
+        gap: 4px;
+        align-self: stretch;
+    }
+
+    .habit-number-row {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+
+
+
+    .habit-richtext {
+      font-size: 12px;
+      line-height: 1.5;
+      opacity: 0.85;
+      margin-bottom: 10px;
+    }
+
+    .habit-richtext p { margin: 0; }
+
+    /* Input stepper */
+    .habit-stepper {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      background: rgba(255,255,255,0.15);
+      border-radius: 99px;
+      overflow: hidden;
+      width: fit-content;
+    }
+
+    .habit-stepper-btn {
+      width: 32px;
+      height: 32px;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 400;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s;
+      flex-shrink: 0;
+    }
+
+    .habit-stepper-btn:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+    .habit-stepper-input {
+      width: 40px;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+    }
+    .habit-row {
+          display: flex;
+          justify-content: center;
+          align-items: flex-start;
+          gap: 12px;
+          align-self: stretch;
+    }
+    .habit-box {
+        display: flex;
+        padding: 17px 24px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.23);
+        background: rgba(0, 0, 0, 0.20);
+        backdrop-filter: blur(17px);
+    }
+
+    /* ─── SLIDE 4 – Energy Bar ─── */
+    .energy-block {
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.23);
+        background: rgba(0, 0, 0, 0.20);
+        backdrop-filter: blur(17px);
+        padding: 17px 24px;
+        flex-direction: column;
+        display: flex;
+        gap: 11px;
+    }
+
+    .energy-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .energy-label p {
+        color: #FFF;
+        font-family: Poppins;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 150%; /* 21px */
+        margin:0px;
+    }
+    .energy-label strong {
+       font-weight: 500;
+    }
+
+    .energy-bar-track {
+        height: 5px;
+        border-radius: 30px;
+        background: #D0D0D0;
+        overflow:hidden;
+    }
+
+    .energy-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #FFD580, #FF8A65);
+      border-radius: 99px;
+      transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .energy-bar-fill.animated {
+      width: {{ section.blocks[3].settings.bar_percent | default: 65 }}%;
+    }
+    .energy-bar-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .energy-bar-track {
+      flex: 1;
+      height: 6px;
+      background: #e0e0e0;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .energy-bar-fill {
+      height:100%;
+      border-radius: 30px;
+      background: #FFF;
+      width: 65%;
+      transition: width 0.3s;
+      display:block !important;
+    }
+    .energy-btn * {
+      cursor: pointer;
+    }
+    .energy-btn {
+      cursor: pointer;
+      border:0px;
+      background:transparent;
+      line-height:0px;
+
+      padding:0px;
+    }
+
+    .energy-desc p { margin: 0; }
+
+
+@media (max-width:768px) {
+
+  .hp-heading {
+      color: var(--black, #333);
+      text-align: center;
+      font-family: "Josefin Sans";
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: -2px;
+      text-transform: capitalize;
+  }
+  .hp-header {
+     padding-right:16px;
+     margin:0 0 24px;
+  }
+  .hp-swiper-nav {
+     display:none;
+  }
+  .slide-tag {
+    display: flex;
+    padding: 8px 13px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 600px;
+    border: 1px solid rgba(255, 255, 255, 0.23);
+    background: rgba(0, 0, 0, 0.30);
+    backdrop-filter: blur(17px);
+    top: 16px;
+    right: 16px;
+    position: absolute;
+    color: #FFF;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    z-index: 2;
+}
+
+.productivity-block {
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.23);
+    background: rgba(0, 0, 0, 0.20);
+    backdrop-filter: blur(17px);
+    padding: 13px 18px;
+}
+.prod-label {
+    color: var(--Color-3, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.prod-value-row span {
+    color: var(--Color-3, #FFF);
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 23.55px; /* 130.833% */
+}
+.prod-delta {
+    color: var(--Color-3, #FFF);
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 0px;
+    margin: 0px;
+    position: absolute;
+    right: 12px;
+    top: 35%;
+    transform: translateY(-40%);
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.prod-curve svg {
+    width: 100px;
+    height: 55px;
+}
+.prod-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+.slide-img-wrap img {
+   border-radius:8px;
+} 
+.slide-heading p {
+    color: var(--Color-3, #FFF);
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0px;
+}
+
+.hp-swiper .swiper-slide {
+    border-radius: 8px;
+}
+
+.habit-box {
+    padding: 12.565px 17.739px;
+    border-radius: 6px;
+}
+.sleep-number-row span, .habit-number-row span {
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; /* 27px */
+}
+
+
+.sleep-info {
+  padding: 14.043px 19.826px;
+}
+    .sleep-icon img {
+        width: 55px;
+        height: 55px;
+        object-fit: cover;
+    }
+img.habit-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+img.habit-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+.habit-number-row {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    margin-bottom: 0px;
+}
+.habit-label {
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0px;
+    min-width: max-content;
+}
+img.record-icon {
+    width: 10px;
+    height: 11px;
+}
+
+.hp-swiper-nav {
+        display: flex;
+        position: absolute;
+        bottom: -40px;
+        z-index: 3;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 16px;
+}
+
+.sleep-icon {
+  padding: 12.565px 17.739px;
+  border-radius:6px;
+}
+.csp-gtn {
+    position: relative;
+    padding: 0 0 30px;
+}
+
+}
+
+
+</style>
+
+<section class="hp-section" id="section-{{ section.id }}">
+  <div class="page-width">
+    <div class=csp-gtn>
+    <!-- Header -->
+    <div class="hp-header">
+      <h2 class="hp-heading">{{ section.settings.heading }}</h2>
+      <div class="hp-swiper-nav">
+        <button class="hp-nav-btn hp-prev" aria-label="Previous">
+          {% render 'csp-prev' %}
+        </button>
+        <button class="hp-nav-btn hp-next" aria-label="Next">
+          {% render 'csp-next' %}
+        </button>
+      </div>
+    </div>
+
+    <!-- Swiper -->
+    <div class="hp-swiper-wrap">
+      <div class="swiper hp-swiper" id="hp-swiper-{{ section.id }}">
+        <div class="swiper-wrapper">
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'slide_productivity' -%}
+                <div class="swiper-slide" {{ block.shopify_attributes }}>
+                  {%- if block.settings.tag != blank -%}
+                    <span class="slide-tag">{{ block.settings.tag }}</span>
+                  {%- endif -%}
+                  <div class="slide-img-wrap">
+                    {%- if block.settings.image_desktop != blank -%}
+                      <picture>
+                        {%- if block.settings.image_mobile != blank -%}
+                          <source
+                            media="(max-width: 768px)"
+                            srcset="{{ block.settings.image_mobile | image_url: width: 600 }}"
+                          >
+                        {%- endif -%}
+                        <img
+                          src="{{ block.settings.image_desktop | image_url: width: 800 }}"
+                          alt="{{ block.settings.image_desktop.alt | escape }}"
+                          loading="lazy"
+                        >
+                      </picture>
+                    {%- else -%}
+                      <div style="width:100%;height:100%;background:#2a2a2a;"></div>
+                    {%- endif -%}
+                    <div class="slide-overlay"></div>
+                  </div>
+                  <div class="slide-content">
+                    <div class="slide-bottom">
+                      {%- if block.settings.above_heading != blank -%}
+                        <div class="slide-above-heading">{{ block.settings.above_heading }}</div>
+                      {%- endif -%}
+                      {%- if block.settings.heading != blank -%}
+                        <h3 class="slide-heading">{{ block.settings.heading }}</h3>
+                      {%- endif -%}
+                      <div
+                        class="productivity-block js-observe-prod"
+                        data-target="{{ block.settings.bar_percent | default: 70 }}"
+                        data-number="{{ block.settings.number_value | default: '6.5' }}"
+                      >
+                        <div class="cs-cd">
+                        <div class="prod-label-row">
+                          <span class="prod-label">{{ block.settings.bar_label | default: 'Productivity' }}</span>
+                        </div>
+                        {% comment %} {%  render 'pogress-svg' %} {% endcomment %}
+                         <div class="prod-curve" id="progressSection">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="145" height="77" viewBox="0 0 145 77" fill="none">
+                            <!-- Background -->
+                            <path
+                              d="M140.107 72.1339C140.107 63.2076 138.349 54.3687 134.933 46.1218C131.517 37.875 126.51 30.3817 120.198 24.0699C113.887 17.758 106.393 12.7512 98.1464 9.33525C89.8996 5.9193 81.0607 4.16113 72.1344 4.16113C63.2081 4.16113 54.3692 5.9193 46.1223 9.33525C37.8755 12.7512 30.3822 17.758 24.0704 24.0699C17.7585 30.3818 12.7517 37.875 9.33574 46.1219C5.91979 54.3687 4.16162 63.2076 4.16162 72.1339"
+                              class="arc-bg"
+                            />
+                            <!-- Progress -->
+                            <path
+                              d="M140.107 72.1339C140.107 63.2076 138.349 54.3687 134.933 46.1218C131.517 37.875 126.51 30.3817 120.198 24.0699C113.887 17.758 106.393 12.7512 98.1464 9.33525C89.8996 5.9193 81.0607 4.16113 72.1344 4.16113C63.2081 4.16113 54.3692 5.9193 46.1223 9.33525C37.8755 12.7512 30.3822 17.758 24.0704 24.0699C17.7585 30.3818 12.7517 37.875 9.33574 46.1219C5.91979 54.3687 4.16162 63.2076 4.16162 72.1339"
+                              class="arc-progress"
+                            />
+                          </svg>
+                          <div class="prod-value-row">
+                          <span class="prod-number">
+                            <span
+                              class="js-count-number"
+                              data-target="{{ block.settings.number_value }}"
+                              >0</span
+                            >
+                          </span>
+                          <span class="prod-unit">{{ block.settings.number_unit | default: 'hrs' }}</span>
+                        </div>
+                        </div>
+                        
+                          {%- if block.settings.bar_delta != blank -%}
+                            <span class="prod-delta">
+                               <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                                <path d="M3.73609 7.89242L9.07984 2.54867C9.13498 2.49347 9.20047 2.44967 9.27255 2.41979C9.34463 2.38991 9.42189 2.37453 9.49992 2.37453C9.57794 2.37453 9.65521 2.38991 9.72729 2.41979C9.79937 2.44967 9.86485 2.49347 9.91999 2.54867L15.2637 7.89242C15.3752 8.00383 15.4377 8.15494 15.4377 8.3125C15.4377 8.47006 15.3752 8.62117 15.2637 8.73258C15.1523 8.84399 15.0012 8.90658 14.8437 8.90658C14.6861 8.90658 14.535 8.84399 14.4236 8.73258L10.0937 4.40192L10.0937 16.0312C10.0937 16.1887 10.0311 16.3397 9.91976 16.4511C9.80841 16.5624 9.65739 16.625 9.49991 16.625C9.34244 16.625 9.19142 16.5624 9.08007 16.4511C8.96872 16.3397 8.90616 16.1887 8.90616 16.0312L8.90617 4.40191L4.57624 8.73258C4.46483 8.84399 4.31373 8.90658 4.15616 8.90658C3.99861 8.90658 3.8475 8.84399 3.73609 8.73258C3.62468 8.62117 3.56208 8.47006 3.56208 8.3125C3.56208 8.15494 3.62468 8.00383 3.73609 7.89242Z" fill="white"/>
+                              </svg>
+                              {{ block.settings.bar_delta }}
+                            </span>
+                          {%- endif -%}
+                      </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              {%- when 'slide_sleep' -%}
+                <div class="swiper-slide" {{ block.shopify_attributes }}>
+                   {%- if block.settings.tag != blank -%}
+                      <span class="slide-tag">{{ block.settings.tag }}</span>
+                    {%- endif -%}
+                  <div class="slide-img-wrap">
+                    {%- if block.settings.image_desktop != blank -%}
+                      <picture>
+                        {%- if block.settings.image_mobile != blank -%}
+                          <source
+                            media="(max-width: 768px)"
+                            srcset="{{ block.settings.image_mobile | image_url: width: 600 }}"
+                          >
+                        {%- endif -%}
+                        <img
+                          src="{{ block.settings.image_desktop | image_url: width: 800 }}"
+                          alt="{{ block.settings.image_desktop.alt | escape }}"
+                          loading="lazy"
+                        >
+                      </picture>
+                    {%- else -%}
+                      <div style="width:100%;height:100%;background:#1a1a2e;"></div>
+                    {%- endif -%}
+                    <div class="slide-overlay"></div>
+                  </div>
+                  <div class="slide-content">
+                   
+                    <div class="slide-bottom">
+                      {%- if block.settings.above_heading != blank -%}
+                        <div class="slide-above-heading">{{ block.settings.above_heading }}</div>
+                      {%- endif -%}
+                      {%- if block.settings.heading != blank -%}
+                        <h3 class="slide-heading">{{ block.settings.heading }}</h3>
+                      {%- endif -%}
+                      <div class="sleep-block">
+                        <div class="sleep-icon">
+                            {%- if block.settings.icon_image != blank -%}
+                              
+                              <img 
+                                src="{{ block.settings.icon_image | image_url }}" 
+                                alt="icon"
+                                loading="lazy"
+                                width="36"
+                                height="36"
+                                class="sleepy"
+                              >
+
+                            {%- endif -%}
+
+                          </div>
+                        <div class="sleep-info">
+                          {%- if block.settings.number_delta != blank -%}
+                            <div class="sleep-delta">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                                <path d="M3.73609 7.89242L9.07984 2.54867C9.13498 2.49347 9.20047 2.44967 9.27255 2.41979C9.34463 2.38991 9.42189 2.37453 9.49992 2.37453C9.57794 2.37453 9.65521 2.38991 9.72729 2.41979C9.79937 2.44967 9.86485 2.49347 9.91999 2.54867L15.2637 7.89242C15.3752 8.00383 15.4377 8.15494 15.4377 8.3125C15.4377 8.47006 15.3752 8.62117 15.2637 8.73258C15.1523 8.84399 15.0012 8.90658 14.8437 8.90658C14.6861 8.90658 14.535 8.84399 14.4236 8.73258L10.0937 4.40192L10.0937 16.0312C10.0937 16.1887 10.0311 16.3397 9.91976 16.4511C9.80841 16.5624 9.65739 16.625 9.49991 16.625C9.34244 16.625 9.19142 16.5624 9.08007 16.4511C8.96872 16.3397 8.90616 16.1887 8.90616 16.0312L8.90617 4.40191L4.57624 8.73258C4.46483 8.84399 4.31373 8.90658 4.15616 8.90658C3.99861 8.90658 3.8475 8.84399 3.73609 8.73258C3.62468 8.62117 3.56208 8.47006 3.56208 8.3125C3.56208 8.15494 3.62468 8.00383 3.73609 7.89242Z" fill="white"/>
+                              </svg>
+                              {{ block.settings.number_delta }}
+                            </div>
+                          {%- endif -%}
+                          <div class="sleep-number-row">
+                            <span class="sleep-number js-count-number" data-target="{{ block.settings.number_value | default: '8' }}">{{ block.settings.number_value | default: '8' }}</span>
+                            <span class="sleep-unit">{{ block.settings.number_unit | default: 'Hours' }}</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              {%- when 'slide_habit' -%}
+                <div class="swiper-slide" {{ block.shopify_attributes }}>
+                   {%- if block.settings.tag != blank -%}
+                      <span class="slide-tag">{{ block.settings.tag }}</span>
+                    {%- endif -%}
+                  <div class="slide-img-wrap">
+                    {%- if block.settings.image_desktop != blank -%}
+                      <picture>
+                        {%- if block.settings.image_mobile != blank -%}
+                          <source
+                            media="(max-width: 768px)"
+                            srcset="{{ block.settings.image_mobile | image_url: width: 600 }}"
+                          >
+                        {%- endif -%}
+                        <img
+                          src="{{ block.settings.image_desktop | image_url: width: 800 }}"
+                          alt="{{ block.settings.image_desktop.alt | escape }}"
+                          loading="lazy"
+                        >
+                      </picture>
+                    {%- else -%}
+                      <div style="width:100%;height:100%;background:#1a2e1e;"></div>
+                    {%- endif -%}
+                    <div class="slide-overlay"></div>
+                  </div>
+                  <div class="slide-content">
+                   
+                    <div class="slide-bottom">
+
+                        {%- if block.settings.above_heading != blank -%}
+                          <div class="slide-above-heading">{{ block.settings.above_heading }}</div>
+                        {%- endif -%}
+
+                        {%- if block.settings.heading != blank -%}
+                          <h3 class="slide-heading">{{ block.settings.heading }}</h3>
+                        {%- endif -%}
+
+                        <!-- ✅ NEW TWO BOX ROW -->
+                        <div class="habit-row">
+
+                          <!-- 🔹 Box 1: Habit Streak -->
+                          <div class="habit-box habit-box-left">
+                            
+                            <span class="habit-label">
+                              {{ block.settings.streak_label | default: 'Habit streak' }}
+                            </span>
+
+                            {%- if block.settings.streak_image != blank -%}
+                              <img 
+                                src="{{ block.settings.streak_image | image_url: width: 80 }}" 
+                                alt="streak icon"
+                                class="habit-icon"
+                              >
+                            {%- else -%}
+                              <!-- fallback icon -->
+                              <div class="habit-icon-default"></div>
+                            {%- endif -%}
+
+                          </div>
+
+                          <!-- 🔹 Box 2: Record -->
+                          <div class="habit-box habit-box-right">
+
+                            <div class="habit-record-top">
+                              {%- if block.settings.record_icon != blank -%}
+                                <img 
+                                  src="{{ block.settings.record_icon | image_url: width: 40 }}" 
+                                  alt="record icon"
+                                  class="record-icon"
+                                >
+                              {%- endif -%}
+
+                              <span class="habit-record-badge">
+                                {{ block.settings.badge_text | default: 'New record' }}
+                              </span>
+                            </div>
+
+                            <div class="habit-number-row">
+                              <span class="habit-number js-count-number" data-target="{{ block.settings.number_value | default: '21' }}">
+                                {{ block.settings.number_value | default: '21' }}
+                              </span>
+                              <span class="habit-unit">
+                                {{ block.settings.number_unit | default: 'days' }}
+                              </span>
+                            </div>
+
+                          </div>
+
+                        </div>
+
+                      </div>
+                  </div>
+                </div>
+
+              {%- when 'slide_energy' -%}
+                <div class="swiper-slide" {{ block.shopify_attributes }}>\
+                   {%- if block.settings.tag != blank -%}
+                      <span class="slide-tag">{{ block.settings.tag }}</span>
+                    {%- endif -%}
+                  <div class="slide-img-wrap">
+                    {%- if block.settings.image_desktop != blank -%}
+                      <picture>
+                        {%- if block.settings.image_mobile != blank -%}
+                          <source
+                            media="(max-width: 768px)"
+                            srcset="{{ block.settings.image_mobile | image_url: width: 600 }}"
+                          >
+                        {%- endif -%}
+                        <img
+                          src="{{ block.settings.image_desktop | image_url: width: 800 }}"
+                          alt="{{ block.settings.image_desktop.alt | escape }}"
+                          loading="lazy"
+                        >
+                      </picture>
+                    {%- else -%}
+                      <div style="width:100%;height:100%;background:#2e1a0e;"></div>
+                    {%- endif -%}
+                    <div class="slide-overlay"></div>
+                  </div>
+                  <div class="slide-content">
+                    <div class="slide-bottom">
+                      {%- if block.settings.above_heading != blank -%}
+                        <div class="slide-above-heading">{{ block.settings.above_heading }}</div>
+                      {%- endif -%}
+                      {%- if block.settings.heading != blank -%}
+                        <h3 class="slide-heading">{{ block.settings.heading }}</h3>
+                      {%- endif -%}
+                      <div
+                        class="energy-block js-observe-energy"
+                        data-target="{{ block.settings.bar_percent | default: 65 }}"
+                      >
+                        <div class="energy-label-row">
+                          <span class="energy-label">
+                            {{- block.settings.bar_label | default: 'Recharging... Balanced energy' -}}
+                          </span>
+                        </div>
+                        <div class="energy-bar-container">
+                          <button class="energy-btn cs-minus">
+                            {% render 'csp-minus' %}
+                          </button>
+                          <div class="energy-bar-track">
+                            <div class="energy-bar-fill" style="width: {{ block.settings.bar_percent | default: 65 }}%;"></div>
+                          </div>
+                          <button class="energy-btn cs-plus">
+                               {% render 'csp-add' %}
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+        </div>
+        <!-- /swiper-wrapper -->
+      </div>
+      <!-- /swiper -->
+    </div>
+    <!-- /hp-swiper-wrap -->
+  </div>
+  </div>
+  <!-- /page-width -->
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // ─── Init Swiper ───
+    var swiper = new Swiper('#hp-swiper-{{ section.id }}', {
+      slidesPerView: 1.2,
+      spaceBetween: 16,
+      grabCursor: true,
+
+      navigation: {
+        prevEl: '#section-{{ section.id }} .hp-prev',
+        nextEl: '#section-{{ section.id }} .hp-next',
+      },
+
+      breakpoints: {
+        768: {
+          slidesPerView: 2.2,
+          spaceBetween: 20,
+        },
+        1024: {
+          slidesPerView: 3.0,
+          spaceBetween: 22,
+        },
+        1200: {
+          slidesPerView: 3.8,
+          spaceBetween: 24,
+        },
+      },
+    });
+
+    // ─── Intersection Observer for Animations ───
+    var observed = new Set();
+
+    function animateProductivity(el) {
+      var fill = el.querySelector('.prod-bar-fill');
+      var counter = el.querySelector('.js-count-number');
+
+      if (!fill || !counter) return; // safety fix
+
+      var target = parseFloat(el.dataset.target) || 70;
+      var numTarget = parseFloat(el.dataset.number) || 6.5;
+      var isFloat = el.dataset.number && el.dataset.number.includes('.');
+      var duration = 1200;
+      var start = null;
+
+      fill.style.width = target + '%';
+
+      function step(ts) {
+        if (!start) start = ts;
+        var progress = Math.min((ts - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        var current = numTarget * eased;
+
+        counter.textContent = isFloat ? current.toFixed(1) : Math.round(current);
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          counter.textContent = isFloat ? numTarget.toFixed(1) : Math.round(numTarget);
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    function animateEnergy(el) {
+      var fill = el.querySelector('.energy-bar-fill');
+      if (!fill) return; // safety fix
+
+      var target = parseFloat(el.dataset.target) || 65;
+      fill.style.width = target + '%';
+    }
+
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && !observed.has(entry.target)) {
+            observed.add(entry.target);
+
+            var el = entry.target;
+
+            if (el.classList.contains('js-observe-prod')) {
+              animateProductivity(el);
+            }
+
+            if (el.classList.contains('js-observe-energy')) {
+              animateEnergy(el);
+            }
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+
+    document
+      .querySelectorAll('#section-{{ section.id }} .js-observe-prod, #section-{{ section.id }} .js-observe-energy')
+      .forEach(function (el) {
+        io.observe(el);
+      });
+  });
+
+  
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const section = document.querySelector("#progressSection");
+  const progress = document.querySelector(".arc-progress");
+
+  const totalLength = progress.getTotalLength();
+  progress.style.strokeDasharray = totalLength;
+  progress.style.strokeDashoffset = totalLength;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        progress.style.strokeDashoffset = totalLength * 0.30;
+        observer.unobserve(section);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  observer.observe(section);
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  console.log('DOM fully loaded'); // Check if script runs
+
+  const container = document.querySelector('.energy-block');
+  console.log('Container:', container); // Should log the container element
+
+  if (!container) return console.error('No .energy-block found!');
+
+  const fill = container.querySelector('.energy-bar-fill');
+  console.log('Fill element:', fill);
+
+  const plusBtn = container.querySelector('.cs-plus');
+  const minusBtn = container.querySelector('.cs-minus');
+  console.log('Plus button:', plusBtn);
+  console.log('Minus button:', minusBtn);
+
+  if (!fill || !plusBtn || !minusBtn) {
+    return console.error('One or more elements not found!');
+  }
+
+  // Get initial percentage from style or default
+  let percent = parseInt(fill.style.width) || 0;
+  console.log('Initial percent:', percent);
+
+  plusBtn.addEventListener('click', () => {
+    percent = Math.min(100, percent + 5);
+    fill.style.width = percent + '%';
+    console.log('Plus clicked, new percent:', percent);
+  });
+
+  minusBtn.addEventListener('click', () => {
+    percent = Math.max(0, percent - 5);
+    fill.style.width = percent + '%';
+    console.log('Minus clicked, new percent:', percent);
+  });
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  function animateNumber(el, target, duration) {
+    var isFloat = String(target).includes('.');
+    var start = null;
+
+    function step(ts) {
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var current = target * eased;
+      el.textContent = isFloat ? current.toFixed(1) : Math.round(current);
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = isFloat ? target.toFixed(1) : Math.round(target);
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  var observed = new Set();
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting || observed.has(entry.target)) return;
+      observed.add(entry.target);
+      var counter = entry.target;
+      var target = parseFloat(counter.dataset.target) || 0;
+      animateNumber(counter, target, 1200);
+    });
+  }, { threshold: 0.4 });
+
+  document.querySelectorAll('.js-count-number').forEach(function (el) {
+    io.observe(el);
+  });
+
+});
+</script>
+
+{% schema %}
+{
+  "name": "High Performance Section",
+  "tag": "section",
+  "class": "hp-performance-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "High Performance Should Feel Sustainable"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Desktop Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top (Desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom (Desktop)",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "header",
+      "content": "Mobile Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "header",
+      "content": "Swiper Navigation SVGs"
+    },
+    {
+      "type": "html",
+      "id": "prev_svg",
+      "label": "Previous Button SVG",
+      "default": "<svg viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M11 13L7 9l4-4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "type": "html",
+      "id": "next_svg",
+      "label": "Next Button SVG",
+      "default": "<svg viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M7 5l4 4-4 4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide_productivity",
+      "name": "Slide – Productivity",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Images"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_desktop",
+          "label": "Desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "header",
+          "content": "Text"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Top Tag",
+          "default": "Stay focused"
+        },
+        {
+          "type": "text",
+          "id": "above_heading",
+          "label": "Above Heading (small text)"
+        },
+        {
+          "type": "richtext",
+          "id": "heading",
+          "label": "Card Heading",
+        },
+        {
+          "type": "header",
+          "content": "Productivity Bar"
+        },
+        {
+          "type": "text",
+          "id": "bar_label",
+          "label": "Bar Label",
+          "default": "Productivity"
+        },
+        {
+          "type": "text",
+          "id": "bar_delta",
+          "label": "Delta / Change Text (e.g. ↑+18%)",
+          "default": "↑+18%"
+        },
+        {
+          "type": "range",
+          "id": "bar_percent",
+          "label": "Bar Fill %",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 70
+        },
+        {
+          "type": "text",
+          "id": "number_value",
+          "label": "Number Value (e.g. 6.5)",
+          "default": "6.5"
+        },
+        {
+          "type": "text",
+          "id": "number_unit",
+          "label": "Number Unit (e.g. hrs)",
+          "default": "hrs"
+        }
+      ]
+    },
+    {
+      "type": "slide_sleep",
+      "name": "Slide – Sleep",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Images"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_desktop",
+          "label": "Desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_image",
+          "label": "Icon Image"
+        },
+        {
+          "type": "header",
+          "content": "Text"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Top Tag",
+          "default": "Sleep better"
+        },
+        {
+          "type": "text",
+          "id": "above_heading",
+          "label": "Above Heading (small text)"
+        },
+        {
+          "type": "richtext",
+          "id": "heading",
+          "label": "Card Heading",
+        },
+        {
+          "type": "header",
+          "content": "Icon + Number"
+        },
+        {
+          "type": "text",
+          "id": "number_delta",
+          "label": "Delta Text (e.g. ↑+9%)",
+          "default": "↑+9%"
+        },
+        {
+          "type": "text",
+          "id": "number_value",
+          "label": "Number Value",
+          "default": "8"
+        },
+        {
+          "type": "text",
+          "id": "number_unit",
+          "label": "Unit Text",
+          "default": "Hours"
+        }
+      ]
+    },
+    {
+      "type": "slide_habit",
+      "name": "Slide – Habit Streak",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Images"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_desktop",
+          "label": "Desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "header",
+          "content": "Text"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Top Tag",
+          "default": "Healthy Habits"
+        },
+        {
+          "type": "text",
+          "id": "above_heading",
+          "label": "Above Heading (small text)"
+        },
+        {
+          "type": "richtext",
+          "id": "heading",
+          "label": "Card Heading",
+        },
+        {
+          "type": "header",
+          "content": "Streak Stats"
+        },
+        {
+          "type": "text",
+          "id": "streak_label",
+          "label": "Streak Label",
+          "default": "Habit streak"
+        },
+        {
+          "type": "text",
+          "id": "badge_text",
+          "label": "Badge Text (e.g. New record)",
+          "default": "New record"
+        },
+        {
+          "type": "text",
+          "id": "number_value",
+          "label": "Number Value",
+          "default": "21"
+        },
+        {
+          "type": "text",
+          "id": "number_unit",
+          "label": "Unit Text",
+          "default": "days"
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "Description (Richtext)",
+          "default": "<p>Build lasting routines that stick</p>"
+        },
+        {
+          "type": "image_picker",
+          "id": "streak_image",
+          "label": "Streak Icon Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "record_icon",
+          "label": "Record Icon"
+        },
+      ]
+    },
+    {
+      "type": "slide_energy",
+      "name": "Slide – Energy",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Images"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_desktop",
+          "label": "Desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "header",
+          "content": "Text"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Top Tag",
+          "default": "Feel Energetic"
+        },
+        {
+          "type": "text",
+          "id": "above_heading",
+          "label": "Above Heading (small text)"
+        },
+        {
+          "type": "richtext",
+          "id": "heading",
+          "label": "Card Heading",
+        },
+        {
+          "type": "header",
+          "content": "Energy Bar"
+        },
+        {
+          "type": "richtext",
+          "id": "bar_label",
+          "label": "Bar Label",
+        },
+        {
+          "type": "range",
+          "id": "bar_percent",
+          "label": "Bar Fill %",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 65
+        },
+        {
+          "type": "richtext",
+          "id": "richtext",
+          "label": "Description (Richtext)",
+          "default": "<p>Fewer spikes, stable energy levels throughout the day</p>"
+        },
+        {
+          "type": "header",
+          "content": "Stepper Input"
+        },
+        {
+          "type": "number",
+          "id": "stepper_default",
+          "label": "Default Value",
+          "default": 21
+        },
+        {
+          "type": "number",
+          "id": "stepper_min",
+          "label": "Min Value",
+          "default": 0
+        },
+        {
+          "type": "number",
+          "id": "stepper_max",
+          "label": "Max Value",
+          "default": 365
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "High Performance Section",
+      "blocks": [
+        { "type": "slide_productivity" },
+        { "type": "slide_sleep" },
+        { "type": "slide_habit" },
+        { "type": "slide_energy" }
+      ]
+    }
+  ]
+}
+{% endschema %}

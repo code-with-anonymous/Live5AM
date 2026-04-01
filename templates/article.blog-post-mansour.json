@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "blog_show_date": true,
+            "blog_show_author": true,
+            "blog_show_category": true
+          }
+        },
+        "featured_image": {
+          "type": "featured_image",
+          "settings": {
+            "image_height": "small",
+            "blog_default": "shopify://shop_images/close-up-girl-taking-a-jelly-capsule-vitamin-2022-11-11-23-53-55-utc_2x_4a856d88-db01-4f9c-92e5-625600776560.png"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "featured_image",
+        "content"
+      ],
+      "settings": {
+        "background": "shopify://shop_images/Blog_BG_2x_6918f873-a640-425a-9948-7ae4fe6644b8.png"
+      }
+    },
+    "b86bf6e9-5427-438d-a10f-f8e87ede7327": {
+      "type": "newsletter",
+      "blocks": {
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Live 5AM community",
+            "heading_size": "h2"
+          }
+        },
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up to our newsletter and be the first to know about new product launches, life changing stories, and health tips.</p>"
+          }
+        },
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-heading-1",
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-paragraph-1",
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-email_form-1"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subscription_BG.png",
+        "background_image_mobile": "shopify://shop_images/Subscription_BG_2x_cc084d46-73f5-433c-a915-fd01de9324f0.png",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "b86bf6e9-5427-438d-a10f-f8e87ede7327"
+  ]
+}

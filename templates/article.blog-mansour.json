@@ -1,0 +1,67 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "header": {
+      "type": "article-header-split",
+      "settings": {
+        "show_tags": true
+      }
+    },
+    "main": {
+      "type": "main-article-sidebar",
+      "settings": {
+        "product_1": "magnesium-l-threonate",
+        "product_2": "nmn-600mg",
+        "product_3": "live-5am-rhodiola-rosea-200-mg"
+      }
+    },
+    "b86bf6e9-5427-438d-a10f-f8e87ede7327": {
+      "type": "newsletter",
+      "blocks": {
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Live 5AM community",
+            "heading_size": "h2"
+          }
+        },
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up to our newsletter and be the first to know about new product launches, life changing stories, and health tips.</p>"
+          }
+        },
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-heading-1",
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-paragraph-1",
+        "template--20954342588731__b86bf6e9-5427-438d-a10f-f8e87ede7327-email_form-1"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subscription_BG.png",
+        "background_image_mobile": "shopify://shop_images/Subscription_BG_2x_cc084d46-73f5-433c-a915-fd01de9324f0.png",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "header",
+    "main",
+    "b86bf6e9-5427-438d-a10f-f8e87ede7327"
+  ]
+}

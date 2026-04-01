@@ -1,0 +1,281 @@
+
+{{ 'module-mission.css' | asset_url | stylesheet_tag }}
+{% liquid
+  assign right_image = section.settings.right_image
+  assign background = section.settings.bg_image
+  assign heading = section.settings.heading
+  assign subheading = section.settings.subheading
+%}
+
+{% for block in section.blocks %}
+  {% assign subheading = block.settings.subheading %}
+  {% assign heading = block.settings.heading %}
+  {% assign content = block.settings.content %}
+  {% assign text_alignment = block.settings.text_alignment %}
+{% endfor %}
+
+<section id="{{ section.id }}" class="mission_section">
+  <div id="mission_section" class="mission__wrapper container max_section_width">
+    <div class="mission-container flex">
+      <div class="mission-column flex-basis">  
+        {% if section.settings.bg_image != blank %}      
+          <img class="bg-img" src="{{ section.settings.bg_image | image_url }}" />
+        {% endif %}
+        <div class="mission-text-container">
+          <h2 class="mission-text">{{ section.settings.content }}</h2>
+          <p class="mission__description">{{ section.settings.description }}</p>
+          <div class="list-container">
+              {%- for block in section.blocks -%}
+                    {%- if block.type == "our_story" -%}
+                      <div class="list-wrapper flex {{ block.settings.text_alignment }}" style="text-align: {{ block.settings.text_alignment }};">
+                    {%- elsif block.type == "our_mission" -%}
+                      <div class="list-wrapper flex {{ block.settings.text_alignment }}" style="text-align: {{ block.settings.text_alignment }};">
+                    {%- endif -%}
+                      <div class="list-wrapper-column">
+                          <p class="list-item-content text-md-2 remove-spacing head_col" style="font-weight:700;">{{ block.settings.subheading }}</p>
+                          <h3 class="list-item-heading h2 head_col">{{ block.settings.heading }}</h3>
+                          <p class="list-item-content text-lg odo">{{ block.settings.content }}</p>
+                      </div>
+                  </div>
+              {%- endfor -%}
+          </div>
+        </div>
+      </div>
+      <div class="mission-column image flex-basis">
+        {% if section.settings.right_image != blank %}
+          <img src="{{ section.settings.right_image | image_url }}" alt="" class="mission-img">
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mission_section .list-wrapper-column {
+    margin: 5px 0;
+  }
+  .mission-container {
+    padding: 50px 0;
+  }
+  #{{ section.id }} .list-wrapper-column .list-item-heading + .list-item-content{
+      width: 90%;
+      margin-top: 0px;
+  }
+  #{{ section.id }} .right .list-wrapper-column .list-item-content{
+    margin-left: auto;
+  }
+  #{{ section.id }} .mission-column:last-child, .mission-text-container{
+      margin: 45px;
+  }
+  #{{ section.id }} .mission-column{
+      position: relative;
+  }
+  #{{ section.id }} .mission-column:first-child>img{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      overflow: visible;
+  }
+  #{{ section.id }} .mission-column:last-child img{
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 25px;
+  }
+  .list-item__icon-number {
+    width: 33px;
+    height: 33px;
+    background: #00aeef;
+    text-align: center;
+    line-height: 35px;
+    border-radius: 50px;
+    margin: 15px 0;
+    color: #fff;
+  }
+  .list-wrapper {
+    gap: 20px;
+  }
+  .mission-text-container .list-item-heading {
+    margin-bottom: 15px;
+    font-weight: 500;
+    margin-top:2px;
+    width: 95%;
+  }
+  .right h3.list-item-heading.h2.head_col {
+    margin-left: auto;
+  }
+  .mission__description {
+    margin: 0;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .mission-text {
+    margin-bottom: 10px;
+  }
+  #template--21316940235067__7613a744-bdd0-4b28-8b8b-4c41bfca9fc7 .mission-column:last-child {
+    margin: 20px 70px 20px 20px;
+}
+  @media(max-width: 768px) {
+    .mission-text-container .list-item-heading {
+      width: 100%;
+    }
+    .list-wrapper {
+      flex-direction: column;
+     }
+     .list-container .list-wrapper:nth-child(2) .mission-column.image {
+      display:none;
+    }
+    .mission-container {
+      padding: 0;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+    #{{ section.id }} .mission-column:last-child {
+      margin: 0px;
+    }
+    .list-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+  }
+    .mission-text-container {
+      margin: 0;
+      padding: 25px 20px;
+    }
+    #{{ section.id }} .mission-column:last-child img{
+      position: unset;
+    }
+    #{{ section.id }} .list-wrapper-column .list-item-heading + .list-item-content{
+      width: 100%;
+      margin-bottom: 0;
+    }
+    .mission_section .list-wrapper {
+      text-align: center!important;
+  }
+  
+  .list-item-content {
+      font-size: 16px;
+      line-height: 24px;
+  }
+  
+  img.mission-img {
+      padding: 0 20px 50px;
+  }
+  }
+</style>
+{% schema %}
+    {
+    "name": "Mission/Story",
+    "class": "mission",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "right_image",
+        "label": "Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "bg_image",
+        "label": "Column Background Image"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Our Story",
+        "type": "our_story",
+        "settings": [
+            {
+            "type": "text",
+            "id": "subheading",
+            "label": "Sub Heading",
+            "default": "OUR STORY"
+            },
+          {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Just the good stuff."
+          },
+          {
+            "type": "textarea",
+            "id": "content",
+            "label": "Content",
+            "default": "Empowering high achievers to reach their fullest potential through science-backed, personalized nutrition. At Live 5AM, we craft supplements that align with your unique lifestyle, fostering well-being, peak performance, and a harmonious balance between work and family."
+          },
+          {
+            "type": "select",
+            "label": "Text Alignment",
+            "id": "text_alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              }
+            ],
+            "default": "left"
+          }
+        ]
+      },
+      {
+        "name": "Our Mission",
+        "type": "our_mission",
+        "settings": [
+          {
+            "type": "text",
+            "id": "subheading",
+            "label": "Sub Heading",
+            "default": "OUR MISSION"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Empowering success, health, and happiness"
+          },
+          {
+            "type": "textarea",
+            "id": "content",
+            "label": "Content",
+            "default": "To become a global leader in personalized nutrition, inspiring a community of entrepreneurs, professionals, athletes, and working parents to embrace a life of achievement, health, and happiness. We envision a world where nutrition is not one-size-fits-all but an individualized pathway to success."
+          },
+          {
+            "type": "select",
+            "label": "Text Alignment",
+            "id": "text_alignment",
+            "options": [
+              {
+                "value": "left",
+                "label": "Left"
+              },
+              {
+                "value": "right",
+                "label": "Right"
+              },
+              {
+                "value": "center",
+                "label": "Center"
+              }
+            ],
+            "default": "right"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Mission/Story"
+      }
+    ]
+  }  
+  {% endschema %}

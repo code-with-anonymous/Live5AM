@@ -1,0 +1,211 @@
+/* .col-inner-notes {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+} */
+
+.featured-product .product__media-list {
+  width: 100%;
+  margin: 0;
+  padding-bottom: 0;
+}
+
+.expect-block {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.reviews{
+  /* text-decoration: none; */
+  color: #5B5953;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: .35px;
+}
+
+/* .dev-note-container {
+  background-color: #FF3F3F;
+}
+
+.for-client-note {
+  background-color: #FFEC3F;
+} */
+
+.rating-li {
+  list-style: none;
+}
+
+.featured-product .product-media-container {
+  margin-bottom: var(--media-shadow-vertical-offset);
+  max-width: 100%;
+}
+
+.featured-product .product__media-item {
+  padding-left: 0;
+  width: 100%;
+}
+
+.featured-product .product__media-item:not(:first-child) {
+  display: none;
+}
+
+.featured-product .placeholder-svg {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.background-secondary .featured-product {
+  padding: 2.5rem;
+}
+
+.featured-product .share-button:nth-last-child(2) {
+  display: inline-flex;
+}
+
+.share-button+.product__view-details {
+  display: inline-flex;
+  float: right;
+  align-items: center;
+}
+
+.share-button+.product__view-details::after {
+  content: '';
+  clear: both;
+  display: table;
+}
+.featured__mobile-image {
+  display: none;
+}
+p.featured-product__expect-header {
+  color: #5B5953;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 30px;
+}
+.expect-item svg {
+  max-height: 20px!important;
+  max-width: 20px!important;
+  overflow: hidden;
+}
+
+p.featured-product__expect-header {
+  color: #5B5953;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  margin-top: 30px;
+}
+
+.expect-item p.ml-10.x-0.text-md-2 {
+  color: #5B5953;
+  font-size: 13px;
+  line-height: 18px;
+  margin: 0;
+  margin-left: 3%;
+  width: 80%;
+}
+button.btn-full-primary.featured_button, button.btn-sm-primary.featured_button {
+  padding: 14px 32px!important;
+  font-weight: 700;
+}
+
+.product__info-wrapper .row_button {
+  padding-top: 40px;
+}
+@media screen and (min-width: 750px) {
+  .featured-product .product__media-item {
+    padding-bottom: 0;
+  }
+
+  .background-secondary .featured-product {
+    padding: 5rem;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .background-secondary .featured-product:not(.product--no-media)>.product__info-wrapper {
+    padding: 0 0 0 5rem;
+  }
+
+  .background-secondary .featured-product:not(.product--no-media).product--right>.product__info-wrapper {
+    padding: 0 5rem 0 0;
+  }
+
+  .featured-product:not(.product--no-media)>.product__info-wrapper {
+    padding: 0 7rem;
+  }
+
+  .background-secondary .featured-product {
+    padding: 6rem 7rem;
+    position: relative;
+    z-index: 1;
+  }
+}
+a.reviews.reviews_redirection {
+  cursor: pointer;
+}
+.add_to_cart_button button {
+  padding: 14px 32px!important;
+  font-weight: 700;
+  background: #00AEEF;
+  padding: 10px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  color: #fff;
+  text-transform: uppercase;
+  border: solid 1px transparent;
+  letter-spacing: 1.4px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  display: block;
+  max-width: 100%;
+}
+
+.add_to_cart_button {
+  width: 48%;
+}
+span.truck {
+  margin-top: -10px;
+}
+@media screen and (max-width: 768px) {
+  .expect-item p.ml-10.x-0.text-md-2 {
+    font-size: 14px;
+  }
+.title_prod h2, span.price-item.price-item--regular  {
+  width: 100%;
+  font-size: 24px!important;
+  line-height: 30px;
+  margin-bottom: -10px;
+}
+p.x-0.font-medium.py-10.text-lg.odo { 
+  margin-top: -15px;
+}
+.title_prod {
+  margin: 0;
+}
+
+.featured-custom a.reviews {
+  font-size: 12px;
+  line-height:  16px;
+  letter-spacing: 0.3px;
+}
+
+.featured-custom li.rating-li {
+  font-size: 12px;
+}
+}
+@media screen and (max-width: 580px) {
+  .title_prod h2, span.price-item.price-item--regular {
+    width: 95%;
+    }
+
+    p.x-0.font-medium.py-10.text-lg.odo {
+        margin-top: 0px;
+    }
+}

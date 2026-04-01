@@ -1,0 +1,374 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 4,
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "rich_text_dqcxRD": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4bcaeM": {
+          "type": "heading",
+          "settings": {
+            "heading": "🧊 The Quiet Power: Your Calm, Recharged",
+            "heading_size": "h2"
+          }
+        },
+        "text_p7T8Rf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You’re steady, intuitive, and grounded. You’re the calm in the chaos—the one others rely on. But holding it all together comes at a cost.</p><p><strong>Sound familiar?</strong></p><p>You’re likely:</p><ul><li>Drained by nonstop interaction</li><li>Craving silence and spaciousness in your mind</li><li>Avoiding overstimulation but sometimes stalling your momentum</li></ul><h3>💡 Your 5AM Energy Formula</h3><p>We curated this pack to help you <strong>restore deeply</strong>, not just rest.</p><ul><li><strong>Magnesium Bisglycinate</strong> – supports better sleep and physical recovery</li><li><strong>Rhodiola Rosea</strong> – helps regulate emotions and strengthen your resilience</li></ul><h3>🌿 Fuel Stillness with Strength</h3><p>This isn’t about doing more—it’s about recovering better.<br/>Give yourself permission to recharge and move with intention.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4bcaeM",
+        "text_p7T8Rf"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "featured_collection_bmxwTB": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "Your Starter Pack",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": true,
+        "description_style": "body",
+        "collection": "{{ collection }}",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "2b48f62b-6c6d-48bb-89c7-54f51ca116a2": {
+      "type": "module-shop-products",
+      "blocks": {
+        "7bdfa46f-0078-486d-aa75-cbdcdadfd8e4": {
+          "type": "product-item",
+          "settings": {
+            "coming_soon": false,
+            "prod_item": "magnesium-bisglycinate-200mg",
+            "column_bg": "#cdd68b",
+            "prod_image": "shopify://shop_images/Main_Image_MG_240.png",
+            "star_image": "shopify://shop_images/Stars-1.svg",
+            "star_rating": "(108)",
+            "prod_title": "Magnesium Bisglycinate 200 mg",
+            "prod_weight": "",
+            "prod_description": "",
+            "btn_color": "#6f7b19",
+            "fbtn_text": "View Product",
+            "fbtn_url": "shopify://products/magnesium-bisglycinate-200mg",
+            "sbtn_text": "",
+            "sbtn_url": "shopify://pages/contact"
+          }
+        },
+        "product_item_4HktBX": {
+          "type": "product-item",
+          "settings": {
+            "coming_soon": false,
+            "prod_item": "",
+            "column_bg": "#d8e7ed",
+            "star_rating": "(5)",
+            "prod_title": "Lorem I-psum Dolor",
+            "prod_weight": "(144mg)",
+            "prod_description": "Lorem ipsum dolor sit met",
+            "btn_color": "#00aeef",
+            "fbtn_text": "View Product",
+            "fbtn_url": "",
+            "sbtn_text": "Add to Cart",
+            "sbtn_url": ""
+          }
+        },
+        "f1a1c94f-9a5d-4bc3-ba57-fb0eb5e85d69": {
+          "type": "product-item",
+          "settings": {
+            "coming_soon": false,
+            "prod_item": "live-5am-rhodiola-rosea-200-mg",
+            "column_bg": "#d8edd8",
+            "prod_image": "shopify://shop_images/Main_Image_3a8fd0fb-c7f8-43f1-9c6c-f0950c1e3c4f.png",
+            "star_image": "shopify://shop_images/Stars-1.svg",
+            "star_rating": "(28)",
+            "prod_title": "Rhodiola Rosea 200 mg",
+            "prod_weight": "",
+            "prod_description": "",
+            "btn_color": "#8cc68c",
+            "fbtn_text": "View Product",
+            "fbtn_url": "",
+            "sbtn_text": "Be the First To Know",
+            "sbtn_url": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "7bdfa46f-0078-486d-aa75-cbdcdadfd8e4",
+        "product_item_4HktBX",
+        "f1a1c94f-9a5d-4bc3-ba57-fb0eb5e85d69"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "0b882d94-af79-4894-9e7e-169db7417a2e": {
+      "type": "uniquely-crafted",
+      "blocks": {
+        "2dec4e3b-0086-4637-b768-8e8aea2da172": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Icon-3.svg",
+            "title": "No Soy, Sugar,<br>Gluten or Dairy"
+          }
+        },
+        "6f507ccf-e2fa-4f10-a39a-3fd0f7bc431f": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Icon-1.svg",
+            "title": "Vegan and <br> Non-GMO"
+          }
+        },
+        "85b05387-a23d-4e6d-ba6e-a0dbbc0d7dca": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Icon-2.svg",
+            "title": "No Artificial <br> Additives"
+          }
+        },
+        "97380e1a-8f3e-49e7-a019-90ed4df5d1fa": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Icon_b0dac11a-9c3d-4a44-b993-53d420396605.svg",
+            "title": "NSF GMP <br> Certified Facility"
+          }
+        },
+        "fc06099d-6572-4878-aded-2817333c478a": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Icon-4.svg",
+            "title": "Third Party <br> Lab Tested"
+          }
+        }
+      },
+      "block_order": [
+        "2dec4e3b-0086-4637-b768-8e8aea2da172",
+        "6f507ccf-e2fa-4f10-a39a-3fd0f7bc431f",
+        "85b05387-a23d-4e6d-ba6e-a0dbbc0d7dca",
+        "97380e1a-8f3e-49e7-a019-90ed4df5d1fa",
+        "fc06099d-6572-4878-aded-2817333c478a"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Do you know",
+        "heading_without_background_color": "what's in your supplement?",
+        "header_text_background_color": "rgba(0,0,0,0)",
+        "header_text_with_background_color": "#f4f7c5",
+        "content": "<p>Say goodbye to one-size-fits-all solutions and embrace tailored supplements that support your unique health goals.</p>",
+        "blocks_heading": "",
+        "top_heading": ""
+      }
+    },
+    "a49e4ebc-168c-4647-9425-b2d2373710a1": {
+      "type": "transparency",
+      "blocks": {
+        "d9afb0d8-a5d3-431f-a7ca-3947a9fe744b": {
+          "type": "list",
+          "settings": {
+            "list_number": "1",
+            "heading": "Supplements aligned with your unique health goals",
+            "content": ""
+          }
+        },
+        "a3ea3097-17f0-4a9c-813b-5dcbbd3aaa73": {
+          "type": "list",
+          "settings": {
+            "list_number": "2",
+            "heading": "Optimized for your diet and lifestyle",
+            "content": ""
+          }
+        },
+        "04276180-913e-463c-a2d8-8b5f037dd526": {
+          "type": "list",
+          "settings": {
+            "list_number": "3",
+            "heading": "A balanced approach to mind, body, and soul",
+            "content": ""
+          }
+        },
+        "83a204d7-7357-40d4-a2b6-56b15e1bb7cc": {
+          "type": "list",
+          "settings": {
+            "list_number": "4",
+            "heading": "Evidence-based solutions for peak performace.",
+            "content": ""
+          }
+        },
+        "9b5a55ad-54a2-41d7-b98f-610507cb28d3": {
+          "type": "list",
+          "settings": {
+            "list_number": "5",
+            "heading": "Take control of your health with tailored nutrition.",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "d9afb0d8-a5d3-431f-a7ca-3947a9fe744b",
+        "a3ea3097-17f0-4a9c-813b-5dcbbd3aaa73",
+        "04276180-913e-463c-a2d8-8b5f037dd526",
+        "83a204d7-7357-40d4-a2b6-56b15e1bb7cc",
+        "9b5a55ad-54a2-41d7-b98f-610507cb28d3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg": "shopify://shop_images/Ingredients_BG_2x_c98b4f2f-9401-4ef7-8bf2-7d47d6073c9c.png",
+        "section_mobile_bg": "shopify://shop_images/Perks_Image_2x_41442dff-9e0e-4bb1-9694-61bc2b2fce39.png",
+        "heading": "<span class=\"highlight highlight--lime\">The perks</span> of tailored nutrition",
+        "content": "The perks of tailored nutrition",
+        "description": "Unlock your well-being's full potential with personalized nutrition designed just for you."
+      }
+    },
+    "26e59ec4-a788-4590-9478-0cdf82f6732e": {
+      "type": "module-testimonial-slider",
+      "blocks": {
+        "58ad7ddb-1156-4238-abab-0302af27d0e9": {
+          "type": "testimonial-item",
+          "settings": {
+            "testimonial_content": "A game-changer for me. Enhanced my focus and energy like nothing else. A must-have for any high achiever.",
+            "star_rating": "shopify://shop_images/Stars.png",
+            "testimonial_author": "Samantha J.",
+            "testimonial_cta": "Originally posted on Magnesium L-Threonate"
+          }
+        },
+        "15a9b577-eeb2-46e8-977f-6cbc3079a2fb": {
+          "type": "testimonial-item",
+          "settings": {
+            "testimonial_content": "A game-changer for me. Enhanced my focus and energy like nothing else. A must-have for any high achiever.",
+            "star_rating": "shopify://shop_images/Stars-2.svg",
+            "testimonial_author": "Samathan J.",
+            "testimonial_cta": "Originally posted on Magnesium L-Threonate"
+          }
+        },
+        "aa3cce59-1b8a-42d7-a1d5-2fdf10f6faae": {
+          "type": "testimonial-item",
+          "settings": {
+            "testimonial_content": "A game-changer for me. Enhanced my focus and energy like nothing else. A must-have for any high achiever.",
+            "star_rating": "shopify://shop_images/Stars-1.svg",
+            "testimonial_author": "John Doe",
+            "testimonial_cta": "Originally posted on Magnesium L-Threonate"
+          }
+        }
+      },
+      "block_order": [
+        "58ad7ddb-1156-4238-abab-0302af27d0e9",
+        "15a9b577-eeb2-46e8-977f-6cbc3079a2fb",
+        "aa3cce59-1b8a-42d7-a1d5-2fdf10f6faae"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "#f4f7c5",
+        "testimonial_quote": "shopify://shop_images/Quote.svg"
+      }
+    },
+    "400b64a8-23df-4a93-9ea8-d13394e028ed": {
+      "type": "newsletter",
+      "blocks": {
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Live 5AM community",
+            "heading_size": "h2"
+          }
+        },
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up for our newsletter and be the first to get exclusive offers, expert wellness tips, and insider access to new product launches.</p>"
+          }
+        },
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-heading-1",
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-paragraph-1",
+        "template--20954342555963__400b64a8-23df-4a93-9ea8-d13394e028ed-email_form-1"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/Subscription_BG_2x_9d027940-ac7b-4e88-9bb0-7f88b89fc88f.png",
+        "background_image_mobile": "shopify://shop_images/Subscription_BG_2x_cc084d46-73f5-433c-a915-fd01de9324f0.png",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "rich_text_dqcxRD",
+    "featured_collection_bmxwTB",
+    "2b48f62b-6c6d-48bb-89c7-54f51ca116a2",
+    "0b882d94-af79-4894-9e7e-169db7417a2e",
+    "a49e4ebc-168c-4647-9425-b2d2373710a1",
+    "26e59ec4-a788-4590-9478-0cdf82f6732e",
+    "400b64a8-23df-4a93-9ea8-d13394e028ed"
+  ]
+}

@@ -1,0 +1,578 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "ba777167-fcf6-4e71-b630-1cf302befb9f": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "judge_me_reviews_preview_badge_BL4z8t": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_FBnmhC": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "rating",
+        "ba777167-fcf6-4e71-b630-1cf302befb9f",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share",
+        "judge_me_reviews_preview_badge_BL4z8t",
+        "judge_me_reviews_preview_badge_FBnmhC"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_sticky_info": true,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "media_position": "right",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "show",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "0acca0bb-908f-4baa-953f-4cbbefa35754": {
+      "type": "module-featured-product",
+      "blocks": {
+        "04bbeaef-6263-4d48-8203-b89540c20ea9": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_JPkn4m": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "514ee581-f704-424a-a370-87b21b2cc1ff": {
+          "type": "description",
+          "settings": {}
+        },
+        "37722337-9faf-4f0b-9a51-b947672a3844": {
+          "type": "product_desc_block",
+          "disabled": true,
+          "settings": {
+            "icon_image1": "shopify://shop_images/Path_34765.svg",
+            "icon_text1": "<p><strong>Supports Healthy Aging</strong></p>",
+            "icon_image2": "shopify://shop_images/Path_34765.svg",
+            "icon_text2": "<p><strong>Supports NAD+ Levels</strong></p>",
+            "icon_image3": "shopify://shop_images/Path_34765.svg",
+            "icon_text3": "<p><strong>Enhance Cellular Energy</strong></p>",
+            "icon_image4": "shopify://shop_images/Path_34765.svg",
+            "icon_text4": "<p><strong>Brain & Body Support</strong></p>"
+          }
+        },
+        "variant_picker_fU3eM4": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "f45818f7-8de0-4658-8993-5e11a9797585": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "d6a66ee8-7189-429b-bb57-f6ae962c2332": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "BENEFITS",
+            "content": "• Helps in energy metabolism and in tissue formation. <br>\n• Helps in the development and maintenance of bones and teeth.<br>\n• Helps to maintain proper muscle function, including the heart muscle.<br>\n• Helps to maintain normal electrolyte balance.<br>\n• Source of electrolyte for the maintenance of good health."
+          }
+        },
+        "031cc50c-4551-4bb3-a690-5ce7e57bd704": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "HOW TO USE",
+            "content": "• Take 3 capsules 1 time a day"
+          }
+        },
+        "bf8f0e2c-43b9-4d4d-82ee-033a72fa9f36": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "INGREDIENTS",
+            "content": "• <b>Medicinal Ingredients:</b> Magnesium (Magnesium L-threonate) 200 mg<br>\n• <b> Non-medicinal Ingredients:</b> Hypromellose, Magnesium Searate <br>"
+          }
+        }
+      },
+      "block_order": [
+        "04bbeaef-6263-4d48-8203-b89540c20ea9",
+        "judge_me_reviews_preview_badge_JPkn4m",
+        "514ee581-f704-424a-a370-87b21b2cc1ff",
+        "37722337-9faf-4f0b-9a51-b947672a3844",
+        "variant_picker_fU3eM4",
+        "f45818f7-8de0-4658-8993-5e11a9797585",
+        "d6a66ee8-7189-429b-bb57-f6ae962c2332",
+        "031cc50c-4551-4bb3-a690-5ce7e57bd704",
+        "bf8f0e2c-43b9-4d4d-82ee-033a72fa9f36"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "475d48b9-c953-4c3f-97b0-e943487435a6": {
+      "type": "custom-benefits",
+      "blocks": {
+        "cec3085b-da6d-417f-80bb-3c2fa2b30c6f": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/ChatGPT_Image_Jun_1_2025_02_31_27_PM_4cd6ec30-1172-4bf9-8067-4c8d85ff376c.png",
+            "title": "Made in Canada"
+          }
+        },
+        "9cdbded4-3a4a-4507-978e-7e75caaceb5c": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_02.png",
+            "title": "GMP Certified Facility"
+          }
+        },
+        "90edcb1a-19ba-4970-b6d1-78fb8ec984d4": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_03.png",
+            "title": "Money Saving Subscriptions"
+          }
+        },
+        "d590a2cd-bdfb-4e8b-bc7b-fd2a6cded27d": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_04.png",
+            "title": "Third Party Lab Tested"
+          }
+        }
+      },
+      "block_order": [
+        "cec3085b-da6d-417f-80bb-3c2fa2b30c6f",
+        "9cdbded4-3a4a-4507-978e-7e75caaceb5c",
+        "90edcb1a-19ba-4970-b6d1-78fb8ec984d4",
+        "d590a2cd-bdfb-4e8b-bc7b-fd2a6cded27d"
+      ],
+      "settings": {
+        "background_color": "#d8e7ed"
+      }
+    },
+    "f03b1542-d9d8-4f22-8cb1-e07b910614aa": {
+      "type": "custom-discover-accordion",
+      "blocks": {
+        "faq_contents_PVpWkF": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "faq_contents_9rDprK": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "e7390489-ce89-4459-accb-168ce5bedd70": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "About Shilajit",
+            "description": "<p>Shilajit is a brown/black tar-like exudate that seeps from sedimentary rocks in mountainous regions worldwide, most notably in the Himalayas.Accordingly, shilajit has been called “sweat of mountains” or “mountain blood”. Shilajit is formed through the gradual decomposition of plant and animal compounds by microorganisms, and its composition (and biological activity) can vary with geographic location and environmental factors. </p><p>The main components of shilajit include fulvic acid, <em>dibenzo-α-pyrones</em> (DBPs) (also known as urolithins), <em>DBP chromoproteins</em> (DCPs), humic acid, and over 40 trace minerals; the first three are considered the principal active ingredients. Shilajit is known for its antioxidant and anti-inflammatory properties, and has a long history of use in traditional folk medicine, where it is utilized for a wide range of ailments. In Ayurvedic medicine, shilajit is considered a <em>rasayana</em>, meaning it’s believed to enhance vitality and longevity.</p>"
+          }
+        },
+        "faq_contents_XNBTJt": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "faq_contents_WGCpCh": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "169f7b3d-6666-40b9-ae23-52437e00eb01": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "How It Works",
+            "description": "<p>Exactly how shilajit works in the body is largely unknown, but it appears to involve various mechanisms. The principal active compounds in shilajit — fulvic acid, DBPs, and DCPs — are potent antioxidants that seem to enhance the body’s antioxidant capacity and reduce oxidative stress, which may be behind many of the observed effects of shilajit. </p><p>For example, shilajit has been found to increaseblood levels of antioxidant enzymes(e.g., superoxide dismutase, glutathione peroxidase, catalase), increase levels of the body’s own antioxidants (e.g.,glutathione,vitamin C,vitamin E), and reduce malondialdehyde. Shilajit seems to support tissue integrity at least in part by inducing the expression of genes involved in the production of extracellular matrix proteins (e.g.,collagen, elastin, fibronectin) and blood vessel formation.</p>"
+          }
+        },
+        "faq_contents_B4xCYx": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "a96891a9-598c-434d-b132-1eeb2a767847": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "Main Drawbacks",
+            "description": "<p>Shilajit seems to be quite safe, with no evidence of toxicity based on the available human and animal data. However, using shilajit that has not been properly processed/purified is not advised, as it may contain mycotoxins, heavy metals, and other potentially harmful compounds.</p>"
+          }
+        },
+        "5974fa75-e8e6-4aa0-b87e-0c829181f655": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "Cautions and Warnings",
+            "description": "<p></p><ul><li>Consult a health care practitioner prior to use if you have diabetes or are taking medication to regulate blood sugar levels.</li><li>Consult a health care practitioner if symptoms persist or worsen. </li><li>Consult a health care practitioner if you have benign prostate hypertrophy and/or prostate cancer. </li><li>Do not use if you have kidney disorders, gout, or gouty arthritis. </li><li>Do not use if you are susceptible to kidney stone formation. </li><li>Based on Ayurveda, do not use with hot-natured foods. </li><li>Do not use if the seal is broken or missing.</li></ul><p></p>"
+          }
+        },
+        "6c7dd969-978d-470b-924d-1c9bb4ecc766": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "Studies",
+            "description": "<p>Magnesium is an essential dietary nutrient and is one of the most abundant minerals in the body. Magnesium acts as an electrolyte and is a cofactor for more than 300 enzymes. Magnesium is required for energy (ATP) production, glucose metabolism, DNA and protein synthesis, nerve conduction, bone health, and cardiovascular regulation, among other functions. It also plays a crucial role in the synthesis and activation of vitamin D. Dietary sources of magnesium include dark green leafy vegetables, nuts and seeds, legumes, whole grains, and meat/fish such as salmon, chicken, and beef.[4] Many foods such as breakfast cereals and bread are fortified with magnesium. It appears that approximately 20%–40% of the dietary magnesium that enters the body becomes bioavailable.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_contents_PVpWkF",
+        "faq_contents_9rDprK",
+        "e7390489-ce89-4459-accb-168ce5bedd70",
+        "faq_contents_XNBTJt",
+        "faq_contents_WGCpCh",
+        "169f7b3d-6666-40b9-ae23-52437e00eb01",
+        "faq_contents_B4xCYx",
+        "a96891a9-598c-434d-b132-1eeb2a767847",
+        "5974fa75-e8e6-4aa0-b87e-0c829181f655",
+        "6c7dd969-978d-470b-924d-1c9bb4ecc766"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_image": "shopify://shop_images/Comparison_BG_2x_1d88a25a-285d-484e-a741-fb79f5c0d0fe.png",
+        "title": "Discover more about this supplement.",
+        "background_color": ""
+      }
+    },
+    "image_banner_9qWbyF": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_KidFQV": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KidFQV"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Module_1_c82f9481-6dbb-473b-84a6-c40b866d9763.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_7ReCjx": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Module_2_5275a72f-4059-4d9a-a86e-e6816edf43f8.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_GwH9HK": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Module_3_81d4079f-6acb-4c06-84c4-92f0a1041a46.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "video_xdkHGa": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video": "shopify://files/videos/MAGNESIUM-VIDEO4.mp4",
+        "video_url": "",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "17170278129194e040": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_qMmT8h": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "real_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_qMmT8h"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "99e3ff04-f855-4817-98ee-ead202fd320a": {
+      "type": "UGC-Slider",
+      "blocks": {
+        "d7576dd0-ed34-4f53-aa8f-292b1d38ce41": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6240_2x_0723c2cf-63d3-4510-8dcd-2e5a1c6139de.png"
+          }
+        },
+        "bc8d9b66-c79f-4a83-92e4-7cabb49260be": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6241_2x_9734ed69-c3a5-4348-b6bb-d220cc96e5f4.png"
+          }
+        },
+        "73806500-e7c2-46cf-8edf-e4e86bbabe3e": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6239_2x_14adee0c-d55f-406e-af3c-8ab435271afc.png"
+          }
+        },
+        "0dcb9b71-4565-48aa-a26f-74abb6ac2bbc": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6242_2x_ea8f5441-c146-4eb3-aba3-fd346d5b28c9.png"
+          }
+        },
+        "6f25b017-cd45-4fe3-8205-71056f0270d3": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6240_2x_0723c2cf-63d3-4510-8dcd-2e5a1c6139de.png"
+          }
+        },
+        "8b9bad1d-3421-4954-9b33-15427b9ce257": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6241_2x_9734ed69-c3a5-4348-b6bb-d220cc96e5f4.png"
+          }
+        },
+        "bd776b9c-1110-4233-a649-1410eb7cce15": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6239_2x_14adee0c-d55f-406e-af3c-8ab435271afc.png"
+          }
+        },
+        "d1325780-3c83-4513-9473-948ff3c3bd91": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6242_2x_ea8f5441-c146-4eb3-aba3-fd346d5b28c9.png"
+          }
+        }
+      },
+      "block_order": [
+        "d7576dd0-ed34-4f53-aa8f-292b1d38ce41",
+        "bc8d9b66-c79f-4a83-92e4-7cabb49260be",
+        "73806500-e7c2-46cf-8edf-e4e86bbabe3e",
+        "0dcb9b71-4565-48aa-a26f-74abb6ac2bbc",
+        "6f25b017-cd45-4fe3-8205-71056f0270d3",
+        "8b9bad1d-3421-4954-9b33-15427b9ce257",
+        "bd776b9c-1110-4233-a649-1410eb7cce15",
+        "d1325780-3c83-4513-9473-948ff3c3bd91"
+      ],
+      "settings": {
+        "title_with_background_color": "A healthy start",
+        "title_background_color": "#d8e7ed",
+        "title_without_background_color": "to every day!",
+        "description": "Follow us on Instagram and Facebook @Live5AM and unlock the opportunity to showcase your wellness journey! 📸✨ Tag us in your share your life-changing stories, and become a part of our community.",
+        "show_facebook_icon": false,
+        "show_instagram_icon": false,
+        "facebook_link": ""
+      }
+    },
+    "176212427724880e63": {
+      "type": "apps",
+      "blocks": {
+        "spark_spotlight_carousal_3FX7C6": {
+          "type": "shopify://apps/spark/blocks/spotlight-carousal/3eb8b961-42bd-4d42-a091-9b8e4c877d96",
+          "settings": {
+            "show_videos_dynamically": false,
+            "auto_play_video_next_video": false,
+            "feed_title": "",
+            "title_alignment": "center",
+            "show_play_button": false,
+            "show_views": false,
+            "show_arrow_buttons": true,
+            "product_card_status": "hidden",
+            "show_video_title": false,
+            "border_radius": 16,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "product_card_border_radius": 12,
+            "product_card_image_border_radius": 8,
+            "show_compare_at_price": true,
+            "product_card_btn_actn": "product_details",
+            "product_card_btn_text": "Shop",
+            "product_card_btn_background_color": "#000000",
+            "product_card_btn_text_color": "#FFFFFF",
+            "product_card_btn_border_radius": 24
+          }
+        }
+      },
+      "block_order": [
+        "spark_spotlight_carousal_3FX7C6"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "0acca0bb-908f-4baa-953f-4cbbefa35754",
+    "475d48b9-c953-4c3f-97b0-e943487435a6",
+    "176212427724880e63",
+    "f03b1542-d9d8-4f22-8cb1-e07b910614aa",
+    "image_banner_9qWbyF",
+    "image_banner_7ReCjx",
+    "image_banner_GwH9HK",
+    "video_xdkHGa",
+    "17170278129194e040",
+    "related-products",
+    "99e3ff04-f855-4817-98ee-ead202fd320a"
+  ]
+}

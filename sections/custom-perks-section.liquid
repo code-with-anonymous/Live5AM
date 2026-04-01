@@ -1,0 +1,129 @@
+{%- style -%}
+.perks *{
+  font-family: 'Josefin Sans';
+}
+.perks{
+  width: 50%;
+}
+.perks h2{
+  font-size: 30px;
+  font-weight: 700;
+}
+.perks p{
+  font-size: 14px;
+}
+.list-inner {
+    display: flex;
+    align-items: center;
+}
+.list-inner span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    background-color: #00AEEF;
+    width: 33px;
+    height: 33px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    border-radius: 20px;
+}
+.list-inner h3 {
+    font-size: 16px;
+    font-weight: 700;
+    width: 90%;
+}
+.perks-container{
+  background-image: url("https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Ingredients_BG.png?v=1694419349");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.perks-container .container{
+  padding: 50px 0;
+}
+.perks .text-bg-color{
+        background-color: {{ section.settings.header_text_background_color }};
+        border-radius: 25px;
+        padding: 0 3px 0 10px;
+        margin-right: 5px;
+    }
+@media (max-width: 768px){
+  .perks {
+    width: 100%;
+}
+}
+{%- endstyle -%}
+
+
+<section id="{{ section.id }}" class="perks-container page-width">
+<div class="container">
+  <div class="perks">
+    <h2><span class="text-bg-color">{{ section.settings.blocks_heading_with_bg }}</span>{{ section.settings.blocks_heading_without_bg }}</h2>
+    <p>{{ section.settings.content }}</p>
+    {%- for block in section.blocks -%}
+      <div class="list-container">
+          <div class="list-inner">
+              <span>{{ block.settings.number }}</span>
+              <h3 class="perks-blocks-heading">{{ block.settings.title }}</h3>
+          </div>
+      </div>
+  {%- endfor -%}
+  </div>
+  <div class="perks">
+  </div>
+</div>
+</section>
+
+{% schema %}
+{
+  "name": "Perks Section",
+  "settings": [
+  {
+      "type": "text",
+      "label": "Blocks Heading With Backgorund",
+      "id": "blocks_heading_with_bg"
+  },
+  {
+    "type": "text",
+    "label": "Blocks Heading Without Backgorund",
+    "id": "blocks_heading_without_bg"
+},
+{
+  "type": "color",
+  "id": "header_text_background_color",
+  "label": "Header text background color"
+},
+  {
+    "type": "richtext",
+    "id": "content",
+    "label": "Content"
+}
+  ],
+  "blocks": [
+    {
+      "name": "list block",
+      "type": "list_block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Perks Section"
+    }
+  ]
+}
+{% endschema %}

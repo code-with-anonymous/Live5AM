@@ -1,0 +1,249 @@
+{% liquid
+    assign heading_color = section.settings.heading_color
+    assign enable_search = section.settings.enable_search
+    assign bg_image = section.settings.bg_image
+%}
+
+{{ 'module-faq-filtering.css' | asset_url | stylesheet_tag }}
+
+<style>
+    #module-faq-filtering-{{ section.id }} .faq-filter__question,
+    #module-faq-filtering-{{ section.id }} .module-faq__answer,
+    #module-faq-filtering-{{ section.id }} .faq-filter__category-heading {
+        color: {{ heading_color }};
+    }
+    #module-faq-filtering-{{ section.id }} .module-faq-filtering__wrapper {
+        background: url('{{ bg_image | image_url }}');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    @media (max-width: 768px) {
+        #module-faq-filtering-{{ section.id }} .module-faq-filtering__wrapper {
+            background-position: left;
+        }
+    }
+</style>
+
+<div id="module-faq-filtering-{{ section.id }}" class="module-faq-filtering">
+    <div class="module-faq-filtering__wrapper">
+        <div class="module-faq-filtering__container d-flex">
+            <div class="module-faq-filtering__filter-container sticky-container">
+                <div class="sticky-element">
+                    <div class="module-faq-filtering__categories">
+                        <button class="category-all active">View All</button>
+                        {% for block in section.blocks %}
+                            {% if block.settings.separator-heading !=blank %}
+                                <button class="faq-category__{{ block.settings.separator-heading | handleize }}">{{ block.settings.separator-heading }}</button>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                    {% if enable_search %}
+                        <div class="ufaq-search">
+                            <div class="search-section">
+                                <input type="text" class="ufaq-search-box" placeholder="Search topics" onfocus="this.placeholder=''" onblur="this.placeholder='Search Topics'">
+                                <button class="clear-search" id="clear-search" onclick="clearsearch();" type="button">X</button>
+                            </div>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+            <div class="module-faq-filtering__faq-container">
+                {% if section.blocks.size > 0 %}
+                    {% for block in section.blocks %}
+                        {% if forloop.index > 1  and block.settings.separator-heading !=blank  %}
+                            </div>
+                            <div class="module-faq-filtering__faq-content faq-category__{{ block.settings.separator-heading | handleize }} ">
+                        {% endif %}
+                        {% if forloop.index == 1  and block.settings.separator-heading !=blank  %} 
+                            <div class="module-faq-filtering__faq-content faq-category__{{ block.settings.separator-heading | handleize }} ">
+                        {% endif %}
+                    <div class="faq-filter"> 
+                        <div class="faq-filter__wrapper">
+                            {% if block.settings.separator-heading !=blank %}
+                                <h3 class="faq-filter__category-heading remove-spacing drop_icon" style="display:none">{{ block.settings.separator-heading }}</h3>
+                                <h3 class="faq-filter__category-heading remove-spacing drop_icon">{{ block.settings.separator-heading-actual }}</h3>
+                            {% endif %}
+                
+                        <div class="faq-filter__item">
+                            {% if block.settings.faq-question !=blank %}
+                                <div class="faq-filter__question-container">
+                                    <p class="accordion-{{ forloop.index }} faq-filter__question remove-spacing">{{ block.settings.faq-question }}</p>
+                                </div>
+                                <div class="faq-filter__answer-container">
+                                    <p class="module-faq__answer remove-spacing">{{ block.settings.faq-answer }}</p>
+                                </div>
+                            {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Show or hide content based on button click
+    function showContent(faq_category) {
+        var faq_contents = document.querySelectorAll('.module-faq-filtering__faq-container .module-faq-filtering__faq-content');
+        if (faq_category === 'category-all') {
+          faq_contents.forEach(function(content) {
+            content.classList.remove('active-content');
+            content.style.display = 'block';
+          });
+        } else {
+          faq_contents.forEach(function(content) {
+            if (content.classList.contains(faq_category)) {
+              content.classList.add('active-content');
+              content.style.display = 'block';
+            } else {
+              content.classList.remove('active-content');
+              content.style.display = 'none';
+            }
+          });
+        }
+      }
+
+    // Toggle active class on the clicked button
+    function toggleActiveClass(button) {
+        var buttons = document.querySelectorAll('.module-faq-filtering__categories button');
+        buttons.forEach(function(btn) {
+        if (btn === button) {
+            btn.classList.add('active');
+        } else {
+            btn.classList.remove('active');
+        }
+        });
+    }
+    
+    // Attach click event listeners to buttons
+    var buttons = document.querySelectorAll('.module-faq-filtering__categories button');
+    buttons.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var faq_category = btn.classList[0];
+        showContent(faq_category);
+        toggleActiveClass(btn);
+      });
+    });
+
+    setTimeout(function() {
+        // FAQ stylings/function
+        $(document).ready(function() {
+            $('.faq-filter__question-container').on('click', function() {
+                if($(this).hasClass('active')) {
+                $(this).siblings('.faq-filter__answer-container').slideUp();
+                $(this).removeClass('active');
+                }
+                else {
+                $('.faq-filter__answer-container').slideUp();
+                $('.faq-filter__question-container').removeClass('active');
+                $(this).siblings('.faq-filter__answer-container').slideToggle();
+                $(this).toggleClass('active');
+                }
+            });     
+        });
+    
+    // faq filtering
+    $(".ufaq-search-box").on("input", function () {
+       
+        var searhvalue =  $(this).val();
+         
+          if(searhvalue !='')  {
+            capsearhvalue = searhvalue.toLowerCase().replace(/\b[a-z]/g, function(letter) {
+              return letter.toUpperCase();
+            });
+                
+            $(".module-faq-filtering__faq-content").css({"display":"none"}); 
+            $('.show-heading').removeClass('show-heading'); 
+            $( ".faq-filter__item").addClass("find-faq-hideen"); 
+            $( ".faq-filter__category-heading").addClass("find-faq-hideen"); 
+            $( "div:contains("+ searhvalue +")" ).removeClass("find-faq-hideen");
+            $( "div:contains("+ capsearhvalue +")" ).removeClass("find-faq-hideen");
+            $("div:contains("+ capsearhvalue +")" ).closest('.module-faq-filtering__faq-content').addClass('show-heading');
+            $("div:contains("+ searhvalue +")" ).closest('.module-faq-filtering__faq-content').addClass('show-heading');  
+            $(".show-heading").css({"display":"block"}); 
+            $('#clear-search').addClass('clear-search-active'); 
+            
+          } else {
+            $(".find-faq-hideen").removeClass("find-faq-hideen");	      
+            $('#clear-search').removeClass('clear-search-active');
+          }
+        });
+    }, 500);
+  
+    // clear search
+    function clearsearch(){
+        $('.ufaq-search-box').val('');
+        $(".module-faq-filtering__faq-content").css({"display":""}); 
+        $(".find-faq-hideen").removeClass("find-faq-hideen");   
+        $('#clear-search').removeClass('clear-search-active');
+    }
+</script>
+
+{% schema %}
+  {
+    "name": "Module FAQ Filtering",
+    "class": "faq-section",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "bg_image",
+            "label": "Background Image"
+        },
+        {
+            "type": "color",
+            "id": "heading_color",
+            "label": "Heading Color",
+            "default": "#2A294F"
+        },
+        {
+            "type": "checkbox",
+            "id": "enable_search",
+            "label": "Enable Search",
+            "default": false
+        }
+    ],
+    "max_blocks": 900,
+    "blocks": [
+        {
+            "type": "page-custom-faqs",
+            "name": "Add FAQ",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "separator-heading",
+                    "label": "Separator Heading (Filter Heading)"
+                },
+                {
+                    "type": "text",
+                    "id": "separator-heading-actual",
+                    "label": "Separator Heading (FAQ Heading)"
+                },
+                {
+                    "type": "checkbox",
+                    "id": "expand-answer",
+                    "label": "Expand This"
+                },
+                {
+                    "type": "text",
+                    "id": "faq-question",
+                    "label": "Question"
+                },
+                {
+                    "type": "html",
+                    "id": "faq-answer",
+                    "label": "Answer"
+                }
+            ]
+        }
+    ],
+    "presets": [
+      {
+        "name": "Module FAQ Filtering",
+        "category": "faq"
+      }
+    ]
+  }
+{% endschema %}

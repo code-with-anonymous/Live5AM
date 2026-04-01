@@ -1,0 +1,87 @@
+{%liquid
+    assign bg_color = section.settings.bg_color
+%}
+
+{{ 'module-page-navigation.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+#module-page-nav-{{ section.id }} .page-nav__wrapper {
+    background: {{ bg_color }};
+}
+.wrapper_nav_page{
+    max-width: 1150px;
+    padding: 0 20px;
+}
+{% endstyle %}
+
+<div id="module-page-nav-{{ section.id }}" class="module-page-nav">
+    <div class="page-nav__wrapper">
+        <div class="page-nav__container wrapper_nav_page">
+            <div class="page-nav__content">
+                {% for block in section.blocks %}
+                    {%liquid
+                        assign nav_text = block.settings.nav_text
+                        assign nav_url = block.settings.nav_url
+                    %}
+                    <div class="page-nav__item">
+                        <a onclick="scrollIntoElement('{{ nav_url }}')" class="navigation-link"><p class="remove-spacing">{{ nav_text }}</p></a>
+                    </div>
+                    <script>
+                        function scrollIntoElement(elementId) {
+                            const targetElement = document.querySelector(elementId);
+                
+                            if (targetElement) {
+                                const offset = 200;
+                                const targetPosition = targetElement.offsetTop - offset;
+                                window.scrollTo({
+                                    top: targetPosition,
+                                    behavior: 'smooth'
+                                });
+                            }
+                        }
+                    </script>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Module Page Nav",
+    "class": "module",
+    "settings": [
+        {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background Color",
+            "default": "#F4F7C3"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "nav-item",
+            "name": "Navigation Item",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "nav_text",
+                    "label": "Navigation Text",
+                    "default": "Lorem Ipsum"
+                },
+                {
+                    "type": "text",
+                    "id": "nav_url",
+                    "label": "Section ID"
+                }
+            ]
+        }
+    ],
+    "presets": [
+      {
+        "name": "Module Page Nav",
+        "category": "banner"
+      }
+    ]
+  }
+{% endschema %}

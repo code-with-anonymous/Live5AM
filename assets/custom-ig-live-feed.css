@@ -1,0 +1,28 @@
+.soc-icon-bg-feed{
+    height: 35px;
+    width: 35px;
+    background-color: #00AEEF;
+    border-radius: 40px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+.dummy_insta_image  .slick-track {display: flex;align-items: flex-start;}
+
+img.custom_ig_feed {
+    width: 100%;
+}
+
+.dummy_insta_image {
+    margin: 15px 0 100px;
+}
+
+@media(max-width: 768px) {
+    .row p.desc {
+        width: 85%;
+    }
+    .dummy_insta_image {
+        margin: 0 0 35px;
+    }
+}

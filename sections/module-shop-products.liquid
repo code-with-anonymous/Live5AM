@@ -1,0 +1,347 @@
+{{ 'module-shop-products.css' | asset_url | stylesheet_tag }}
+
+<script src="{{ 'quick-add.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+
+<div id="module-shop-products-{{ section.id }}" class="module-shop-products">
+  <div class="shop-products__wrapper">
+    <div class="shop-products__container">
+      <div class="shop-products show_mobile">
+        {% for block in section.blocks %}
+          {%liquid
+            assign prod_title = block.settings.prod_title
+            assign column_bg = block.settings.column_bg
+            assign unique_class = 'button-' | append: prod_title | handleize
+
+          %}
+            <button class="prod-button {{ unique_class }}" onclick="openProd(event, '{{ prod_title }}')">{{ prod_title }}</button>
+            <style>
+              .{{ unique_class }}.active-product {
+                background: {{ column_bg }};
+              }
+            </style>
+        {% endfor %}
+      </div>
+      <div class="shop-products__prod-blocks-mobile show_mobile">
+        {% for block in section.blocks %}
+          {%liquid
+            assign coming_soon = block.settings.coming_soon
+            assign prod_item = all_products[block.settings.prod_item]
+            assign column_bg = block.settings.column_bg
+            assign prod_image = block.settings.prod_image
+            assign star_image = block.settings.star_image
+            assign star_rating = block.settings.star_rating
+            assign prod_title = block.settings.prod_title
+            assign prod_weight = block.settings.prod_weight
+            assign prod_description = block.settings.prod_description
+            assign btn_color = block.settings.btn_color
+            assign fbtn_text = block.settings.fbtn_text
+            assign fbtn_url = block.settings.fbtn_url
+            assign sbtn_text = block.settings.sbtn_text
+            assign sbtn_url = block.settings.sbtn_url
+          %}
+          <div id="{{ prod_title }}" class="shop-products__prod-item-mobile" style="background: {{ column_bg }}">
+            <div class="shop-products__prod-container">
+              <div class="shop-products__img-desc">
+                {% if coming_soon %}
+                    <p class="shop-products__coming-soon" style="background: {{ btn_color }}">COMING SOON</p>
+                {% endif %}
+                <div class="shop-products__img">
+                  {% if prod_image != blank %}
+                    <img src="{{ prod_image | image_url }}">
+                  {% else %}
+                    <img src="{{ prod_item.featured_image | image_url }}">
+                  {% endif %}
+                </div>
+                <div class="shop-products__desc">
+                  <div class="shop-products__star-price">
+                    {% if star_image != blank %}
+                      <div class="shop-products__star">
+                        <img src="{{ star_image | image_url }}">
+                        <p class="shop-products__star-rating">{{ star_rating }}</p>
+                      </div>
+                    {% endif %}
+                    <div class="shop-products__price-container">
+                      <p class="shop-products__price">{{ prod_item.price | money }}</p>
+                    </div>
+                  </div>
+                  {% if prod_title != blank %}
+                    <h1 class="shop-products__prod-title">{{ prod_title }}</h1>
+                  {% else %}
+                    <h1 class="shop-products__prod-title">{{ prod_item.title }}</h1>
+                  {% endif %}
+                  <p class="shop-products__prod-weight">{{ prod_weight }}</p>
+                  <p class="shop-products__prod-description">{{ prod_description }}</p>
+                </div>
+              </div>
+              <div class="shop-products__buttons">
+                {% if fbtn_text != blank %}
+                  <div class="shop-products__primary-btn-container">
+                    {% if fbtn_url != blank %}
+                      <a href="{{ fbtn_url }}" class="shop-products__primary-btn" style="border: solid 2px {{ btn_color }}">{{ fbtn_text }}</a>
+                    {% elsif prod_item != blank %}
+                      <a href="{{ prod_item.url }}" class="shop-products__primary-btn" style="border: solid 2px {{ btn_color }}">{{ fbtn_text }}</a>
+                    {% endif %}
+                  </div>
+                {% endif %}
+                {% if sbtn_text != blank %}
+                  {% if prod_item == blank %}
+                    <div class="shop-products__secondary-btn-container">
+                      <a href="{{ sbtn_url }}" class="shop-products__secondary-btn" style="border: solid 2px {{ btn_color }}; background: {{ btn_color }}">{{ sbtn_text }}</a>
+                    </div>
+                  {% else %}
+                    {% comment %} <form method="post" action="/cart/add">
+                      <input type="hidden" name="id" value="{{ prod_item.variants.first.id }}" />
+                      <input class="hidden" min="1" type="number" id="quantity" name="quantity" value="1"/>
+                      <input type="submit" value="{{ sbtn_text }}" class="shop-products__secondary-btn" style="border: solid 2px {{ btn_color }}; background: {{ btn_color }}" />
+                    </form> {% endcomment %}
+                    {% render 'card-product-2',
+                      card_product: prod_item,
+                      media_aspect_ratio: section.settings.image_ratio,
+                      image_shape: section.settings.image_shape,
+                      show_secondary_image: section.settings.show_secondary_image,
+                      show_vendor: section.settings.show_vendor,
+                      show_rating: section.settings.show_rating,
+                      show_quick_add: section.settings.enable_quick_add,
+                      btn-color: btn_color,
+                      section_id: section.id
+                    %}
+                  {% endif %}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="shop-products__prod-blocks show_desktop">
+        {% for block in section.blocks %}
+          {%liquid
+            assign coming_soon = block.settings.coming_soon
+            assign prod_item = all_products[block.settings.prod_item]
+            assign column_bg = block.settings.column_bg
+            assign prod_image = block.settings.prod_image
+            assign star_image = block.settings.star_image
+            assign star_rating = block.settings.star_rating
+            assign prod_title = block.settings.prod_title
+            assign prod_weight = block.settings.prod_weight
+            assign prod_description = block.settings.prod_description
+            assign btn_color = block.settings.btn_color
+            assign fbtn_text = block.settings.fbtn_text
+            assign fbtn_url = block.settings.fbtn_url
+            assign sbtn_text = block.settings.sbtn_text
+            assign sbtn_url = block.settings.sbtn_url
+          %}
+          <div id="{{ prod_title }}" class="shop-products__prod-item" style="background: {{ column_bg }}">
+            <div class="shop-products__prod-container">
+              <div class="shop-products__img-desc">
+                {% if coming_soon %}
+                    <p class="shop-products__coming-soon" style="background: {{ btn_color }}">COMING SOON</p>
+                {% endif %}
+                <div class="shop-products__img">
+                  {% if prod_image != blank %}
+                    <img src="{{ prod_image | image_url }}">
+                  {% else %}
+                    <img src="{{ prod_item.featured_image | image_url }}">
+                  {% endif %}
+                </div>
+                <div class="shop-products__desc">
+                  <div class="shop-products__star-price">
+                    {% if star_image != blank %}
+                      <div class="shop-products__star">
+                        <img src="{{ star_image | image_url }}">
+                        <p class="shop-products__star-rating">{{ star_rating }}</p>
+                      </div>
+                    {% endif %}
+                    <div class="shop-products__price-container">
+                      <p class="shop-products__price">{{ prod_item.price | money }}</p>
+                    </div>
+                  </div>
+                  {% if prod_title != blank %}
+                    <h1 class="shop-products__prod-title">{{ prod_title }}</h1>
+                  {% else %}
+                    <h1 class="shop-products__prod-title">{{ prod_item.title }}</h1>
+                  {% endif %}
+                  <p class="shop-products__prod-weight">{{ prod_weight }}</p>
+                  <p class="shop-products__prod-description">{{ prod_description }}</p>
+                </div>
+              </div>
+              <div class="shop-products__buttons">
+                {% if fbtn_text != blank %}
+                  <div class="shop-products__primary-btn-container ">
+                    {% if fbtn_url != blank %}
+                      <a href="{{ fbtn_url }}" class="shop-products__primary-btn" style="border: solid 2px {{ btn_color }}">{{ fbtn_text }}</a>
+                    {% elsif prod_item != blank %}
+                      <a href="{{ prod_item.url }}" class="shop-products__primary-btn" style="border: solid 2px {{ btn_color }}">{{ fbtn_text }}</a>
+                    {% endif %}
+                  </div>
+                {% endif %}
+                {% if sbtn_text != blank %}
+                  {% if prod_item == blank %}
+                    <div class="shop-products__secondary-btn-container">
+                      <a href="{{ sbtn_url }}" class="shop-products__secondary-btn" style="border: solid 2px {{ btn_color }}; background: {{ btn_color }}">{{ sbtn_text }}</a>
+                    </div>
+                  {% else %}
+                    {% comment %} <form method="post" action="/cart/add">
+                      <input type="hidden" name="id" value="{{ prod_item.variants.first.id }}" />
+                      <input class="hidden" min="1" type="number" id="quantity" name="quantity" value="1"/>
+                      <input type="submit" value="{{ sbtn_text }}" class="shop-products__secondary-btn" style="border: solid 2px {{ btn_color }}; background: {{ btn_color }}" />
+                    </form> {% endcomment %}
+                    {% render 'card-product-2',
+                      card_product: prod_item,
+                      media_aspect_ratio: section.settings.image_ratio,
+                      image_shape: section.settings.image_shape,
+                      show_secondary_image: section.settings.show_secondary_image,
+                      show_vendor: section.settings.show_vendor,
+                      show_rating: section.settings.show_rating,
+                      show_quick_add: section.settings.enable_quick_add,
+                      btn-color: btn_color,
+                      section_id: section.id
+                    %}
+                  {% endif %}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+ function hideAllExceptFirst() {
+    var prodItems = document.getElementsByClassName("shop-products__prod-item-mobile");
+    for (var i = 1; i < prodItems.length; i++) {
+      prodItems[i].style.display = "none";
+    }
+  
+    // Add the "active-product" class to the first item
+    var prodButton = document.getElementsByClassName("prod-button");
+    prodButton[0].style.display = "block";
+    prodButton[0].classList.add("active-product");
+}
+
+window.onload = hideAllExceptFirst;
+
+function openProd(evt, prodName) {
+    var i, x, tablinks;
+    x = document.getElementsByClassName("shop-products__prod-item-mobile");
+    for (i = 0; i < x.length; i++) {
+      x[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("prod-button");
+    for (i = 0; i < x.length; i++) {
+      tablinks[i].className = tablinks[i].className.replace("active-product", "");
+    }
+    document.getElementById(prodName).style.display = "block";
+    evt.currentTarget.classList.add("active-product");
+}
+
+</script>
+
+{% schema %}
+{
+  "name": "Module Shop Products",
+  "class": "module",
+  "settings": [
+  ],
+  "max_blocks": 3,
+  "blocks": [
+    {
+      "type": "product-item",
+      "name": "Product Item",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "coming_soon",
+          "label": "Coming Soon",
+          "default":  false
+        },
+        {
+          "type": "product",
+          "id": "prod_item",
+          "label": "Product"
+        },
+        {
+          "type": "color",
+          "id": "column_bg",
+          "label": "Column BG",
+          "default": "#D8E7ED"
+        },
+        {
+          "type": "image_picker",
+          "id": "prod_image",
+          "label": "Product Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "star_image",
+          "label": "Star Image"
+        },
+        {
+          "type": "text",
+          "id": "star_rating",
+          "label": "Star Rating",
+          "default": "(5)"
+        },
+        {
+          "type": "text",
+          "id": "prod_title",
+          "label": "Product Title",
+          "default": "Lorem I-psum Dolor"
+        },
+        {
+          "type": "text",
+          "id": "prod_weight",
+          "label": "Product Weight",
+          "default": "(144mg)"
+        },
+        {
+          "type": "textarea",
+          "id": "prod_description",
+          "label": "Product Description",
+          "default": "Lorem ipsum dolor sit met"
+        },
+        {
+          "type": "header",
+          "content": "Button Settings"
+        },
+        {
+          "type": "color",
+          "id": "btn_color",
+          "label": "Button Color",
+          "default": "#00AEEF"
+        },
+        {
+          "type": "text",
+          "id": "fbtn_text",
+          "label": "First Button Text",
+          "default": "View Product"
+        },
+        {
+          "type": "url",
+          "id": "fbtn_url",
+          "label": "First Button Url"
+        },
+        {
+          "type": "text",
+          "id": "sbtn_text",
+          "label": "Second Button Text",
+          "default": "Add to Cart"
+        },
+        {
+          "type": "url",
+          "id": "sbtn_url",
+          "label": "Second Button Url"
+        }
+      ]
+    }
+  ],
+  "presets":[
+    {
+      "name": "Module Shop Products",
+      "category": "module"
+    }
+  ]
+}
+{% endschema %}

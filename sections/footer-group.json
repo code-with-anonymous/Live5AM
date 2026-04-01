@@ -1,0 +1,204 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "cs_footer_FEyYwj": {
+      "type": "cs-footer",
+      "blocks": {
+        "email_form_WWE68U": {
+          "type": "email_form",
+          "settings": {
+            "newsletter_title": "Sign up and save",
+            "newsletter_desc": "Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals."
+          }
+        },
+        "menu_block_QdEBnd": {
+          "type": "menu_block",
+          "settings": {
+            "title": "Learn",
+            "menu": "learn"
+          }
+        },
+        "menu_block_FNzwyG": {
+          "type": "menu_block",
+          "settings": {
+            "title": "Support",
+            "menu": "support"
+          }
+        },
+        "menu_block_3pWkhx": {
+          "type": "menu_block",
+          "settings": {
+            "title": "Shop Products",
+            "menu": "shop-products"
+          }
+        },
+        "accordion_twwyN9": {
+          "type": "accordion",
+          "settings": {
+            "accordion_title": "Learn",
+            "accordion_menu": "learn",
+            "icon_plus": "shopify://shop_images/SVG.svg"
+          }
+        },
+        "accordion_RdfMXk": {
+          "type": "accordion",
+          "settings": {
+            "accordion_title": "Support",
+            "accordion_menu": "support",
+            "icon_plus": "shopify://shop_images/SVG.svg"
+          }
+        },
+        "accordion_eEhRth": {
+          "type": "accordion",
+          "settings": {
+            "accordion_title": "Shop Products",
+            "accordion_menu": "shop-products",
+            "icon_plus": "shopify://shop_images/SVG.svg"
+          }
+        },
+        "bottom_text_Y9fmNc": {
+          "type": "bottom_text",
+          "settings": {
+            "menu": "footer-bottom-links",
+            "text": "© 2026, Live5Am",
+            "animation": "none"
+          }
+        },
+        "social_icons_ayqLMd": {
+          "type": "social_icons",
+          "settings": {
+            "facebook_url": "#",
+            "instagram_url": "https://www.instagram.com/live5am/",
+            "tiktok_url": "#"
+          }
+        }
+      },
+      "block_order": [
+        "email_form_WWE68U",
+        "menu_block_QdEBnd",
+        "menu_block_FNzwyG",
+        "menu_block_3pWkhx",
+        "accordion_twwyN9",
+        "accordion_RdfMXk",
+        "accordion_eEhRth",
+        "bottom_text_Y9fmNc",
+        "social_icons_ayqLMd"
+      ],
+      "name": "Live 5AM Footer",
+      "settings": {
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 24
+      }
+    },
+    "185470fd-cb50-4bcd-b5d5-bd8d043ca236": {
+      "type": "custom-footer",
+      "blocks": {
+        "63924ebc-9510-4528-8c3b-93177e30d5fa": {
+          "type": "page-link",
+          "settings": {
+            "page-name": "Shop Now",
+            "link": "shopify://collections"
+          }
+        },
+        "505c4eca-83dd-4590-9fc0-4b36739180f0": {
+          "type": "page-link",
+          "settings": {
+            "page-name": "About Live 5AM",
+            "link": "shopify://pages/about"
+          }
+        },
+        "5378a758-82ea-48cd-9951-2b396ab30cca": {
+          "type": "page-link",
+          "settings": {
+            "page-name": "FAQs",
+            "link": "shopify://pages/faq"
+          }
+        },
+        "3aa6647d-e46b-4739-b6fd-0258376f31ff": {
+          "type": "page-link",
+          "settings": {
+            "page-name": "Blogs",
+            "link": "shopify://pages/all-blogs"
+          }
+        },
+        "aed0cea9-b0b7-464e-8c2f-f8455f0fa4bd": {
+          "type": "ribbon-links",
+          "settings": {
+            "ribbon_title": "Privacy Policy",
+            "ribbon_title_link": "shopify://pages/privacy-policy"
+          }
+        },
+        "390527db-611b-41bd-b1b5-eee601af18aa": {
+          "type": "ribbon-links",
+          "settings": {
+            "ribbon_title": "Terms of Service",
+            "ribbon_title_link": "shopify://pages/terms-of-service"
+          }
+        },
+        "ee2c9e19-076b-4586-99dc-db41d0c76c4f": {
+          "type": "ribbon-links",
+          "settings": {
+            "ribbon_title": "Shipping & Returns",
+            "ribbon_title_link": "shopify://pages/shipping-returns"
+          }
+        }
+      },
+      "block_order": [
+        "63924ebc-9510-4528-8c3b-93177e30d5fa",
+        "505c4eca-83dd-4590-9fc0-4b36739180f0",
+        "5378a758-82ea-48cd-9951-2b396ab30cca",
+        "3aa6647d-e46b-4739-b6fd-0258376f31ff",
+        "aed0cea9-b0b7-464e-8c2f-f8455f0fa4bd",
+        "390527db-611b-41bd-b1b5-eee601af18aa",
+        "ee2c9e19-076b-4586-99dc-db41d0c76c4f"
+      ],
+      "settings": {
+        "contact-col-title": "Get In Touch With Us",
+        "email": "info@live5am.com",
+        "phone": "+1(647)948-4171",
+        "ribbon-left-text": "® 2023 Live 5AM. All Rights Reserved.",
+        "footer-logo": "shopify://shop_images/Logo_Footer_2x_780c7c09-9649-4b79-910e-52baa42f8b4f.png",
+        "newsletter-title": "Sign up to our Newsletter",
+        "newsletter-desc": "Be the first to know about new product launches, life changing stories, and health tips.",
+        "facebook_link": "https://www.facebook.com/live5AM/",
+        "instagram_link": "https://www.instagram.com/live5am/",
+        "tiktok_link": "https://www.tiktok.com/@live5AM"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-0e35d207-297c-4ced-af92-f0d67b684b2d",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 44,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "cs_footer_FEyYwj",
+    "185470fd-cb50-4bcd-b5d5-bd8d043ca236",
+    "footer"
+  ]
+}

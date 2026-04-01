@@ -1,0 +1,182 @@
+<style>
+  .container-icon-slider {
+    background-color: {{ section.settings.background_color }}
+    ;
+        padding: 50px 20px!important;
+  }
+
+  #{{ section.id }}{
+ 
+    background-color: var(--global-color-d8edd8);
+}
+#{{ section.id }} .icon-text-wrapper{
+    text-align: center;
+}
+#{{ section.id }} .icon-slider-wrapper{
+    gap: 25px;
+}
+#{{ section.id }} .icon-slide-wrapper{
+    display: flex!important;
+    position: relative;
+    width: 33%!important;
+    height: fit-content;
+    aspect-ratio: 1/1;
+    align-items: center;
+    text-align: center;
+    border-radius: 28px;
+    padding: 20px;
+    justify-content: center;
+}
+#{{ section.id }} .icon-slide-wrapper img{
+ 
+    height: 60px;
+    width: 60px;
+}
+
+#{{ section.id }} .slick-next.slick-arrow , #{{ section.id }} .slick-prev.slick-arrow{
+background-color: #F5F6C3;
+padding:30px;
+border-radius: 30px;
+display: flex!important;
+justify-content: center;
+    align-items: center;
+}
+
+#{{ section.id }} .slick-track{
+    display: flex;
+    gap: 15px;
+}
+
+#{{ section.id }} .slick-next:before{
+content: "🡢" !important; 
+color:black;
+}
+
+#{{ section.id }} .slick-prev:before{
+content: "🡠" !important; 
+color:black;
+}
+@media(max-width: 768px) {
+  .container-icon-slider {
+    padding: 25px 20px!important;
+}
+.custom_icons_slider .container-spacer-50 {
+  padding: 10px 0 50px 0;
+}
+.custom_icons_slider{
+  overflow:hidden; 
+}
+.custom_icons_slider h2 {
+  width: 80%; 
+  margin: auto!important;
+}
+.custom_icons_slider .slid_width {
+  width: 80%!important;
+  margin-bottom: 20px;
+}
+.custom_icons_slider .container-spacer-30{
+  padding: 0 20px;
+}
+
+.custom_icons_slider .slick-dots li button:before {
+  height: 18px;
+  border-color: #707070;
+  width: 18px;
+}
+.custom_icons_slider .slick-dots li.slick-active button:before{
+  font-size: 17px;
+  color:#F5F6C3;
+  border: 1px solid #707070;
+  line-height:20.5px;    
+}
+
+.custom_icons_slider .slick-dots li {
+  width: 15px!important;
+}
+
+.custom_icons_slider .slick-prev {
+  top: 113%!important;
+  left: 20%!important;
+}
+
+.custom_icons_slider .slick-next {
+  top: 113%!important;
+  right: 20%!important;
+}
+}
+</style>
+
+<section id="{{ section.id }}" class="custom_icons_slider">
+<div class="conatiner-fluid container-icon-slider py-15">
+  <div class="container-spacer-50">
+    <div class="row">
+      <h2 class="text-xxxl text-center m-0 pb-50 font-bold">{{ section.settings.title }}
+      </h2>
+    </div>
+    <div class="row">
+      <div class="icon-slider-wrapper flex">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'slide_content' -%}
+            {% comment %} <div class="icon-slide-wrapper flex"> {% endcomment %}
+                <div>
+                    <span class="w-full flex center-center">
+                    {%- assign content_image = block.settings.content_image -%}
+                    <img src="{{ content_image | image_url :master }}" alt="" class="icon-slider-content-img">
+                    </span>
+              <p class="text-md-2 text-center font-bold">{{ block.settings.content_title }}</p>
+              <p class="text-md m-0 text-center w-60 m-auto slid_width">{{ block.settings.content_description }}</p>
+              <h3 class="icon-text">{{ block.settings.text }}</h3>
+              {% comment %} </div> {% endcomment %}
+            </div>
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+{% schema %}
+  {
+    "name": "Custom Icon Slider",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title"
+      }, {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Slide Content",
+        "type": "slide_content",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "content_image",
+            "label": "Content Image"
+          }, {
+            "type": "text",
+            "id": "content_title",
+            "label": "Content Title"
+          }, {
+            "type": "textarea",
+            "id": "content_description",
+            "label": "Content Description"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Custom Icon Slider"
+      }
+    ]
+  }
+{% endschema %}

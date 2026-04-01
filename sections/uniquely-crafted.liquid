@@ -1,0 +1,265 @@
+<style>
+    #our_values {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    #our_values .crafted-text-wrapper {
+        text-align: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #our_values .crafted-text-wrapper p {
+        width: 55%;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 14px;
+        margin-bottom: 0;
+        color: #373737;
+    }
+
+    #our_values .crafted-icon-blocks-wrapper {
+        text-align: center;
+        max-width: 905px;
+        margin: auto;
+    }
+    .crafted-text-wrapper h3{
+        margin: 15px;
+    }
+
+    #our_values .icon-list-wrapper {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #our_values .icon-container {
+        border-radius: 15px;
+        aspect-ratio: 1/1;
+        max-width: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        margin: auto auto 20px;
+    }
+
+    #our_values .icon-container img {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+
+    #our_values .uniquely-crafter__description {
+        margin-bottom: 10px;
+    }
+
+    #our_values .uniquely-crafter__description p:last-of-type {
+        margin-bottom: 0;
+    }
+    .crafted-blocks-heading {
+        margin: 25px 0 0 0;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight:700;
+        color: #373737;
+    }
+    .crafted-heading {
+        width: 100%;
+    }
+    #template--21316939972923__f99619f1-6404-4c7a-b51f-f9b0f0a4650c .crafted-heading {
+        width:100%!important;
+    }
+    @media (max-width: 1024px) {
+        #our_values .crafted-text-wrapper p {
+            width: 90%;
+        }
+        .uniquely-crafted {
+            padding: 50px 20px;
+        }
+
+        .crafted-icon-blocks-wrapper {
+            gap: 30px;
+            margin-top: 30px;
+            justify-content: center;
+        }
+
+        .icon-list-wrapper {
+            flex-basis: calc(33.33% - 20px);
+        }
+
+        #our_values .crafted-text-wrapper p {
+            width: unset;
+            font-size: 14px;
+        }
+
+        #our_values .icon-container {
+            margin: auto;
+            aspect-ratio: unset;
+        }
+    }
+    div#shopify-section-template--21316939874619__0b882d94-af79-4894-9e7e-169db7417a2e .title-without-background-un{
+        margin: auto;
+        display: block;
+    width: max-content;
+    }
+    div#shopify-section-template--21316939874619__0b882d94-af79-4894-9e7e-169db7417a2e .crafted-heading {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    @media (max-width: 768px) {
+        #our_values {
+            padding-top: 25px;
+            padding-bottom: 25px;
+        }
+        .crafted-blocks-heading {
+            margin: 5px 0 0 0;
+        }
+        .crafted-text-wrapper h3{
+            margin: 5px;
+        }    
+        #our_values .crafted-text-wrapper p {
+            width: 90%;
+        }
+        .crafted-icon-blocks-wrapper {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            max-width: 100%!important;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 0;
+        }
+        
+        .icon-list-wrapper {flex-basis: 33.33%!important;white-space: nowrap;width: 100%;text-align: center;padding: 0!important;}
+        
+        .icon-list-wrapper img.crafted-icon {
+            margin: auto;
+            width: 80px!important;
+            height: 80px!important;
+        }
+        .crafted-icon-blocks-wrapper {
+            gap: 0px;
+            row-gap: 25px;
+        }
+        .icon-container {
+            margin: auto!important;
+        }
+        h2.crafted-heading {
+            font-size: 20px!important;
+            width: max-content;
+            line-height: 28px;
+        }
+        .crafted-heading {
+            width: 100%;
+        }
+    }
+
+    div#shopify-section-template--21316939874619__0b882d94-af79-4894-9e7e-169db7417a2e .title-with-background-un{
+        background-color: {{ section.settings.header_text_background_color }};
+        border-radius: 25px;
+        padding: 0px;
+      }
+      .title-without-background-un{
+        background-color: {{ section.settings.header_text_with_background_color }};
+        border-radius: 25px;
+        padding: 10px;
+        color: #131313;
+      }
+</style>
+
+<section id="our_values" class="uniquely-crafted container">
+    <div class="crafted-container">
+        <div class="crafted-text-wrapper flex">
+          {% if section.settings.top_heading != blank %}
+            <p class="main_black text-md-2 text-center"> {{ section.settings.top_heading }} </p>
+          {% endif %}
+                <span class="flex justify-center">
+                    <h2 class="crafted-heading remove-spacing m-0 text-xxxl font-bold">
+                        <span class="title-with-background-un">{{ section.settings.heading_with_background_color }}</span>
+                        <span class="title-without-background-un">{{ section.settings.heading_without_background_color }}</span>
+                    </h2>
+                </span>
+            <div class="uniquely-crafter__description">
+                {{- section.settings.content -}}
+            </div>
+            <h3 class="crafted-blocks-heading">{{ section.settings.blocks_heading }}</h3>
+        </div>
+        <div class="crafted-icon-blocks-wrapper flex">
+            {%- for block in section.blocks -%}
+                <div class="icon-list-wrapper flex-basis">
+                    <div class="icon-container">
+                        <img src="{{ block.settings.icon | image_url: width: master }}" alt="{{ block.settings.title }}" class="crafted-icon">
+                    </div>
+                    <h5 class="crafted-blocks-heading remove-spacing main_black">{{ block.settings.title }}</h5>
+                </div>
+            {%- endfor -%}
+        </div>
+    </div>
+</section>
+
+{% schema %}
+    {
+    "name": "Module Uniquely crafted",
+    "settings": [
+        {
+            "type": "text",
+            "label": "Heading with background color",
+            "id": "heading_with_background_color",
+            "default": "Uniquely crafted, &nbsp"
+        },
+        {
+            "type": "text",
+            "label": "Heading without background color",
+            "id": "heading_without_background_color",
+            "default": "just for you"
+        },
+        {
+            "type": "color",
+            "id": "header_text_background_color",
+            "label": "Header text background color"
+        },
+        {
+            "type": "color",
+            "id": "header_text_with_background_color",
+            "label": "Header text background color"
+        },
+        {
+            "type": "richtext",
+            "id": "content",
+            "label": "Content"
+        },
+        {
+            "type": "text",
+            "label": "Blocks Heading",
+            "id": "blocks_heading"
+        },
+        {
+            "type": "text",
+            "label": "Top Heading",
+            "id": "top_heading"
+        }
+    ],
+    "blocks": [
+      {
+        "name": "icon block",
+        "type": "icon_block",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "icon",
+            "label": "icon"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Module Uniquely crafted"
+      }
+    ]
+  }  
+  {% endschema %}

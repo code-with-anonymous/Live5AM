@@ -1,0 +1,54 @@
+.module-mini-banner__wrapper {
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+}
+.module-mini-banner__container {
+    max-width: 1150px;
+    padding: 0 20px;
+    margin: auto;
+    width: 100%;
+}
+.module-mini-banner__subheading {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+    width: 32%;
+    margin-top: 1.5rem;
+}
+.module-mini-banner__heading {
+    font-size: 60px;
+    line-height: 60px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+@media (max-width: 768px) {
+    img.module-banner-image.show_mobile {
+        width: 100%;
+    }
+    .module-mini-banner__wrapper {
+        text-align: center;
+        padding: 50px 20px;
+    }
+    .module-mini-banner__heading {
+        font-size: 30px;
+        line-height: 36px;
+    }
+    .module-mini-banner__wrapper {
+        align-items: flex-start;
+    }
+    .module-mini-banner__container {
+        margin: 0;
+    }
+    .module-mini-banner__subheading {
+        width: 100%;
+    }
+    #module-mini-banner-{{ section.id }} .module-mini-banner__wrapper {
+        background-image: unset!important;
+    }
+
+    #module-mini-banner-template--21378275672379__54c040bc-620f-4f80-a658-65c52643aae0 .module-mini-banner__wrapper{
+        background-image: url('https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Blog_Header_BG_2x_7f64e241-c81e-44b6-a545-3020499f1744.png?v=1697687713')!important;
+        height:25vh;
+    }
+}

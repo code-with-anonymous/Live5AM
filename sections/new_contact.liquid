@@ -1,0 +1,173 @@
+{{ 'new_contact.css' | asset_url | stylesheet_tag }}
+{%liquid
+    assign heading = section.settings.heading
+    assign s_heading = section.settings.s_heading
+    assign footer_message = section.settings.footer_message
+    assign icon_facebook = section.settings.icon_facebook
+    assign facebook_url = section.settings.facebook_url
+    assign icon_instagram = section.settings.icon_instagram
+    assign instagram_url = section.settings.instagram_url
+    assign background_image = section.settings.background_image
+%}
+<style>
+    .new_contact{
+        background-image: url('{{ background_image | image_url }}');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top;
+    }
+</style>
+
+<section id="{{ section.id }}" class="new_contact">
+    <div class="new_contact_container container max_section_width">
+        <div class="new_contact_wrapper_col">
+            <h2 class="contact_heading remove-spacing"> {{ heading }}</h2>
+            <p class="contact_sub remove-spacing"> {{ s_heading }}</p>
+            {%- for block in section.blocks -%}
+                {%- case block.type -%}
+                    {%- when '@app' -%}
+                        {% render block %}
+                    {%- endcase -%} 
+            {%- endfor -%}
+        </div> 
+        <div class="new_contact_wrapper_col two">
+            <div class="new_contact_info">
+                <div class="contact_info_block">
+                    {%- for block in section.blocks -%}
+                        {%liquid
+                            assign info_icon = block.settings.info_icon
+                            assign info_title = block.settings.info_title
+                            assign info_description = block.settings.info_description
+                        %}
+                        {%- case block.type -%}
+                        {%- when 'contact_info' -%}
+                        <div class="contact_info">
+                            <img src="{{ block.settings.info_icon | image_url: width: master }}" alt="{{ block.settings.info_title }}" class="new_contact_info_icon">
+                            <div class="info_text">
+                                <h3 class="info_title remove-spacing">{{ info_title }}</h3>
+                                <p class="info_description remove-spacing">{{ info_description }}</p>
+                            </div>
+                        </div>
+                        {% endcase %}
+                    {%- endfor -%}
+                </div>
+                <h3 class="contact_footer remove-spacing">{{ footer_message }}</h3>
+                <div class="contact_footer_icons">
+                    <a href="{{ facebook_url }}" target="_blank"><img src="{{ icon_facebook | image_url: width: master }}" class="new_contact_facebook_icon"></a>
+                    <a href="{{ instagram_url }}" target="_blank"><img src="{{ icon_instagram | image_url: width: master }}" class="new_contact_instagram_icon"></a>
+                    <a href="{{ section.settings.tiktok_link }}" target="_blank">
+                      <span class="mr-10 soc-tiktok-bg-feed">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg" 
+                          height="20px"
+                          viewBox="0 0 448 512"
+                          fill="#f4f7c3"> 
+                          <path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg>            </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+  span.mr-10.soc-tiktok-bg-feed {
+    background: red;
+    height: 30px;
+    width: 30px;
+    background-color: #373737;
+    border-radius: 40px;
+    display: flex;
+    align-content: flex-start;
+    justify-content: center;
+    align-items: center;
+    margin-top: -10px!important;
+}
+</style>
+
+
+{% schema %}
+  {
+    "name": "New Contact",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Get in Touch with us"
+      }, 
+      {
+        "type": "text",
+        "id": "s_heading",
+        "label": "Sub Heading",
+        "default": "Whether you have a question, need assistance with your purchase, or simply want to share how our supplements changes your life, we'd love to hear from you. Fill out the form below, and our team will get back to you as soon as possible!"
+      }, 
+      {
+        "type": "text",
+        "id": "footer_message",
+        "label": "Info Footer Message",
+        "default": "Follow us at @live5am and tag us to be featured on our socials and newsletter."
+      }, 
+      {
+        "type": "image_picker",
+        "id": "icon_facebook",
+        "label": "Facebook Icon"
+      },
+      {
+        "type": "url",
+        "id": "facebook_url",
+        "label": "Facebook Link"
+      },
+      {
+        "type": "text",
+        "id": "tiktok_link",
+        "label": "TikTok Link",
+        "default": "https://www.tiktok.com/@live5AM"
+      },
+      {
+        "type": "image_picker",
+        "id": "icon_instagram",
+        "label": "Instagram Icon"
+      }, 
+     {
+        "type": "url",
+        "id": "instagram_url",
+        "label": "Instagram Link"
+      },
+      {
+        "type": "image_picker",
+        "id": "background_image",
+        "label": "Background Image"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "@app"
+      }, 
+      {
+        "name": "Contact Info", 
+        "type": "contact_info",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "info_icon",
+            "label": "Info Icon"
+          }, {
+            "type": "text",
+            "id": "info_title",
+            "label": "Info Title"
+          }, {
+            "type": "text",
+            "id": "info_description",
+            "label": "Info Description"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "New Contact"
+      }
+    ]
+  }
+{% endschema %}

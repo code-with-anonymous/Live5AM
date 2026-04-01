@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "free shipping on orders +$50",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ],
+      "settings": {
+        "color_scheme": "scheme-93b1ba8f-0b0f-4e6b-b074-01de556daf1e",
+        "show_line_separator": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5
+      }
+    },
+    "6d2dd7fd-92d6-4c66-a9b4-18df8c1c34ea": {
+      "type": "custom-announcement-bar",
+      "blocks": {
+        "af7d884e-be34-479d-a743-e601d6f3e2cd": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "🇨🇦 FREE SHIPPING ON ORDERS $50+ CANADA ONLY",
+            "link": ""
+          }
+        },
+        "78c58f52-2a50-4dbe-aafd-7ee642d9aba5": {
+          "type": "announcement",
+          "settings": {
+            "text": "MADE IN CANADA 🇨🇦",
+            "link": ""
+          }
+        },
+        "a4e87c8c-ea06-44b8-9fb7-3d4840521592": {
+          "type": "announcement",
+          "settings": {
+            "text": "TAKE LIVE 5AM ENERGY TYPE QUIZ",
+            "link": "shopify://pages/quiz"
+          }
+        }
+      },
+      "block_order": [
+        "af7d884e-be34-479d-a743-e601d6f3e2cd",
+        "78c58f52-2a50-4dbe-aafd-7ee642d9aba5",
+        "a4e87c8c-ea06-44b8-9fb7-3d4840521592"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_position": "middle-left",
+        "menu": "header-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": false,
+        "color_scheme": "background-2",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "6d2dd7fd-92d6-4c66-a9b4-18df8c1c34ea",
+    "header"
+  ]
+}

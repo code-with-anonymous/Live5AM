@@ -1,0 +1,107 @@
+{%- style -%}
+.newsletter-container {
+    background-image: url("https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Subsciption_BG.png?v=1694423344");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.newsletter-container .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 50px 0;
+}
+.newsletter-title-container {
+    width: 40%;
+}
+.newsletter-title-container h2{
+    font-weight: 700;
+}
+.newsletter-title-container p{
+    width: 80%;
+}
+.newsletter-input-container {
+    width: 60%;
+}
+.newsletter-input-container input[type="text"] {
+    padding: 20px;
+    border-radius: 30px;
+    border: solid 1px #373737;
+    width: 257px;
+    height: 40px;
+    background-color: transparent;
+}
+.email-container {
+    padding: 20px;
+    border-radius: 30px;
+    border: solid 1px #373737;
+    width: 257px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.email-container input[type="email"] {
+    border: none;
+    margin-right: 7px;
+    background-color: transparent;
+}
+.email-container button.button-icon {
+    font-size: 30px;
+    background-color: #373737;
+    border: none;
+    color: #fff;
+    padding: 4px 13px;
+    border-radius: 30px;
+}
+@media (max-width: 425px){
+  .newsletter-container .container {
+    flex-direction: column;
+}
+.newsletter-title-container {
+  width: 100%;
+}
+.newsletter-input-container {
+    width: 100%;
+}
+}
+{%- endstyle -%}
+
+
+<section id="{{ section.id }}" class="newsletter-container page-width">
+<div class="container">
+  <div class="newsletter-title-container">
+    <h2>{{ section.settings.heading }}</h2>
+    <p>{{ section.settings.sub-heading }}</p>
+  </div>
+  <div class="newsletter-input-container">
+    <input type="text" placeholder="Your Name">
+    <div class="email-container">
+        <input type="email" placeholder="Your Email">
+        <button type="submit" class="button-icon">&rarr;</button>
+    </div>
+  </div>
+</div>
+</section>
+
+{% schema %}
+{
+  "name": "Newsletter Section",
+  "settings": [
+  {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+  },
+  {
+    "type": "text",
+    "label": "Sub Heading",
+    "id": "sub-heading"
+}
+  ],
+  "presets": [
+    {
+      "name": "Newsletter Section"
+    }
+  ]
+}
+{% endschema %}

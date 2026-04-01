@@ -1,0 +1,144 @@
+{{ 'custom-discover-accordion.css' | asset_url | stylesheet_tag }}
+
+{%liquid
+  assign bg_image = section.settings.bg_image
+%}
+<style>
+  .discover-feed {
+    background-color: {{ section.settings.background_color }}
+    ;
+  }
+  .discover-{{ section.id }} {
+    background-image: url('{{ bg_image | image_url }}');
+    background-color: {{ bg_color }};
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    margin-top: -65px;
+  }
+  @media(max-width: 768px) {
+    .discover-{{ section.id }} {
+      background-position: left;
+    }
+  }
+</style>
+
+<div class="discover-{{ section.id }} container-fluid discpver-feed">
+  <div class="container-spacer-50">
+    <div class="row w-90 m-auto">
+      <div class="col ">
+        <h1 class="pr-50 text-xxxl text-center font-bold discover-text">
+          {{ section.settings.title }}</h1>
+      </div>
+      <div class="col ">
+        {% for block in section.blocks %}
+          <div class="accordion-discover custom-dotted-border">
+            <div class="accordion-header-discover">
+              <span class="w-full flex flex space-between">
+                <p class="accordion-title text-xxl font-medium">{{ block.settings.title }}</p>
+                <div class="arrow-icon">
+                  <span class="faq-icon-accordion flex center-center ">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="1em"
+                      fill="white"
+                      viewBox="0 0 448 512">
+                      <path d="M201.4 342.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 274.7 86.6 137.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z" /></svg>
+                  </span>
+                </div>
+                <div class="arrow-icon p-0 hide">
+                  <span class="faq-icon-accordion flex center-center ">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      height="1em"
+                      fill="white"
+                      viewBox="0 0 448 512">
+                      <path d="M201.4 137.4c12.5-12.5 32.8-12.5 45.3 0l160 160c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 205.3 86.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l160-160z" /></svg>
+                  </span>
+                </div>
+              </span>
+            </div>
+            <div class="accordion-content">
+              <p class="text-lg m-0 w-90">{{ block.settings.description }}</p>
+            </div>
+          </div>
+        {% endfor %}
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const accordionHeaders = document.querySelectorAll('.accordion-header-discover');
+  
+    accordionHeaders.forEach(function(accordionHeader) {
+      const accordionContent = accordionHeader.nextElementSibling;
+      const plusIcon = accordionHeader.querySelector('.arrow-icon');
+      const minusIcon = accordionHeader.querySelector('.arrow-icon.hide');
+      minusIcon.style.display = 'none';
+  
+      accordionHeader.addEventListener('click', function() {
+        // Close all accordion contents first
+        accordionHeaders.forEach(function(header) {
+          const content = header.nextElementSibling;
+          content.style.display = 'none';
+          header.querySelector('.arrow-icon').style.display = 'inline';
+          header.querySelector('.arrow-icon.hide').style.display = 'none';
+        });
+  
+        // Open the clicked accordion content
+        accordionContent.style.display = 'block';
+        plusIcon.style.display = 'none';
+        minusIcon.style.display = 'inline';
+      });
+    });
+  });
+</script>
+
+
+{% schema %}
+  {
+    "name": "Custom Discover Accordion",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "bg_image",
+        "label": "Background Image"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title"
+      }, {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "faq-contents",
+        "type": "faq-contents",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          }, {
+            "type": "richtext",
+            "id": "description",
+            "label": "Description"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Custom Discover Accordion"
+      }
+    ]
+  }
+{% endschema %}

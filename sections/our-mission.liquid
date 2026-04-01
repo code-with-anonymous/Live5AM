@@ -1,0 +1,146 @@
+<style>
+
+    #{{ section.id }}.mission-containers{
+        padding: 60px 20px 80px;
+        background-color: var(--global-color-d8edd8);
+    }
+    #{{ section.id }} .mission-text-wrapper{ 
+        text-align: center;
+    }
+    #{{ section.id }} .mission-slider-wrapper{
+        gap: 15px;
+    }
+    #{{ section.id }} .mission-slide-wrapper{
+        display: flex!important;
+        position: relative;
+        width: 20%!important;
+        aspect-ratio: 1/1;
+        background-color: #8CC68C80;
+        align-items: center;
+        text-align: center;
+        border-radius: 28px;
+        padding: 50px;
+        justify-content: center;
+    }
+    #{{ section.id }} .mission-slide-wrapper img{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+    .slick-track{
+        display: flex;
+        gap: 15px;
+    }
+    .mission-sub-heading {
+      margin: 0;
+    }
+    .mission-heading {
+      font-weight: 700;
+    }
+    .mission-slider-wrapper .slick-prev:before, .mission-slider-wrapper .slick-next:before {
+      font-family: unset;
+      background: #8cc68c80;
+      font-size: 40px;
+      border-radius: 50px;
+      padding: 8px 8px 8px;
+      line-height: 0;
+    }
+    .mission-slider-wrapper .slick-prev {
+      left: -55px;
+    }
+    .mission-slider-wrapper .slick-prev, .mission-slider-wrapper .slick-next {
+      z-index: 2;
+    }
+    @media (max-width: 1400px) {
+      .mission-slider-wrapper .slick-prev:before, .mission-slider-wrapper .slick-next:before {
+        font-size: 21px;
+      }
+      .mission-slider-wrapper .slick-prev {
+        left: 25px;
+      }
+      .mission-slider-wrapper .slick-next {
+        right: 35px;
+      }
+    }
+    @media (max-width: 768px) {
+      h2.mission-heading.h2 {
+        width: 95%;
+        margin: 10px auto 20px auto;
+    }
+    
+    h3.mission-text {
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0.32px;
+    }
+    
+    #{{ section.id }} .mission-slide-wrapper {
+        padding: 15px;
+    }
+    
+    #{{ section.id }}.mission-containers {
+        padding: 35px 20px 30px;
+    }
+    }
+</style>
+
+<section id="{{ section.id }}" class="mission-containers">
+    <div class="mission-container container">
+        <div class="mission-text-wrapper">
+            <h3 class="mission-sub-heading text-md-2 font-medium-">{{ section.settings.sub_heading }}</h3>
+            <h2 class="mission-heading h2">{{ section.settings.heading }}</h2>
+        </div>
+        <div class="mission-slider-wrapper flex">
+            {%- for block in section.blocks -%}
+                <div class="mission-slide-wrapper flex">
+                    {%- if block.settings.image != blank -%}
+                        <img src="{{ block.settings.image | image_url }}" alt="" class="mission-img">
+                    {%- endif -%}
+                    <h3 class="mission-text text-xl">{{ block.settings.text }}</h3>
+                </div>
+            {%- endfor -%} 
+        </div>
+    </div>
+</section>
+
+{% schema %}
+    {
+    "name": "Our mission",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "text",
+        "id": "sub_heading",
+        "label": "Sub heading"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Slide",
+        "type": "slide",
+        "limit": 8,
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "text",
+            "label": "Text"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Our mission"
+      }
+    ]
+  }  
+  {% endschema %}

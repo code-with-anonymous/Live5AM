@@ -1,0 +1,167 @@
+{% liquid
+  assign bg_color = section.settings.bg_color
+  assign heading_color = section.settings.heading_color
+  assign heading = section.settings.heading
+%}
+
+
+{{ 'custom-faq.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+#module-faq-{{ section.id }} .module-faq__wrapper {
+    background-color: {{ bg_color }};
+}
+#module-faq-{{ section.id }} .module-faq__heading, .module-faq__button a {
+    color: {{ heading_color }};
+}
+#module-faq-{{ section.id }} .module-faq__question, .module-faq__answer {
+    color: {{ txt_color }};
+}
+#module-faq-{{ section.id }} .module-faq__item {
+    border-bottom: solid 1px #00aeef;
+}
+#module-faq-{{ section.id }} .module-faq__contents {
+    background: {{ content_bg }};
+}
+#module-faq-{{ section.id }} .module-faq__question-container::before,
+#module-faq-{{ section.id }} .module-faq__question-container::after {
+    background-color: {{ heading_color }};
+}
+{% if image_position == 'image-left' %}
+    #module-faq-{{ section.id }} .module-faq__container {
+        flex-direction: row-reverse;
+    }
+    .module-faq__image, .module-faq__image img {
+        border-radius: 10px 0 0 10px;
+    }
+    .module-faq__contents {
+        border-radius: 0 10px 10px 0;
+    }
+{% endif %}
+@media (max-width: 991px) {
+    #module-faq-{{ section.id }} .module-faq__container {
+        flex-direction: column
+    }
+}
+{% endstyle %}
+
+<div id="module-faq-{{ section.id }}" class="module-faq">
+    <div class="module-faq__wrapper" id="FAQ-Section">
+        <div class="module-faq__container d-flex">
+          <div class="module-faq__image">
+            <h2 class="module-faq_heading remove-spacing big main_black">{{ section.settings.heading }}</h2>
+        </div>
+            <div class="module-faq__contents">
+                <div class="module-faq__item-container">
+                    <div class="module-faq__item-left">
+                        {%- for block in section.blocks -%}
+                            {% liquid
+                                assign faq_question_left = block.settings.faq_question_left
+                                assign faq_answer_left = block.settings.faq_answer_left
+                                assign text_color = block.settings.text_color
+                            %}
+                            <div class="module-faq__item">
+                                <div class="module-faq__question-container">
+                                    <p class="module-faq__question remove-spacing text-xl" style="color: {{ text_color }}!important">{{ faq_question_left }}</p>
+                                    <span class="faq-section__icon">
+                                      <span class="plus">{% render 'icon-plus' %}</span>
+                                      <span class="minus">{% render 'icon-minus' %}</span>
+                                  </span>
+                                </div>
+                                <div class="module-faq__answer-container">
+                                    <p class="module-faq__answer remove-spacing .text-lg" style="color: {{ text_color }}!important">{{ faq_answer_left }}</p>
+                                </div>
+                            </div>
+                        {%- endfor -%}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+  $(document).ready(function() {
+      // Initially open the first item
+      $('.module-faq__item-container .module-faq__item:nth-child(1) .module-faq__question-container').addClass('active');
+      $('.module-faq__item-container .module-faq__item:nth-child(1) .module-faq__answer-container').slideDown();
+      $('.module-faq__item-container .module-faq__item:nth-child(1) .plus').hide();
+      $('.module-faq__item-container .module-faq__item:nth-child(1) .minus').show();
+  
+      $('.module-faq__question-container').on('click', function() {
+          // Check if the clicked item already has the active class
+          if (!$(this).hasClass('active')) {
+              // If not, close all answers and remove active class from all questions
+              $('.module-faq__answer-container').slideUp();
+              $('.module-faq__question-container').removeClass('active');
+              $('.plus').show();
+              $('.minus').hide();
+  
+              // Then, open the clicked item
+              $(this).siblings('.module-faq__answer-container').slideDown();
+              $(this).addClass('active');
+              $(this).find('.plus').hide();
+              $(this).find('.minus').show();
+          }
+      });
+  });
+  
+</script>
+
+{% schema %}
+{
+    "name": "FAQ Module",
+    "settings": [
+        {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background Color",
+            "default": "#d8e7ed"
+        },
+        {
+            "type": "color",
+            "id": "heading_color",
+            "label": "Heading Color",
+            "default": "#373737"
+        },
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading",
+            "default": "Frequently Asked Questions"
+        }
+    ],
+    "blocks": [
+        {
+            "name": "FAQ Item",
+            "type": "faq_left",
+            "settings": [
+                {
+                    "type": "textarea",
+                    "id": "faq_question_left",
+                    "label": "FAQ Question",
+                    "default": "Lorem ipsum dolor sit amet consectetur, adipisicing elit?"
+                },
+                {
+                    "type": "textarea",
+                    "id": "faq_answer_left",
+                    "label": "FAQ Answer",
+                    "default": "Lorem ipsum dolor sit amet consectetur adipisicing elit. In, nulla? Suscipit corrupti nemo consequuntur necessitatibus sunt perferendis, dolores consectetur itaque quas eum enim nulla, laborum laboriosam, provident commodi odit animi!"
+                },
+                {
+                  "type": "color",
+                  "id": "text_color",
+                  "label": "Text Color",
+                  "default": "#0d0e13"
+              }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "FAQ Module",
+            "category": "FAQ"
+        }
+    ]
+} 
+{% endschema %}

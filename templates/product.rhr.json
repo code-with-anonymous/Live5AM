@@ -1,0 +1,655 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "ba777167-fcf6-4e71-b630-1cf302befb9f": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "rating",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share",
+        "ba777167-fcf6-4e71-b630-1cf302befb9f"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_sticky_info": true,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "0acca0bb-908f-4baa-953f-4cbbefa35754": {
+      "type": "module-featured-product",
+      "blocks": {
+        "04bbeaef-6263-4d48-8203-b89540c20ea9": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_pzfxHq": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "514ee581-f704-424a-a370-87b21b2cc1ff": {
+          "type": "description",
+          "settings": {}
+        },
+        "37722337-9faf-4f0b-9a51-b947672a3844": {
+          "type": "product_desc_block",
+          "settings": {
+            "icon_image1": "shopify://shop_images/Path_34765.svg",
+            "icon_text1": "<p><strong>Helps Relieve Symptoms of Stress</strong></p>",
+            "icon_image2": "shopify://shop_images/Path_34765.svg",
+            "icon_text2": "<p><strong>Helps to Support Cognitive Function</strong></p>",
+            "icon_image3": "shopify://shop_images/Path_34765.svg",
+            "icon_text3": "<p><strong>Increase Energy and Stamina</strong></p>",
+            "icon_image4": "shopify://shop_images/Path_34765.svg",
+            "icon_text4": "<p><strong>Source of / Provides Antioxidants</strong></p>"
+          }
+        },
+        "variant_picker_fU3eM4": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "f45818f7-8de0-4658-8993-5e11a9797585": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "d6a66ee8-7189-429b-bb57-f6ae962c2332": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "BENEFITS",
+            "content": "• Helps to temporary relieve symptoms of stress (such as mental fatigue and sensation of weakness). <br>\n•  Helps support cognitive function (such as mental focus and mental stamina).<br>\n• Source of/Provides antioxidants.<br>\n• Used in Herbal Medicine as an adaptogen to help increase energy and resistance to stress (e.g. in case of mental and physical fatigue related to stress)."
+          }
+        },
+        "031cc50c-4551-4bb3-a690-5ce7e57bd704": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "HOW TO USE",
+            "content": "• Take 1 capsule 1-2 times a day"
+          }
+        },
+        "26b9b737-52f3-4ed6-b4d3-4dccf2334597": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "title": "FUNCTIONS",
+            "content": "• Can penetrate the blood-brain barrier at higher levels than other forms of magnesium, which makes it the most bioavailable magnesium for the brain<br>"
+          }
+        },
+        "bf8f0e2c-43b9-4d4d-82ee-033a72fa9f36": {
+          "type": "collapsible_row",
+          "settings": {
+            "title": "INGREDIENTS",
+            "content": "• <b>Medicinal Ingredients:</b> Rhodiola (Rhodiola rosea - Root) (Salidroside 1%, Rosavins 3% - 200 mg<br>\n• <b> Non-medicinal Ingredients:</b> Hypromellose, Rice flour, Magnesium stearate <br>"
+          }
+        },
+        "657cad6f-bf32-4b7c-a417-b63cb3ba8213": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "title": "TESTING",
+            "content": "• <b>Cognitive Enhancement</b> - Magnesium L. Threonate has been\nshown to improve cognitive function and memory.<br>\n• <b>Brain Health</b> - This form Of magnesium can easily cross the\nblood-brain barrier, leading to increased magnesium levels in\nthe brain.<br>\n• <b>Sleep Quality</b> - Magnesium L. Threonate has calming properties and may promote better sleep quality.<br>\n• <b>Stress Reduction</b> - This form Of magnesium has been found\nto reduce stress and anxiety.<br>\n• <b>Overall Well-being</b> Magnesium L. Threonate is essential for many bodily functions, including muscle and nerve function,\nenergy metabolism, and bone health."
+          }
+        }
+      },
+      "block_order": [
+        "04bbeaef-6263-4d48-8203-b89540c20ea9",
+        "judge_me_reviews_preview_badge_pzfxHq",
+        "514ee581-f704-424a-a370-87b21b2cc1ff",
+        "37722337-9faf-4f0b-9a51-b947672a3844",
+        "variant_picker_fU3eM4",
+        "f45818f7-8de0-4658-8993-5e11a9797585",
+        "d6a66ee8-7189-429b-bb57-f6ae962c2332",
+        "031cc50c-4551-4bb3-a690-5ce7e57bd704",
+        "26b9b737-52f3-4ed6-b4d3-4dccf2334597",
+        "bf8f0e2c-43b9-4d4d-82ee-033a72fa9f36",
+        "657cad6f-bf32-4b7c-a417-b63cb3ba8213"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "475d48b9-c953-4c3f-97b0-e943487435a6": {
+      "type": "custom-benefits",
+      "blocks": {
+        "cec3085b-da6d-417f-80bb-3c2fa2b30c6f": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/ChatGPT_Image_Jun_1_2025_02_31_27_PM_4cd6ec30-1172-4bf9-8067-4c8d85ff376c.png",
+            "title": "Made in Canada"
+          }
+        },
+        "9cdbded4-3a4a-4507-978e-7e75caaceb5c": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_02.png",
+            "title": "GMP Certified Facility"
+          }
+        },
+        "90edcb1a-19ba-4970-b6d1-78fb8ec984d4": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_03.png",
+            "title": "Money Saving Subscriptions"
+          }
+        },
+        "d590a2cd-bdfb-4e8b-bc7b-fd2a6cded27d": {
+          "type": "benefits_content",
+          "settings": {
+            "benefits_image": "shopify://shop_images/Icon_04.png",
+            "title": "Third Party Lab Tested"
+          }
+        }
+      },
+      "block_order": [
+        "cec3085b-da6d-417f-80bb-3c2fa2b30c6f",
+        "9cdbded4-3a4a-4507-978e-7e75caaceb5c",
+        "90edcb1a-19ba-4970-b6d1-78fb8ec984d4",
+        "d590a2cd-bdfb-4e8b-bc7b-fd2a6cded27d"
+      ],
+      "settings": {
+        "background_color": "#d8e7ed"
+      }
+    },
+    "abfeb7ab-bdec-4ec1-8ad5-1fedbc08058c": {
+      "type": "module-img-drag-slide",
+      "blocks": {
+        "27ff6b8b-71c9-4215-8c37-ed203ce2fe3d": {
+          "type": "comparison-item",
+          "settings": {
+            "comparison_image_brand": "shopify://shop_images/Home_Comparison_Chart_-_Other_Brands_1.png",
+            "comparison_image_brand-mobile": "shopify://shop_images/Comparison_Chart_-_Live_5AM_mobile_e6de50b4-0722-4012-b62f-14b14e358038.png",
+            "brand_logo": "shopify://shop_images/Logo_2.svg",
+            "brand_description1": "Lorem Ipsum Dolor 1",
+            "brand_description2": "Lorem Ipsum Dolor 2",
+            "brand_description3": "Lorem Ipsum Dolor 3",
+            "comparison_image_other": "shopify://shop_images/Group_39462_1.png",
+            "comparison_image_other-mobile": "shopify://shop_images/Comparison_Chart_-_Other_Brands_mobile_fbcb87ba-75f6-4b00-8c77-fefd4a5b78db.png",
+            "other_heading": "Other OTC Brands",
+            "other_description1": "Lorem Ipsum Dolor 1",
+            "other_description2": "Lorem Ipsum Dolor 2",
+            "other_description3": "Lorem Ipsum Dolor 3",
+            "other_description4": "Lorem Ipsum Dolor 4",
+            "other_description5": "Lorem Ipsum Dolor 5"
+          }
+        }
+      },
+      "block_order": [
+        "27ff6b8b-71c9-4215-8c37-ed203ce2fe3d"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "bg_image": "shopify://shop_images/BG_2.png",
+        "bg_color": "#ffffff",
+        "heading": "Here's how",
+        "heading_bcolor": "#fcddd2",
+        "n_heading": "we're different.",
+        "desciption": "We know you have a lot of choices when it comes to supplements."
+      }
+    },
+    "e07b3caa-ea19-4bf3-b988-9406c72acda1": {
+      "type": "module-comparison-slider",
+      "disabled": true,
+      "settings": {
+        "bg_image": "shopify://shop_images/Comparison_BG_2x_1d88a25a-285d-484e-a741-fb79f5c0d0fe.png",
+        "bg_color": "#ffffff",
+        "heading": "Here's how",
+        "heading_bcolor": "#fcddd2",
+        "n_heading": "we're different.",
+        "desciption": "We know you have a lot of choices when it comes to supplements.",
+        "comparison_image_brand": "shopify://shop_images/Home_Comparison_Chart_-_lIVE_5AM_no_BG.png",
+        "comparison_image_brand_mobile": "shopify://shop_images/Group_39479.png",
+        "comparison_image_other": "shopify://shop_images/Group_39477.png",
+        "comparison_image_other_mobile": "shopify://shop_images/Group_39475.png"
+      }
+    },
+    "f03b1542-d9d8-4f22-8cb1-e07b910614aa": {
+      "type": "custom-discover-accordion",
+      "blocks": {
+        "e7390489-ce89-4459-accb-168ce5bedd70": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "About Rhodiola Rosea",
+            "description": "<p><em>Rhodiola rosea,</em> often called “rhodiola” for short, is a plant in the genus <em>Rhodiola</em> that’s used as an herbal supplement with adaptogenic properties that help to provide general resistance to stress. </p><p>Although its mechanisms of action are not completely understood, it is clear that rhodiola increases resilience to stress at both the cellular and systemic levels.</p>"
+          }
+        },
+        "faq_contents_XNBTJt": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "169f7b3d-6666-40b9-ae23-52437e00eb01": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "How It Works",
+            "description": "<p>Although it is known for its ability to alleviate psychological stress and anxiety, rhodiola has also been shown to interact with cellular stress-response signaling in<em>in vitro</em>studies, indicating that it may have benefits at the cellular level as well as the systemic level. The mechanisms behind rhodiola’s ability to mitigate stress in humans are complex and not well understood. The anti-stress effects of rhodiola may occur in part due to it being able to blunt cortisol release under stressful conditions.</p>"
+          }
+        },
+        "faq_contents_B4xCYx": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "description": ""
+          }
+        },
+        "a96891a9-598c-434d-b132-1eeb2a767847": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "Main Drawbacks",
+            "description": "<p>The main benefits of rhodiola are associated with its adaptogenic properties and include reduced stress and fatigue, as well as increased mental performance, particularly under stressful conditions. Rhodiola has an extensive track record for efficacy, with medicinal use dating back centuries, when it was used to promote healing, stress relief, and increased sense of wellbeing. In preclinical studies involving model organisms such as fruit flies, worms, and yeast, rhodiola has been shown to have anti-aging and longevity-promoting properties, as well as anti-cancer effects. More research is needed to determine whether there are similar effects in humans.<br/><br/>Finally,<em>Rhodiola</em>may be beneficial in improving the symptoms ofischemic heart diseaseandchronic obstructive pulmonary diseasewhen used in conjunction with routine medical treatments.</p>"
+          }
+        },
+        "5974fa75-e8e6-4aa0-b87e-0c829181f655": {
+          "type": "faq-contents",
+          "settings": {
+            "title": "Cautions and warnings",
+            "description": "<ul><li>Consult a health care practitioner prior to use if you are taking antidepressant medication, hormone replacement therapy (HRT) or birth control medication.</li><li>Consult a health care practitioner if symptoms persist or worsen.</li><li>Consult a health care practitioner prior to use if you are pregnant or breastfeeding.</li><li>Do not use this product if you have bipolar disorder or bipolar spectrum disorder.</li><li>Stop use if you experience irritability or insomnia.</li></ul>"
+          }
+        },
+        "6c7dd969-978d-470b-924d-1c9bb4ecc766": {
+          "type": "faq-contents",
+          "disabled": true,
+          "settings": {
+            "title": "Studies",
+            "description": "<p>Magnesium is an essential dietary nutrient and is one of the most abundant minerals in the body. Magnesium acts as an electrolyte and is a cofactor for more than 300 enzymes. Magnesium is required for energy (ATP) production, glucose metabolism, DNA and protein synthesis, nerve conduction, bone health, and cardiovascular regulation, among other functions. It also plays a crucial role in the synthesis and activation of vitamin D. Dietary sources of magnesium include dark green leafy vegetables, nuts and seeds, legumes, whole grains, and meat/fish such as salmon, chicken, and beef.[4] Many foods such as breakfast cereals and bread are fortified with magnesium. It appears that approximately 20%–40% of the dietary magnesium that enters the body becomes bioavailable.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "e7390489-ce89-4459-accb-168ce5bedd70",
+        "faq_contents_XNBTJt",
+        "169f7b3d-6666-40b9-ae23-52437e00eb01",
+        "faq_contents_B4xCYx",
+        "a96891a9-598c-434d-b132-1eeb2a767847",
+        "5974fa75-e8e6-4aa0-b87e-0c829181f655",
+        "6c7dd969-978d-470b-924d-1c9bb4ecc766"
+      ],
+      "settings": {
+        "bg_image": "shopify://shop_images/Comparison_BG_2x_1d88a25a-285d-484e-a741-fb79f5c0d0fe.png",
+        "title": "Discover more about this supplement.",
+        "background_color": ""
+      }
+    },
+    "f2670d13-ccf0-4f63-8129-2ad458d110cb": {
+      "type": "custom-icon-slider",
+      "blocks": {
+        "589ab653-a6d4-424f-b146-da62d1a02ef5": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon_15d05354-0c8e-4b6e-9b9c-96d8c086b86c.png",
+            "content_title": "Enhanced Cognitive Function",
+            "content_description": "Boost your mental clarity and focus, essential for high achievers like you."
+          }
+        },
+        "be90d49b-16cf-467b-817d-8ee151c1e606": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon-1.png",
+            "content_title": "Improved Physical Performance",
+            "content_description": "Fuel your body with the right nutrients, enhancing stamina and strength."
+          }
+        },
+        "ed70dfbf-951b-49b1-a6f7-c33e362f5f26": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon-2.png",
+            "content_title": "Balanced Well-being",
+            "content_description": "Find harmony in your daily life with supplements that align with your health and happiness."
+          }
+        },
+        "843083cd-fb53-4188-8746-c967d6b6e1f1": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon_15d05354-0c8e-4b6e-9b9c-96d8c086b86c.png",
+            "content_title": "Enhanced Cognitive Function",
+            "content_description": "Boost your mental clarity and focus, essential for high achievers like you."
+          }
+        },
+        "777f3694-f189-47bc-9271-9c98746ab9d2": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon-1.png",
+            "content_title": "Improved Physical Performance",
+            "content_description": "Fuel your body with the right nutrients, enhancing stamina and strength."
+          }
+        },
+        "d856d000-4c62-4137-a32c-d9882d0328f2": {
+          "type": "slide_content",
+          "settings": {
+            "content_image": "shopify://shop_images/Benefit_Icon-2.png",
+            "content_title": "Balanced Well-being",
+            "content_description": "Find harmony in your daily life with supplements that align with your health and happiness."
+          }
+        }
+      },
+      "block_order": [
+        "589ab653-a6d4-424f-b146-da62d1a02ef5",
+        "be90d49b-16cf-467b-817d-8ee151c1e606",
+        "ed70dfbf-951b-49b1-a6f7-c33e362f5f26",
+        "843083cd-fb53-4188-8746-c967d6b6e1f1",
+        "777f3694-f189-47bc-9271-9c98746ab9d2",
+        "d856d000-4c62-4137-a32c-d9882d0328f2"
+      ],
+      "settings": {
+        "title": "Elevate your life with these benefits",
+        "background_color": "#f9fae5"
+      }
+    },
+    "17170278129194e040": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_Yk6hgX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_Yk6hgX"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "99e3ff04-f855-4817-98ee-ead202fd320a": {
+      "type": "UGC-Slider",
+      "blocks": {
+        "d7576dd0-ed34-4f53-aa8f-292b1d38ce41": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6240_2x_0723c2cf-63d3-4510-8dcd-2e5a1c6139de.png"
+          }
+        },
+        "bc8d9b66-c79f-4a83-92e4-7cabb49260be": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6241_2x_9734ed69-c3a5-4348-b6bb-d220cc96e5f4.png"
+          }
+        },
+        "73806500-e7c2-46cf-8edf-e4e86bbabe3e": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6239_2x_14adee0c-d55f-406e-af3c-8ab435271afc.png"
+          }
+        },
+        "0dcb9b71-4565-48aa-a26f-74abb6ac2bbc": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6242_2x_ea8f5441-c146-4eb3-aba3-fd346d5b28c9.png"
+          }
+        },
+        "6f25b017-cd45-4fe3-8205-71056f0270d3": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6240_2x_0723c2cf-63d3-4510-8dcd-2e5a1c6139de.png"
+          }
+        },
+        "8b9bad1d-3421-4954-9b33-15427b9ce257": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6241_2x_9734ed69-c3a5-4348-b6bb-d220cc96e5f4.png"
+          }
+        },
+        "bd776b9c-1110-4233-a649-1410eb7cce15": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6239_2x_14adee0c-d55f-406e-af3c-8ab435271afc.png"
+          }
+        },
+        "d1325780-3c83-4513-9473-948ff3c3bd91": {
+          "type": "ugc_video",
+          "settings": {
+            "temp_image": "shopify://shop_images/Group_6242_2x_ea8f5441-c146-4eb3-aba3-fd346d5b28c9.png"
+          }
+        }
+      },
+      "block_order": [
+        "d7576dd0-ed34-4f53-aa8f-292b1d38ce41",
+        "bc8d9b66-c79f-4a83-92e4-7cabb49260be",
+        "73806500-e7c2-46cf-8edf-e4e86bbabe3e",
+        "0dcb9b71-4565-48aa-a26f-74abb6ac2bbc",
+        "6f25b017-cd45-4fe3-8205-71056f0270d3",
+        "8b9bad1d-3421-4954-9b33-15427b9ce257",
+        "bd776b9c-1110-4233-a649-1410eb7cce15",
+        "d1325780-3c83-4513-9473-948ff3c3bd91"
+      ],
+      "settings": {
+        "title_with_background_color": "A healthy start",
+        "title_background_color": "#d8e7ed",
+        "title_without_background_color": "to every day!",
+        "description": "Follow us on Instagram and Facebook @Live5AM and unlock the opportunity to showcase your wellness journey! 📸✨ Tag us in your share your life-changing stories, and become a part of our community.",
+        "show_facebook_icon": false,
+        "show_instagram_icon": false,
+        "facebook_link": ""
+      }
+    },
+    "0b9c0bda-5abc-4a4c-b84f-2bbb8aacac44": {
+      "type": "module-blog-slider",
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Essential reading",
+        "heading_without_background_color": "for you",
+        "header_text_background_color": "#fcddd2",
+        "header_text_with_background_color": "rgba(0,0,0,0)",
+        "blog_subheading": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'",
+        "blog_category": "health-nutrition",
+        "blog_count": 3,
+        "blog_default": "shopify://shop_images/Image-1.svg",
+        "txt_color": "#0d0e13",
+        "bg_color": "#ede3d8",
+        "content_bg": "#f2f2f2",
+        "btn_bg": "#00aeef"
+      }
+    },
+    "639a6241-0d89-4f32-a0f9-6b587dc0c9ef": {
+      "type": "custom-money-back",
+      "disabled": true,
+      "settings": {
+        "title": "Our empty bottle promise",
+        "description": "We stand by our quality! If you don't feel a difference within 30 days, let us know and we'll refund you in full, even if your bottle is empty.",
+        "background_color": "#eedceb"
+      }
+    },
+    "ab551dd7-6467-47e0-932f-016ce52b3d38": {
+      "type": "custom-faq",
+      "blocks": {
+        "3a6ef535-ab35-4017-8fb1-041f44336e72": {
+          "type": "faq_left",
+          "disabled": true,
+          "settings": {
+            "faq_question_left": "How does Magnesium Glycinate differ from other magnesium forms?",
+            "faq_answer_left": "Magnesium L-Threonate is a form of magnesium that uniquely combined with L-Threonate, allowing it to cross the blood-brain barrier effectively. This high bioavailability form is sometimes called \"brain magnesium.",
+            "text_color": "#0d0e13"
+          }
+        },
+        "d97701c4-43e4-40c1-9bb0-7d9ca3daa242": {
+          "type": "faq_left",
+          "disabled": true,
+          "settings": {
+            "faq_question_left": "What are the health benefits of Magnesium L-Threonate supplements?",
+            "faq_answer_left": "Magnesium Threonate helps in the development and maintenance of bones and teeth. It supports tissue formation, proper muscle function, and contributes to the body's metabolic processes. It also helps maintain electrolyte balance.",
+            "text_color": "#0d0e13"
+          }
+        },
+        "c93ea6c4-30e9-45a4-ad41-fa2945e61cdc": {
+          "type": "faq_left",
+          "settings": {
+            "faq_question_left": "Is this product lab certified?",
+            "faq_answer_left": "Yes. Our manufacturer works with independent third party laboratories for quality verification of raw materials and finished products.",
+            "text_color": "#0d0e13"
+          }
+        },
+        "bffb999b-c089-4e3c-a656-99561b4f6d3f": {
+          "type": "faq_left",
+          "settings": {
+            "faq_question_left": "Where is this product manufactured?",
+            "faq_answer_left": "Toronto, Ontario, Canada",
+            "text_color": "#0d0e13"
+          }
+        },
+        "39bd6d84-8dbe-4c9a-b473-26bc47bb205e": {
+          "type": "faq_left",
+          "settings": {
+            "faq_question_left": "What is the elemental magnesium content per serving in this supplement?",
+            "faq_answer_left": "Each capsule of our Magnesium Bisglycinate supplement provides 200 mg of elemental magnesium.",
+            "text_color": "#0d0e13"
+          }
+        },
+        "faq_left_FB8VFd": {
+          "type": "faq_left",
+          "disabled": true,
+          "settings": {
+            "faq_question_left": "When is the best time to take Magnesium L-Threonate supplements?",
+            "faq_answer_left": "For optimal absorption and effectiveness, take 3 capsules daily, preferably with a meal. Consult with a healthcare practitioner for personalized advice on timing and dosage.",
+            "text_color": "#0d0e13"
+          }
+        }
+      },
+      "block_order": [
+        "3a6ef535-ab35-4017-8fb1-041f44336e72",
+        "d97701c4-43e4-40c1-9bb0-7d9ca3daa242",
+        "c93ea6c4-30e9-45a4-ad41-fa2945e61cdc",
+        "bffb999b-c089-4e3c-a656-99561b4f6d3f",
+        "39bd6d84-8dbe-4c9a-b473-26bc47bb205e",
+        "faq_left_FB8VFd"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "#d8e7ed",
+        "heading_color": "#373737",
+        "heading": "Frequently Asked Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "0acca0bb-908f-4baa-953f-4cbbefa35754",
+    "related-products",
+    "475d48b9-c953-4c3f-97b0-e943487435a6",
+    "abfeb7ab-bdec-4ec1-8ad5-1fedbc08058c",
+    "e07b3caa-ea19-4bf3-b988-9406c72acda1",
+    "f03b1542-d9d8-4f22-8cb1-e07b910614aa",
+    "f2670d13-ccf0-4f63-8129-2ad458d110cb",
+    "17170278129194e040",
+    "99e3ff04-f855-4817-98ee-ead202fd320a",
+    "0b9c0bda-5abc-4a4c-b84f-2bbb8aacac44",
+    "639a6241-0d89-4f32-a0f9-6b587dc0c9ef",
+    "ab551dd7-6467-47e0-932f-016ce52b3d38"
+  ]
+}

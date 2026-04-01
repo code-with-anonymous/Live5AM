@@ -1,0 +1,91 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "de1e4ac8-1eca-4682-8697-df44959dc8b9": {
+      "type": "social-one-page",
+      "blocks": {
+        "11d8a662-f003-485f-a971-3bb4149d5381": {
+          "type": "description",
+          "settings": {
+            "upper_text": "You've taken a significant step towards personalized well-being and peak performance.",
+            "lower_text": "You've taken a significant step towards personalized well-being and peak performance. Here's what you can look forward to:"
+          }
+        },
+        "2931cd3f-5713-4eb8-b02a-2b8f11962cf7": {
+          "type": "checklist",
+          "settings": {
+            "list": "FREE additional information"
+          }
+        },
+        "6505e114-4e44-464f-97be-93e19b828028": {
+          "type": "checklist",
+          "settings": {
+            "list": "More life changing stories"
+          }
+        },
+        "4cec3657-f74f-4f22-9872-f371622e0fb0": {
+          "type": "checklist",
+          "settings": {
+            "list": "Upcoming product releases"
+          }
+        },
+        "ead3e069-fa41-4439-ad43-be35a824d004": {
+          "type": "checklist",
+          "settings": {
+            "list": "Access to our discounts and promos"
+          }
+        },
+        "b803e0be-0c8d-40a1-a93a-c7e27c2ad232": {
+          "type": "testimonials",
+          "settings": {
+            "quote": "shopify://shop_images/Quote_2x_80646d06-95bb-4b69-be00-1e90c6df2535.png",
+            "image": "shopify://shop_images/happy-woman-athlete-and-bicycle-in-nature-for-exe-2023-04-20-19-26-08-utc_2x_31cb0c50-876a-42ce-9894-212e4782f0c8.png",
+            "name": "Mark, Athlete",
+            "subject": "Painful muscle cramps",
+            "review": "\"I was skeptical at first, but Live 5AM has won me over. The quality is unmatched, and I appreciate the transparency. It's now a staple in my daily routine.\"",
+            "text_color": "",
+            "background_color": "#d8edd8",
+            "star_color": "#8cc68c",
+            "rating_count": 5
+          }
+        }
+      },
+      "block_order": [
+        "11d8a662-f003-485f-a971-3bb4149d5381",
+        "2931cd3f-5713-4eb8-b02a-2b8f11962cf7",
+        "6505e114-4e44-464f-97be-93e19b828028",
+        "4cec3657-f74f-4f22-9872-f371622e0fb0",
+        "ead3e069-fa41-4439-ad43-be35a824d004",
+        "b803e0be-0c8d-40a1-a93a-c7e27c2ad232"
+      ],
+      "custom_css": [],
+      "settings": {
+        "logo": "shopify://shop_images/Logo_2.svg",
+        "heading": "Thank You for Choosing Live 5AM!",
+        "form": "",
+        "form_heading": "Be One Of The First.",
+        "form_description": "Sign up now and be the first to know about new product launches, life changing stories, health tips, and more perks."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "de1e4ac8-1eca-4682-8697-df44959dc8b9"
+  ]
+}

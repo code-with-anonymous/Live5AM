@@ -1,0 +1,149 @@
+.newsletter__wrapper {
+  padding-right: calc(4rem / var(--font-body-scale));
+  padding-left: calc(4rem / var(--font-body-scale));
+  padding:100px 0;
+}
+.newsletter__subheading p {
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.35px;
+  color: #373737;
+}
+@media screen and (min-width: 750px) {
+  .newsletter__wrapper {
+    padding-right: 9rem;
+    padding-left: 9rem;
+  }
+}
+
+.newsletter__wrapper > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.newsletter__wrapper > * + * {
+  margin-top: 2rem;
+}
+
+.newsletter__wrapper > * + .newsletter-form {
+  margin-top: 3rem;
+}
+
+.newsletter__subheading {
+  max-width: 70rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.newsletter__wrapper .newsletter-form__field-wrapper {
+  max-width: 36rem;
+}
+
+.newsletter-form__field-wrapper .newsletter-form__message {
+  margin-top: 1.5rem;
+}
+
+.newsletter__button {
+  margin-top: 3rem;
+  width: fit-content;
+}
+
+@media screen and (min-width: 750px) {
+  .newsletter__button {
+    flex-shrink: 0;
+    margin: 0 0 0 1rem;
+  }
+
+}
+.newsletter-form__button {right: 0;border-radius: 50px;background: #373737!important;color: #fff;/* font-size: 100px; */width: 60px; font-family: "Josefin Sans" , sans-serif!important;}
+
+.newsletter-form__button .icon {
+    width: 25px;
+    height: auto;
+    font-size: 5;
+    font-family: "Josefin Sans" , sans-serif!important;
+}
+.footer__wrapper .newsletter-form__button {
+  background: #ffffff!important;
+  color: #00AEEF;
+}
+
+.footer__wrapper input.newsletter-input {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 12px;
+}
+
+.form-wrapper.flex {
+  gap: 15px;
+}
+
+.newsletter form {
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.newsletter-form__field-wrapper.scroll-trigger.animate--slide-in {
+  gap: 15px;
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (max-width: 768px) {
+  /* .newsletter.center {
+    background-size: 200% 70%!important;
+    background-position: bottom right!important;
+    padding-top: 25px;
+  } */
+  .newsletter__wrapper{
+    padding: 25px 0 200px 0;
+  }
+  .newsletter__subheading p {
+    font-size: 12px;
+    line-height: 16px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 0px!important;
+  }
+
+  .newsletter input.newsletter-input {
+      padding: 13px!important;
+      font-size: 12px!important;
+  }
+  .newsletter__content-wrapper .form-wrapper {
+      width: 85%!important;
+      margin: auto;
+  }
+  .tesimonial__quote-icon {
+    position: relative;
+    max-width: 100%;
+    transform: unset;
+    text-align: center;
+  }
+
+  .tesimonial__quote-icon svg {
+      width:46px;
+      height:46px;
+  }
+
+  .testimonial__conent {
+      width: 95%;
+      margin: 15px auto;
+      font-size: 24px;
+      line-height: 30px;
+      letter-spacing: 0.24px;
+  }
+
+  .testimonial__container {
+      padding: 30px 0;
+  }
+}
+
+
+@media screen and (max-width: 580px) {
+  
+.newsletter__subheading p {
+  width: 82%;
+}
+/* .newsletter.center {
+  background-size: 200% 48%!important;
+} */
+}

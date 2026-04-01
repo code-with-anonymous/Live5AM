@@ -1,0 +1,57 @@
+{{ 'custom-announcement-bar.css' | asset_url | stylesheet_tag }}
+
+<section id="c-announcement">
+  <div class="fluid-container ">
+    <div class="container x-0">
+      <ul class="flex w-full center-center x-0 announcement__wrapper">
+        {%- for block in section.blocks -%}
+          <li class="nav-li">
+            <span class="flex center-center text-md">
+              <a href="{{block.settings.link}}">
+                {{ block.settings.text }}
+              </a>
+              {% if forloop.last == false %}
+                <p class="nav-divider">|</p>
+              {% endif %}
+            </span>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+{% schema %}
+  {
+    "name": "custom-announcement-bar",
+    "max_blocks": 3,
+    "class": "custom-announcement-bar",
+    "settings": [],
+    "blocks": [
+      {
+        "type": "announcement",
+        "name": "text link",
+        "settings": [
+          {
+            "type": "text",
+            "id": "text",
+            "default": "Welcome to our store",
+            "label": "Text"
+          }, {
+            "type": "url",
+            "id": "link",
+            "label": "Link"
+          }
+        ]
+      }
+    ],
+
+    "presets": [
+      {
+        "name": "custom-announcement"
+      }
+    ]
+
+  }
+{% endschema %}

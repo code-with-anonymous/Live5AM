@@ -1,0 +1,170 @@
+{%liquid
+    assign section_id = section.settings.section_id
+    assign bg_color = section.settings.bg_color
+    assign blog_heading = section.settings.blog_heading
+    assign blog_subheading = section.settings.blog_subheading
+    assign blog_category = section.settings.blog_category
+    assign blog_default = section.settings.blog_default
+    assign txt_color = section.settings.txt_color
+    assign content_bg = section.settings.content_bg
+    assign btn_bg = section.settings.btn_bg
+%}
+
+{{ 'module-blog-slider.css' | asset_url | stylesheet_tag }}
+
+<style>
+    .title-with-background-un{
+        background-color: {{ section.settings.header_text_background_color }}
+        ;
+        border-radius: 25px;
+        padding: 0 5px 0 5px;
+      }
+      .title-without-background-un{
+        background-color: {{ section.settings.header_text_with_background_color }}
+        ;
+        border-radius: 25px;
+        padding: 0 5px 0 5px;
+      }
+      #module-blog-slider-{{ section.id }}.module-blog-slider{
+        overflow: hidden;
+    }
+</style>
+
+<div id="module-blog-slider-{{ section.id }}" class="module-blog-slider" style="background: {{ bg_color }}">
+    <div id="{{ section_id }}" class="blog-slider__wrapper container max_section_width">
+        <div class="blog-slider__container">
+            <div class="blog-slider__title-icon">
+                <span class="flex justify-center">
+                    <h1 class="blog-slider__heading remove-spacing title-with-background-un m-0 h2 font-bold">{{ section.settings.heading_with_background_color }}
+                    </h1>
+                    &nbsp;
+                    <h1 class="blog-slider__heading title-without-background-un remove-spacing m-0 h2 font-bold">{{ section.settings.heading_without_background_color }}
+                    </h1>
+                  </span>
+                <p class="blog-slider__subheading remove-spacing text-xl">{{ blog_subheading }}</p>
+            </div>
+
+            <div class="blog-slider__slider">
+                {% for article in blogs[blog_category].articles %}
+                    <div class="blog-slider__slide-item" style="background: {{ content_bg }};">
+                        <a class="slider_url" href="{{ article.url }}">
+                            <div class="blog-slider__slide-item-container">
+                                <div class="slide-item__image-content">
+                                    <div class="slide-item__image">
+                                        {% if article.image != blank %}
+                                            <img src="{{ article.image | image_url }}">
+                                        {% elsif article.image == blank and blog_default != blank %}
+                                            <img src="{{ blog_default | image_url }}">
+                                        {% else %}
+                                            <img src="https://cdn.shopify.com/s/files/1/0798/1888/3387/files/Image.svg?v=1695716468">
+                                        {% endif %}
+                                    </div>
+                                    <div class="slide-item__content">
+                                        <h2 class="slide-item__article-heading remove-spacing">{{ article.title }}</h2>
+                                        {% if article.excerpt != blank %}
+                                            <p class="slide-item__excerpt remove-spacing">{{ article.excerpt }}</p>
+                                        {% else %}
+                                            <div class="slide-item__excerpt remove-spacing">{{ article.content }}</div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+
+                                <div class="slide-item__read-more">
+                                    <p class="remove-spacing">READ MORE</p>
+                                    <img src="https://cdn.shopify.com/s/files/1/0798/1888/3387/files/image_12.png?v=1695720873" style="background: {{ btn_bg }};">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Module Blog Slider",
+    "class": "module",
+    "settings": [
+        {
+            "type": "text",
+            "label": "Heading with background color",
+            "id": "heading_with_background_color",
+            "default": "Uniquely crafted, &nbsp"
+        },
+        {
+            "type": "text",
+            "label": "Heading without background color",
+            "id": "heading_without_background_color",
+            "default": "just for you"
+        },
+        {
+            "type": "color",
+            "id": "header_text_background_color",
+            "label": "Header text background color"
+        },
+        {
+            "type": "color",
+            "id": "header_text_with_background_color",
+            "label": "Header text background color"
+        },
+        {
+            "type": "text",
+            "id": "blog_subheading",
+            "label": "Blog Sub Heading",
+            "default": "We're all about relying on solid science for our supplements and never hesitating to ask, 'Could there be a better way?'"
+        },
+        {
+            "type": "blog",
+            "id": "blog_category",
+            "label": "Blog Category"
+        },
+        {
+            "type": "range",
+            "id": "blog_count",
+            "min": 3,
+            "max": 6,
+            "step": 1,
+            "label": "Blogs count to show",
+            "default": 3
+            },
+        {
+            "type": "image_picker",
+            "id": "blog_default",
+            "label": "Blog Default Image",
+            "info": "Add default image to replace current default for this section"
+        },
+        {
+            "type": "color",
+            "id": "txt_color",
+            "label": "Text Color",
+            "default": "#0d0e13"
+        },
+        {
+            "type": "color",
+            "id": "bg_color",
+            "label": "Background Color",
+            "default": "#EDE3D8"
+        },
+        {
+            "type": "color",
+            "id": "content_bg",
+            "label": "Content Background Color",
+            "default": "#f2f2f2"
+        },
+        {
+            "type": "color",
+            "id": "btn_bg",
+            "label": "Button Background Color",
+            "default": "#00aeef"
+        }
+    ],
+    "presets": [
+      {
+        "name": "Module Blog Slider",
+        "category": "banner"
+      }
+    ]
+  }
+{% endschema %}

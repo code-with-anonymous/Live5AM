@@ -1,0 +1,1289 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slide-0": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Hero [Desktop] v2 120.mp4",
+            "video-mobile": "shopify://files/videos/Hero [Mobile] v2 120.mp4",
+            "heading": "Built for your rhythm  Designed to last",
+            "heading_size": "h1",
+            "subheading": "Feel good while you do it. High‑quality supplements for energy, focus & recovery",
+            "button_label": "SHOP NOW",
+            "link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "box_align": "middle-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 10,
+            "color_scheme": "scheme-93b1ba8f-0b0f-4e6b-b074-01de556daf1e",
+            "text_alignment_mobile": "left"
+          }
+        }
+      },
+      "block_order": [
+        "slide-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand",
+        "star_color": "#f26522",
+        "rating_count": 5,
+        "background_color": "#fcddd2",
+        "review_count": "5.0",
+        "review_total": "100+ REVIEWS"
+      }
+    },
+    "176126242035b64310": {
+      "type": "apps",
+      "blocks": {
+        "spark_shoppable_video_DrMVPi": {
+          "type": "shopify://apps/spark/blocks/shoppable-video/3eb8b961-42bd-4d42-a091-9b8e4c877d96",
+          "settings": {
+            "feed_id": "",
+            "show_videos_dynamically": true,
+            "show_play_button": false,
+            "show_views": false,
+            "show_shop_now_button": false,
+            "show_video_title": false,
+            "show_compare_at_price": true,
+            "show_arrow_buttons": false,
+            "item_alignment": true,
+            "feed_title": "",
+            "title_alignment": "center",
+            "auto_play_video": "always",
+            "product_card_status": "hidden",
+            "in_carousel_product_card_btn_actn": "add_to_cart",
+            "in_carousel_product_card_btn_background_color": "#000000",
+            "in_carousel_product_card_btn_text_color": "#ffffff",
+            "in_carousel_product_card_btn_text": "Add to cart",
+            "auto_scroll": 0,
+            "desktop_videos_count": 5,
+            "desktop_videos_spacing": 16,
+            "tablet_videos_count": 4,
+            "tablet_videos_spacing": 16,
+            "mobile_videos_count": 1.6,
+            "mobile_videos_spacing": 16,
+            "border_radius": 16,
+            "product_card_border_radius": 12,
+            "product_card_image_size": 44,
+            "product_card_image_border_radius": 8,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "video_player_views_count": false,
+            "video_player_compare_at_price": false,
+            "player_type": "full_screen_player",
+            "product_card_btn_actn": "product_details",
+            "product_card_btn_background_color": "#000000",
+            "product_card_btn_text_color": "#ffffff",
+            "product_card_btn_text": "Shop",
+            "player_border_radius": 16,
+            "video_player_product_card_border_radius": 12,
+            "video_player_product_card_image_border_radius": 8,
+            "product_card_btn_border_radius": 24,
+            "show_on_desktop": true,
+            "show_on_tablet": true,
+            "show_on_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "spark_shoppable_video_DrMVPi"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "1761262729c8c114b9": {
+      "type": "apps",
+      "blocks": {
+        "spark_spotlight_carousal_jpVFJX": {
+          "type": "shopify://apps/spark/blocks/spotlight-carousal/3eb8b961-42bd-4d42-a091-9b8e4c877d96",
+          "settings": {
+            "feed_id": "",
+            "show_videos_dynamically": false,
+            "show_play_button": false,
+            "show_views": false,
+            "show_video_title": false,
+            "show_compare_at_price": true,
+            "show_arrow_buttons": true,
+            "auto_play_video_next_video": true,
+            "feed_title": "",
+            "title_alignment": "center",
+            "product_card_status": "hidden",
+            "product_card_btn_actn": "product_details",
+            "product_card_btn_background_color": "#000000",
+            "product_card_btn_text_color": "#ffffff",
+            "product_card_btn_text": "Shop",
+            "border_radius": 16,
+            "product_card_border_radius": 12,
+            "product_card_image_border_radius": 8,
+            "product_card_btn_border_radius": 24,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "show_on_desktop": true,
+            "show_on_tablet": true,
+            "show_on_mobile": true
+          }
+        }
+      },
+      "block_order": [
+        "spark_spotlight_carousal_jpVFJX"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "featured_collection_AdUUWL": {
+      "type": "featured-collection",
+      "disabled": true,
+      "custom_css": [
+        ".grid {list-style: none; gap: 30px !important;}",
+        ".collection {max-width: 1280px; margin: auto;}",
+        "slider-component {max-width: 768px;}",
+        ".title {text-align: center;}"
+      ],
+      "settings": {
+        "title": "Our Products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "frontpage",
+        "products_to_show": 25,
+        "columns_desktop": 5,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "link",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1752590084d541797d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_testimonials_carousel_Tp6W9h": {
+          "type": "shopify://apps/judge-me-reviews/blocks/testimonials_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "show_sample_reviews": true,
+            "reviews_selection": "product_reviews",
+            "products": [],
+            "star_rating": "5_star",
+            "max_reviews": 20,
+            "quote_marks_size": "small",
+            "product_name_text_size": "medium",
+            "verified_badge_style": "icon",
+            "card_height": "medium",
+            "text_size": "small",
+            "stars_size": "medium",
+            "arrows_position": "bottom",
+            "max_width": 1000,
+            "corner_styling": "soft",
+            "quote_marks_style": "serif",
+            "card_color": "#f9f9f9",
+            "stars_and_quote_marks_color": "#108474",
+            "text_color": "#000000",
+            "arrows_color": "#000000",
+            "show_border": false,
+            "border_color": "#108474",
+            "show_drop_shadow": false,
+            "transition_speed": 5,
+            "header_text": "Customers are saying",
+            "show_average_rating": true
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_testimonials_carousel_Tp6W9h"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "f99619f1-6404-4c7a-b51f-f9b0f0a4650c": {
+      "type": "uniquely-crafted",
+      "blocks": {
+        "b77a2dac-966c-4f9f-a7a5-ea91dbb7c054": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Health-goals.gif",
+            "title": "Health <br> goals"
+          }
+        },
+        "6adb19b2-4ce3-440a-b896-429d31a625e8": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Live-5AM.gif",
+            "title": "Diet <br> preferences"
+          }
+        },
+        "84f5bfa8-fa39-4be4-86a6-7cc4a077456f": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Lifestyle-_-habits.gif",
+            "title": "Lifestyle &<br> habits"
+          }
+        },
+        "bc5ebd6f-9bf7-4b4b-8ecc-70b276c20388": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Emotional-Well-being.gif",
+            "title": "Emotional<br> well-being"
+          }
+        },
+        "67fca59a-ad35-4948-bd37-d4f95521e6dd": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Daily.gif",
+            "title": "Daily<br> routine"
+          }
+        },
+        "2a1515e3-4a3e-4762-b924-e82704f109c5": {
+          "type": "icon_block",
+          "settings": {
+            "icon": "shopify://shop_images/Science.gif",
+            "title": "Scientific<br> evidence"
+          }
+        }
+      },
+      "block_order": [
+        "b77a2dac-966c-4f9f-a7a5-ea91dbb7c054",
+        "6adb19b2-4ce3-440a-b896-429d31a625e8",
+        "84f5bfa8-fa39-4be4-86a6-7cc4a077456f",
+        "bc5ebd6f-9bf7-4b4b-8ecc-70b276c20388",
+        "67fca59a-ad35-4948-bd37-d4f95521e6dd",
+        "2a1515e3-4a3e-4762-b924-e82704f109c5"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_with_background_color": "Uniquely crafted,  just for you",
+        "heading_without_background_color": "",
+        "header_text_background_color": "rgba(0,0,0,0)",
+        "header_text_with_background_color": "",
+        "content": "<p>Our supplements are designed for your unique needs, ensuring a perfect fit for your lifestyle and goals. <strong>Stay tuned – more exciting additions are on the horizon!</strong></p>",
+        "blocks_heading": "Our premium supplements are tailored to your:",
+        "top_heading": ""
+      }
+    },
+    "featured-collection-0": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "747952f6-f570-47bb-82a9-69973526a642": {
+      "type": "featured-product",
+      "blocks": {
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-title-1": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-price-1": {
+          "type": "price",
+          "settings": {}
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-variant_picker-1": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-quantity_selector-1": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-buy_buttons-1": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-share-1": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "892352c9-df2a-42e6-a3d4-2adfa7552600": {
+          "type": "what_to_expect_contents",
+          "settings": {
+            "what_to_expect": "Enhances Energy Metabolism and Tissue Formation"
+          }
+        },
+        "01ca4e0b-008a-4316-b45a-00dded0b2be5": {
+          "type": "what_to_expect_contents",
+          "settings": {
+            "what_to_expect": "Promotes Healthy Muscle Function"
+          }
+        },
+        "c51ab2d4-92c0-4627-9ce0-067f04a194d1": {
+          "type": "what_to_expect_contents",
+          "settings": {
+            "what_to_expect": "Supports Bone and Teeth Development"
+          }
+        },
+        "ae3af205-2de6-408c-8005-a05dcf3ab2eb": {
+          "type": "what_to_expect_contents",
+          "settings": {
+            "what_to_expect": "Provides Essential Electrolytes for Overall Health"
+          }
+        }
+      },
+      "block_order": [
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-text-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-title-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-price-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-variant_picker-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-quantity_selector-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-buy_buttons-1",
+        "template--20954342687035__747952f6-f570-47bb-82a9-69973526a642-share-1",
+        "892352c9-df2a-42e6-a3d4-2adfa7552600",
+        "01ca4e0b-008a-4316-b45a-00dded0b2be5",
+        "c51ab2d4-92c0-4627-9ce0-067f04a194d1",
+        "ae3af205-2de6-408c-8005-a05dcf3ab2eb"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_image": "shopify://shop_images/BG_Main_product_2x_ad699e8c-be71-4e03-8591-66fdac260b25.png",
+        "mobile_image": "shopify://shop_images/Group_39478.png",
+        "feature_title": "Meet your ultimate health companion",
+        "show_reviews": true,
+        "show_star_rating": true,
+        "star-rating": "5",
+        "view_prod_btn": true,
+        "view_add_to_cart_btn": true,
+        "is_next_day_dispatch": true,
+        "is_gmp_certified": true,
+        "show_what_to_expect": true,
+        "product": "magnesium-l-threonate",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "6531a03d-0b1b-4065-93c9-f1138fa6a865": {
+      "type": "transparency",
+      "blocks": {
+        "82d55fb4-00dc-4d6b-9088-6f91845b42ec": {
+          "type": "list",
+          "settings": {
+            "list_number": "1",
+            "heading": "Made in Canada by a Canadian Company",
+            "content": "Proudly crafted in Canada, our supplements are developed and manufactured by a trusted Canadian company, adhering to the highest industry standards."
+          }
+        },
+        "400d96e4-2554-4f69-91ad-e593b935f95d": {
+          "type": "list",
+          "settings": {
+            "list_number": "2",
+            "heading": "Only clean ingredients",
+            "content": "Say goodbye to fillers and artificial additives. Our products are all-natural and pure, just like your intentions."
+          }
+        },
+        "a5b919bc-34f1-4482-9342-2ee41bbda146": {
+          "type": "list",
+          "settings": {
+            "list_number": "3",
+            "heading": "Developed by nutritional experts and doctors",
+            "content": "Crafted with care and scientific rigor, our formulas are the brainchild of leading nutritional experts and medical professionals."
+          }
+        },
+        "list_BgbArG": {
+          "type": "list",
+          "settings": {
+            "list_number": "4",
+            "heading": "Third-Party Lab Tested for Quality and Safety",
+            "content": "Every batch of our supplements is tested by independent, third-party labs to ensure potency, purity, and safety."
+          }
+        }
+      },
+      "block_order": [
+        "82d55fb4-00dc-4d6b-9088-6f91845b42ec",
+        "400d96e4-2554-4f69-91ad-e593b935f95d",
+        "a5b919bc-34f1-4482-9342-2ee41bbda146",
+        "list_BgbArG"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Image_Ingredients.png",
+        "bg_image": "shopify://shop_images/Ingredients_BG.jpg",
+        "heading": "Transparency is our thing.<br><span style=\"font-weight: 400;\">Discover the inside story of our supplements.</span>",
+        "content": "",
+        "description": ""
+      }
+    },
+    "01477b88-056f-49f1-b0f7-244906e9e514": {
+      "type": "our-mission",
+      "blocks": {
+        "51a892e1-478f-4614-805a-d9179b36c09d": {
+          "type": "slide",
+          "settings": {
+            "text": "Built for those who strive for greatness"
+          }
+        },
+        "875d0dce-0424-4063-9079-554df3a292ec": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/doc_patient_2x_d2c41a69-6e77-42e7-be96-f2f2b7bf7f60.png",
+            "text": ""
+          }
+        },
+        "e7b615e6-9bf5-4246-9d50-b191b1c60e05": {
+          "type": "slide",
+          "settings": {
+            "text": "Your journey to vitality starts here"
+          }
+        },
+        "ffcbbfc8-a23f-43db-b546-87878abe9c7b": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/happy-healthy-woman-recommending-omega-3-fish-oil-2022-08-29-21-36-37-utc_2x_9f04baef-9ee8-40eb-819b-188d4bb3da8a.png",
+            "text": ""
+          }
+        },
+        "a3e3b0d4-db4c-4d92-a3bd-14ac28c211ff": {
+          "type": "slide",
+          "settings": {
+            "text": "Empowered Living"
+          }
+        },
+        "6dcbe0ec-f5e2-43b9-868d-d509260701f9": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/happy-family-playing-soccer-2022-08-25-18-37-15-utc_2x_b6a2a307-7c57-4b87-894a-0e6881a39b44.png",
+            "text": ""
+          }
+        },
+        "7fec1ca8-f64c-4b1f-941b-6ca9c616df9c": {
+          "type": "slide",
+          "settings": {
+            "text": "Peak performance and enhanced focus."
+          }
+        },
+        "1ad7264b-280e-43d0-803d-22964a7c8798": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/happy-mature-business-man-executive-wearing-suit-i-2023-05-22-12-17-57-utc_2x_d93e7c94-1dae-4354-94c9-bedfa7538f7c.png",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "51a892e1-478f-4614-805a-d9179b36c09d",
+        "875d0dce-0424-4063-9079-554df3a292ec",
+        "e7b615e6-9bf5-4246-9d50-b191b1c60e05",
+        "ffcbbfc8-a23f-43db-b546-87878abe9c7b",
+        "a3e3b0d4-db4c-4d92-a3bd-14ac28c211ff",
+        "6dcbe0ec-f5e2-43b9-868d-d509260701f9",
+        "7fec1ca8-f64c-4b1f-941b-6ca9c616df9c",
+        "1ad7264b-280e-43d0-803d-22964a7c8798"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Elevate your life with our supplements",
+        "sub_heading": "OUR SUPPLEMENTAL MISSION"
+      }
+    },
+    "38440bba-dc24-4cb6-9d82-978c005e0db2": {
+      "type": "module-img-drag-slide",
+      "blocks": {
+        "7ded3e25-f253-4df4-b0c0-d0550de102d1": {
+          "type": "comparison-item",
+          "settings": {
+            "comparison_image_brand": "shopify://shop_images/Home_Comparison_Chart_-_Other_Brands_1.png",
+            "comparison_image_brand-mobile": "shopify://shop_images/Comparison_Chart_-_Live_5AM_mobile_e6de50b4-0722-4012-b62f-14b14e358038.png",
+            "brand_logo": "shopify://shop_images/Logo_2.svg",
+            "brand_description1": "Lorem Ipsum Dolor 1",
+            "brand_description2": "Lorem Ipsum Dolor 2",
+            "brand_description3": "Lorem Ipsum Dolor 3",
+            "comparison_image_other": "shopify://shop_images/Group_39462_1.png",
+            "comparison_image_other-mobile": "shopify://shop_images/Comparison_Chart_-_Other_Brands_mobile_fbcb87ba-75f6-4b00-8c77-fefd4a5b78db.png",
+            "other_heading": "Other OTC Brands",
+            "other_description1": "Lorem Ipsum Dolor 1",
+            "other_description2": "Lorem Ipsum Dolor 2",
+            "other_description3": "Lorem Ipsum Dolor 3",
+            "other_description4": "Lorem Ipsum Dolor 4",
+            "other_description5": "Lorem Ipsum Dolor 5"
+          }
+        }
+      },
+      "block_order": [
+        "7ded3e25-f253-4df4-b0c0-d0550de102d1"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_image": "shopify://shop_images/Comparison_BG_2x_1d88a25a-285d-484e-a741-fb79f5c0d0fe.png",
+        "bg_color": "#ffffff",
+        "heading": "Here's how",
+        "heading_bcolor": "#fcddd2",
+        "n_heading": "we're different.",
+        "desciption": "We know you have a lot of choices when it comes to supplements."
+      }
+    },
+    "cb7d9506-8c7a-4251-aa7a-a399abc493d5": {
+      "type": "testimonial",
+      "blocks": {
+        "024fc604-1c89-4028-98bc-b53172e123f6": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/proud-coffee-shop-owner-at-the-counter-2021-08-26-19-58-25-utc_2x_d54fe626-5238-4b79-8420-62211b37f534.png",
+            "name": "Brandon, Working Father",
+            "subject": "With sleep problem",
+            "review": "\"As a father balancing work and family, I rely on all the support I can find to excel in both roles. Live 5AM has truly been a game-changer, serving as a valuable resource that feels like an extra set of hands for my mind!\"",
+            "text_color": "",
+            "background_color": "#d8e7ed",
+            "star_color": "#00aeef",
+            "rating_count": 5
+          }
+        },
+        "testimonial_wKU7MJ": {
+          "type": "testimonial",
+          "settings": {
+            "name": "",
+            "subject": "",
+            "review": "",
+            "text_color": "",
+            "background_color": "",
+            "star_color": ""
+          }
+        },
+        "d04c9c0e-ae13-4668-b9dc-538d7646e5f7": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/happy-woman-athlete-and-bicycle-in-nature-for-exe-2023-04-20-19-26-08-utc_2x_31cb0c50-876a-42ce-9894-212e4782f0c8.png",
+            "name": "Mark, Athlete",
+            "subject": "Painful muscle cramps",
+            "review": "\"I was skeptical at first, but Live 5AM has won me over. The quality is unmatched, and I appreciate the transparency. It's now a staple in my daily routine.\"",
+            "text_color": "",
+            "background_color": "#d8edd8",
+            "star_color": "#8cc68c",
+            "rating_count": 5
+          }
+        },
+        "85aafcc2-af66-47f4-ba5b-663dfa6d097c": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/smiling-healthy-middle-aged-50s-woman-taking-suppl-2021-09-02-14-46-44-utc_2x_b029c081-1326-4099-869e-d1395df60080.png",
+            "name": "Sarh, Entrepreneur",
+            "subject": "Chronic Pain Patient",
+            "review": "\"I've tried countless supplements, but Live 5AM is a game-changer. I feel more focused and energized, and I love knowing exactly what I'm putting into my body. Highly recommend!\"",
+            "text_color": "",
+            "background_color": "#fcddd2",
+            "star_color": "#f26522",
+            "rating_count": 5
+          }
+        },
+        "42052187-949d-460a-897d-30198dc4581b": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/proud-coffee-shop-owner-at-the-counter-2021-08-26-19-58-25-utc_2x_d54fe626-5238-4b79-8420-62211b37f534.png",
+            "name": "Brandon, Working Father",
+            "subject": "With sleep problem",
+            "review": "\"As a father balancing work and family, I rely on all the support I can find to excel in both roles. Live 5AM has truly been a game-changer, serving as a valuable resource that feels like an extra set of hands for my mind!\"",
+            "text_color": "",
+            "background_color": "#d8e7ed",
+            "star_color": "#00aeef",
+            "rating_count": 5
+          }
+        },
+        "da568612-746e-4ae9-9d81-8f096f9ba137": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/happy-woman-athlete-and-bicycle-in-nature-for-exe-2023-04-20-19-26-08-utc_2x_31cb0c50-876a-42ce-9894-212e4782f0c8.png",
+            "name": "Mark, Athlete",
+            "subject": "Painful muscle cramps",
+            "review": "\"I was skeptical at first, but Live 5AM has won me over. The quality is unmatched, and I appreciate the transparency. It's now a staple in my daily routine.\"",
+            "text_color": "",
+            "background_color": "#d8edd8",
+            "star_color": "#8cc68c",
+            "rating_count": 5
+          }
+        },
+        "d1fa1fa7-f0a1-474c-9f79-93cb13bc80b6": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/smiling-healthy-middle-aged-50s-woman-taking-suppl-2021-09-02-14-46-44-utc_2x_b029c081-1326-4099-869e-d1395df60080.png",
+            "name": "Sarh, Entrepreneur",
+            "subject": "Chronic Pain Patient",
+            "review": "\"I've tried countless supplements, but Live 5AM is a game-changer. I feel more focused and energized, and I love knowing exactly what I'm putting into my body. Highly recommend!\"",
+            "text_color": "",
+            "background_color": "#fcddd2",
+            "star_color": "#f26522",
+            "rating_count": 5
+          }
+        }
+      },
+      "block_order": [
+        "024fc604-1c89-4028-98bc-b53172e123f6",
+        "testimonial_wKU7MJ",
+        "d04c9c0e-ae13-4668-b9dc-538d7646e5f7",
+        "85aafcc2-af66-47f4-ba5b-663dfa6d097c",
+        "42052187-949d-460a-897d-30198dc4581b",
+        "da568612-746e-4ae9-9d81-8f096f9ba137",
+        "d1fa1fa7-f0a1-474c-9f79-93cb13bc80b6"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Endorsed by fitness and nutritional experts",
+        "background_color": "#f9fae5"
+      }
+    },
+    "8924eb43-d1a3-448f-a01d-18f2f2c5d125": {
+      "type": "newsletter",
+      "blocks": {
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Live 5AM community",
+            "heading_size": "h2"
+          }
+        },
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Sign up for our newsletter and be the first to get exclusive offers, expert wellness tips, and insider access to new product launches. Don't miss out—join the Live 5AM community now!</p>"
+          }
+        },
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-heading-1",
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-paragraph-1",
+        "template--20954342687035__8924eb43-d1a3-448f-a01d-18f2f2c5d125-email_form-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "background_image": "shopify://shop_images/Subscription_BG_2x_9d027940-ac7b-4e88-9bb0-7f88b89fc88f.png",
+        "background_image_mobile": "shopify://shop_images/Subscription_BG_2x_cc084d46-73f5-433c-a915-fd01de9324f0.png",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "010d620c-d95d-49e1-b2ad-718fae434a5a": {
+      "type": "custom-ig-live-feed",
+      "disabled": true,
+      "settings": {
+        "title_with_background_color": "A healthy start",
+        "title_background_color": "#d9e7ec",
+        "title_without_background_color": "to every day!",
+        "description": "Follow us on Instagram, TikTok and Facebook <b style=\"font-size:16px;\">@Live5AM </b>and unlock the opportunity to showcase your wellness journey! 📸✨ Tag us in your share your life-changing stories, and become a part of our community.",
+        "show_facebook_icon": true,
+        "show_tiktok_icon": true,
+        "show_instagram_icon": true,
+        "facebook_link": "",
+        "instagram_link": "https://www.instagram.com/live5am/",
+        "tiktok_link": "https://www.tiktok.com/@live5AM",
+        "dummy_image": true
+      }
+    },
+    "1748822469d26f71de": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_b25ac8c_jxbrcM": {
+          "type": "ai_gen_block_b25ac8c",
+          "settings": {
+            "heading": "🧩 Discover Your 5AM Energy Type",
+            "text": "<p><strong>Unlock your personalized path to peak energy, focus, and productivity.</strong></p><p>Take our 1-minute quiz to uncover your hidden edge.<br/>It’s not about waking up early—it’s about how you show up for yourself.</p><p>✨ Plus, get <strong>10% off</strong> your first order when you complete the quiz.</p>",
+            "show_placeholder_image": false,
+            "button_text": "Take the Quiz",
+            "button_link": "shopify://pages/quiz",
+            "secondary_button_text": "No thanks",
+            "popup_width": 500,
+            "padding": 30,
+            "border_radius": 8,
+            "vertical_position": "center",
+            "background_color": "#ffffff",
+            "heading_color": "#000000",
+            "text_color": "#333333",
+            "button_color": "#00aeef",
+            "button_hover_color": "#00aeef",
+            "button_text_color": "#ffffff",
+            "button_radius": 20,
+            "overlay_opacity": 50,
+            "heading_size": 28,
+            "text_size": 16,
+            "delay_seconds": 9,
+            "scroll_percentage": 0,
+            "show_once": true,
+            "auto_hide": false,
+            "auto_hide_seconds": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_b25ac8c_jxbrcM"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "17612600973c235a95": {
+      "type": "_blocks",
+      "disabled": true,
+      "settings": {}
+    },
+    "17612605524711f086": {
+      "type": "_blocks",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_hero_section_TncwBi": {
+      "type": "custom-hero-section",
+      "name": "Hero Banner",
+      "settings": {
+        "desktop_banner": "shopify://shop_images/HeroSection.png",
+        "mobile_banner": "shopify://shop_images/HeroSection_1.png",
+        "rating_text": "25,000+ Canadian use Live 5AM every day",
+        "heading": "<p>Build Your Pace</p>",
+        "description": "Morning clarity. Midday focus. Nightly recovery. One system, your rhythm.",
+        "ab_description": "",
+        "primary_button_label": "Shop Now",
+        "primary_button_link": "",
+        "secondary_button_label": "Take 5am Quiz",
+        "secondary_button_link": "",
+        "img_rat": "shopify://shop_images/Frame_1000003845_1.png",
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "custom_marquee_F6HGQQ": {
+      "type": "custom-marquee",
+      "blocks": {
+        "feature_WpJxdF": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Vector.svg",
+            "title": "Rated 4.8 on Google"
+          }
+        },
+        "feature_JpzQ9w": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Vector_1.svg",
+            "title": "Licensed Natural Health Product (NPN)"
+          }
+        },
+        "feature_dny3TE": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group.svg",
+            "title": "4.9 Satisfaction score"
+          }
+        },
+        "feature_69iaQy": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Vector_2.svg",
+            "title": "On going support"
+          }
+        },
+        "feature_PmHtic": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_1739331828.svg",
+            "title": "Made in Canada"
+          }
+        },
+        "feature_EXHwDj": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_2.svg",
+            "title": "Money-Back Guarantee"
+          }
+        }
+      },
+      "block_order": [
+        "feature_WpJxdF",
+        "feature_JpzQ9w",
+        "feature_dny3TE",
+        "feature_69iaQy",
+        "feature_PmHtic",
+        "feature_EXHwDj"
+      ],
+      "name": "Scrolling Feature Icons",
+      "settings": {
+        "hide": false,
+        "pdp": false,
+        "number": "4.9",
+        "rating_image": "shopify://shop_images/Frame_36_2.svg",
+        "text": "1000+ Reviews"
+      }
+    },
+    "custom_collection_tabs_W9JHhK": {
+      "type": "custom-collection-tabs",
+      "blocks": {
+        "collection_tab_WH4qNW": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "energy-longevity",
+            "collection_name": "Morning"
+          }
+        },
+        "collection_tab_3WxQkC": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "cognitive-focus",
+            "collection_name": "Midday"
+          }
+        },
+        "collection_tab_AytpFf": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "intentional-architect",
+            "collection_name": "Night"
+          }
+        }
+      },
+      "block_order": [
+        "collection_tab_WH4qNW",
+        "collection_tab_3WxQkC",
+        "collection_tab_AytpFf"
+      ],
+      "name": "Shop the Collections",
+      "settings": {
+        "heading": "<p>The Daily Pace System</p>",
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "link_text": "View Collection",
+        "link_url": "",
+        "styling": false
+      }
+    },
+    "custom_reviews_jgLH7x": {
+      "type": "custom-reviews",
+      "blocks": {
+        "review_blocks_gkb4pn": {
+          "type": "review_blocks",
+          "settings": {
+            "rating-heading": "Rating",
+            "star-svg-block": "shopify://shop_images/Frame_22.svg",
+            "title-block": "Amazing Product!",
+            "title-desc": "Was as expected. Product seems good and cane quickly.",
+            "reviewers-name": "John Doe",
+            "varified-svg": "shopify://shop_images/Frame.svg",
+            "varified-heading": "Verified Buyer"
+          }
+        },
+        "video_only_YT3UeQ": {
+          "type": "video_only",
+          "settings": {
+            "cs_video": "shopify://files/videos/snaptik.as_21ed820a_94cc_4fde_b9d9_b4f5d00cfdc5.mp4"
+          }
+        },
+        "review_blocks_JG9kjF": {
+          "type": "review_blocks",
+          "settings": {
+            "rating-heading": "Rating",
+            "star-svg-block": "shopify://shop_images/Frame_22.svg",
+            "title-block": "Amazing Product!",
+            "title-desc": "Was as expected. Product seems good and cane quickly.",
+            "reviewers-name": "John Doe",
+            "varified-svg": "shopify://shop_images/Frame.svg",
+            "varified-heading": "Verified Buyer"
+          }
+        },
+        "review_blocks_tVFUr3": {
+          "type": "review_blocks",
+          "settings": {
+            "rating-heading": "Rating",
+            "star-svg-block": "shopify://shop_images/Frame_22.svg",
+            "title-block": "Amazing Product!",
+            "title-desc": "Was as expected. Product seems good and cane quickly.",
+            "reviewers-name": "John Doe",
+            "varified-svg": "shopify://shop_images/Frame.svg",
+            "varified-heading": "Verified Buyer"
+          }
+        },
+        "review_blocks_gH4wNc": {
+          "type": "review_blocks",
+          "settings": {
+            "rating-heading": "Rating",
+            "star-svg-block": "shopify://shop_images/Frame_22.svg",
+            "title-block": "Amazing Product!",
+            "title-desc": "Was as expected. Product seems good and cane quickly.",
+            "reviewers-name": "John Doe",
+            "varified-svg": "shopify://shop_images/Frame.svg",
+            "varified-heading": "Verified Buyer"
+          }
+        }
+      },
+      "block_order": [
+        "review_blocks_gkb4pn",
+        "video_only_YT3UeQ",
+        "review_blocks_JG9kjF",
+        "review_blocks_tVFUr3",
+        "review_blocks_gH4wNc"
+      ],
+      "name": "Clients reviews",
+      "settings": {
+        "collection": false,
+        "bg-color": "#ffffff",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "mbl_padding_top": 0,
+        "mbl_padding_bottom": 40,
+        "star-image": "shopify://shop_images/Frame_36_1.svg",
+        "total-star-rating": "1000+ Reviews",
+        "reviews-title": "Trusted By Over 25,000+ Canadian customers",
+        "reviews_desc": "Trusted by thousands of happy customers who rely on us for quality, reliability, and results. Discover why so many choose us time and again."
+      }
+    },
+    "suatainable_perfomance_c9fBYM": {
+      "type": "suatainable-perfomance",
+      "blocks": {
+        "slide_productivity_Hem7zd": {
+          "type": "slide_productivity",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Picture_1.png",
+            "image_mobile": "shopify://shop_images/Picture_2.png",
+            "tag": "Stay focused",
+            "above_heading": "",
+            "heading": "<p>Clearer mind<br/>Get more done</p>",
+            "bar_label": "Productivity",
+            "bar_delta": "+18%",
+            "bar_percent": 70,
+            "number_value": "6.5",
+            "number_unit": "hrs"
+          }
+        },
+        "slide_sleep_77dkaK": {
+          "type": "slide_sleep",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Picture.png",
+            "image_mobile": "shopify://shop_images/Picture.png",
+            "icon_image": "shopify://shop_images/Group_1739331823.svg",
+            "tag": "Sleep better",
+            "above_heading": "",
+            "heading": "<p>Better nights,<br/>Brighter days</p>",
+            "number_delta": "+9%",
+            "number_value": "8",
+            "number_unit": "Hours"
+          }
+        },
+        "slide_habit_fTJW3E": {
+          "type": "slide_habit",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Frame_2147242198.png",
+            "image_mobile": "shopify://shop_images/Frame_2147242198.png",
+            "tag": "Healthy Habits",
+            "above_heading": "",
+            "heading": "<p>Choosing Better<br/>Becomes Effortless</p>",
+            "streak_label": "Habit streak",
+            "badge_text": "New record",
+            "number_value": "21",
+            "number_unit": "days",
+            "richtext": "<p>Build lasting routines that stick</p>",
+            "streak_image": "shopify://shop_images/Vector_3.svg",
+            "record_icon": "shopify://shop_images/Vector_4.svg"
+          }
+        },
+        "slide_energy_DzyYkk": {
+          "type": "slide_energy",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Frame_2147242272.png",
+            "image_mobile": "shopify://shop_images/Frame_2147242198.png",
+            "tag": "Feel Energetic",
+            "above_heading": "",
+            "heading": "<p>Fewer spikes stable<br/><strong>energy that last all day</strong></p>",
+            "bar_label": "<p>Recharging...<br/>Balanced energy levels</p>",
+            "bar_percent": 65,
+            "richtext": "<p>Fewer spikes, stable energy levels throughout the day</p>",
+            "stepper_default": 21,
+            "stepper_min": 0,
+            "stepper_max": 365
+          }
+        },
+        "slide_productivity_cmeK3C": {
+          "type": "slide_productivity",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Picture_1.png",
+            "tag": "Stay focused",
+            "above_heading": "",
+            "heading": "<p>Clearer mindGet more done</p>",
+            "bar_label": "Productivity",
+            "bar_delta": "↑+18%",
+            "bar_percent": 70,
+            "number_value": "6.5",
+            "number_unit": "hrs"
+          }
+        }
+      },
+      "block_order": [
+        "slide_productivity_Hem7zd",
+        "slide_sleep_77dkaK",
+        "slide_habit_fTJW3E",
+        "slide_energy_DzyYkk",
+        "slide_productivity_cmeK3C"
+      ],
+      "name": "High Performance Section",
+      "settings": {
+        "heading": "High Performance Should Feel Sustainable",
+        "heading_color": "#111111",
+        "section_bg_color": "#ffffff",
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 40,
+        "prev_svg": "<svg viewbox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11 13L7 9l4-4\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>",
+        "next_svg": "<svg viewbox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 5l4 4-4 4\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>"
+      }
+    },
+    "body_rythms_n8rmLE": {
+      "type": "body-rythms",
+      "blocks": {
+        "energy_quiz_card_gjrctw": {
+          "type": "energy_quiz_card",
+          "settings": {
+            "back_title": "Your 5AM Energy Plan",
+            "back_image": "shopify://shop_images/Group_1739331829.png",
+            "heading": "How do your mornings usually feel?",
+            "tag_text": "unfocused",
+            "arrow_link": "shopify://collections/all",
+            "description": "<p>Take this 1-minute quiz to uncover your unique energy rhythm, sharpen your focus, and discover your 5AM Energy Type.</p>",
+            "button_text": "START ENERGY QUIZ",
+            "button_link": "shopify://collections/all"
+          }
+        },
+        "best_sellers_rRBAM8": {
+          "type": "best-sellers",
+          "settings": {
+            "image": "shopify://shop_images/Frame_2147242177.png",
+            "tag": "Feel Energetic",
+            "rich_text": "<p>Nourish Your Body for Lasting Energy</p>",
+            "bar-weight-text1": "0x",
+            "bar-weight-text2": "1x",
+            "bar-weight-text3": "2x",
+            "bar-weight-text4": "3x",
+            "bar-weight-text5": "4x"
+          }
+        }
+      },
+      "block_order": [
+        "energy_quiz_card_gjrctw",
+        "best_sellers_rRBAM8"
+      ],
+      "name": "Our Smarter",
+      "settings": {
+        "title": "Your Body Has a Rhythm. Let’s Identify Yours.",
+        "description": "<p>Formulated with ingredients in forms your body can easily recognize and absorb, so you experience  the full potential of their health benefits.*</p>",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "mbl_padding_top": 40,
+        "mbl_padding_bottom": 40,
+        "back_color": ""
+      }
+    },
+    "awards_recognition_Ve99n3": {
+      "type": "awards-recognition",
+      "blocks": {
+        "recognition_P83yzi": {
+          "type": "recognition",
+          "settings": {
+            "icon": "shopify://shop_images/Mask_group.png",
+            "title": "Made in Canada",
+            "text": "Crafted in Canada with high manufacturing standards for quality and reliability."
+          }
+        },
+        "recognition_AyhqQX": {
+          "type": "recognition",
+          "settings": {
+            "icon": "shopify://shop_images/Bahan_copy.svg",
+            "title": "Third-Party Lab Verified",
+            "text": "Third-party tested for purity, quality, and transparency."
+          }
+        },
+        "recognition_XxfWAw": {
+          "type": "recognition",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1.svg",
+            "title": "Money-Back Guarantee",
+            "text": "Risk-free purchase with a straightforward money-back promise."
+          }
+        }
+      },
+      "block_order": [
+        "recognition_P83yzi",
+        "recognition_AyhqQX",
+        "recognition_XxfWAw"
+      ],
+      "name": "Awards & Recognition",
+      "settings": {
+        "bg_desktop": "shopify://shop_images/Frame_2147241927.png",
+        "bg_mobile": "shopify://shop_images/Frame_2147242271.png",
+        "bg_color": "#ffffff",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 50,
+        "padding_bottom_mobile": 15,
+        "heading": "Awards & Recognition",
+        "description": "Scientifically crafted to maximize absorption and help maintain energy levels, hydration balance, and daily wellness."
+      }
+    },
+    "custom_faqs_ABbC3Q": {
+      "type": "custom-faqs",
+      "blocks": {
+        "best_sellers_zehXad": {
+          "type": "best-sellers",
+          "settings": {
+            "heading_faq": "What makes Live 5AM different from other supplements?",
+            "heading_ans": "<p>Sign up for our newsletter and be the first to get exclusive offers, expert wellness tips, and insider access to new product launches. Don't miss out—join the Live 5AM community now!</p>"
+          }
+        },
+        "best_sellers_QenmRY": {
+          "type": "best-sellers",
+          "settings": {
+            "heading_faq": "How do I know which formula is right for me?",
+            "heading_ans": ""
+          }
+        },
+        "best_sellers_7iGRRY": {
+          "type": "best-sellers",
+          "settings": {
+            "heading_faq": "Can I take multiple Live 5AM products together?",
+            "heading_ans": ""
+          }
+        },
+        "best_sellers_P7i7qJ": {
+          "type": "best-sellers",
+          "settings": {
+            "heading_faq": "Will this replace coffee?",
+            "heading_ans": ""
+          }
+        },
+        "best_sellers_dpbUew": {
+          "type": "best-sellers",
+          "settings": {
+            "heading_faq": "Are your products science-backed?",
+            "heading_ans": ""
+          }
+        }
+      },
+      "block_order": [
+        "best_sellers_zehXad",
+        "best_sellers_QenmRY",
+        "best_sellers_7iGRRY",
+        "best_sellers_P7i7qJ",
+        "best_sellers_dpbUew"
+      ],
+      "name": "Custom Faq Section",
+      "settings": {
+        "heading": "<p>Still Got Questions?</p>",
+        "butt-text": "Contact Us",
+        "butt_url": "shopify://pages/contact",
+        "back_color": "",
+        "desktop-padding-top": 80,
+        "desktop-padding-bottom": 40,
+        "padding-top-mbl": 40,
+        "padding-bottom-mbl": 30,
+        "section_color": "#efeee1"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "176126242035b64310",
+    "1761262729c8c114b9",
+    "featured_collection_AdUUWL",
+    "1752590084d541797d",
+    "f99619f1-6404-4c7a-b51f-f9b0f0a4650c",
+    "featured-collection-0",
+    "747952f6-f570-47bb-82a9-69973526a642",
+    "6531a03d-0b1b-4065-93c9-f1138fa6a865",
+    "01477b88-056f-49f1-b0f7-244906e9e514",
+    "38440bba-dc24-4cb6-9d82-978c005e0db2",
+    "cb7d9506-8c7a-4251-aa7a-a399abc493d5",
+    "8924eb43-d1a3-448f-a01d-18f2f2c5d125",
+    "010d620c-d95d-49e1-b2ad-718fae434a5a",
+    "1748822469d26f71de",
+    "17612600973c235a95",
+    "17612605524711f086",
+    "custom_hero_section_TncwBi",
+    "custom_marquee_F6HGQQ",
+    "custom_collection_tabs_W9JHhK",
+    "custom_reviews_jgLH7x",
+    "suatainable_perfomance_c9fBYM",
+    "body_rythms_n8rmLE",
+    "awards_recognition_Ve99n3",
+    "custom_faqs_ABbC3Q"
+  ]
+}

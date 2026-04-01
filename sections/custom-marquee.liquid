@@ -1,0 +1,340 @@
+{% stylesheet %}
+.rating-wrapper {
+    display: inline-flex;
+    padding: 0 50px;
+    padding-right: 0px;
+    align-items: center;
+    gap: 24px;
+    max-width: 100%;
+}
+.feature-scroll-container-mf {
+    overflow: hidden;
+    background: #FFF;
+    padding: 16px 0;
+    margin:  0;
+}
+.rating-number {
+    color: var(--black, #333);
+    font-family: Poppins;
+    font-size: 38px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 50px;
+    letter-spacing: -1px;
+    margin: 0px;
+}
+.feature-scroll-track-mf {
+    display: flex;
+    animation: scroll-seamless 20s linear infinite;
+    width: max-content;
+    will-change: transform;
+}
+
+.feature-icon-item-mf {
+    display: flex;
+    align-items: center;
+    margin-right: 65px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.feature-icon-item-mf img {
+    width: 100%;
+    height: auto;
+    max-width: 32px;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+    margin-right: 12px;
+}
+.feature-icon-item-mf span {
+    color: var(--black, #333);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+
+.rating-text {
+    color: var(--black, #333);
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    min-width: max-content;
+    margin:0px;
+}
+.rating-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.rating-context {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 6px;
+}
+/* Seamless infinite scroll animation */
+@keyframes scroll-seamless {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-33.333%);
+    }
+}
+
+@media (max-width: 768px) {
+    .feature-icon-item-mf span {
+        font-size: 14px; 
+        line-height:normal;
+    }
+    .pdp-marquee .feature-icon-item-mf span {
+       font-size: 16px;
+    }
+    .feature-scroll-container-mf {
+        padding: 20px 0;
+    }
+    .feature-icon-item-mf img {
+        margin-right: 10px;
+        width: 21.125px;
+        height: 21.125px;
+    }
+    .feature-icon-item-mf {
+        margin-right: 20px;
+    }
+    .rating-wrapper {
+        display: inline-flex;
+        padding: 0 0 0 16px;
+        gap:12px;
+    }
+}
+
+
+/* newstyle */
+.left-col {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 0 24px;
+}
+.shop-footer .icon {
+    display: inline-block;
+    width: var(--icon-size, 20px);
+    height: var(--icon-size, 20px);
+    vertical-align: middle;
+    fill: none;
+    stroke: white;
+}
+.zz-footer-link.left-con-richtext {
+   padding: 8px 0 0;
+}
+.left-col .zz-footer-title {
+  margin-bottom: 10px;
+}
+.left-col .text-button-large {
+      font-family: "Source Code Pro" !important;
+}
+@media (max-width: 768px) {
+   .left-col .zz-footer-title {
+     font-size: 18px !important; 
+     padding:0px;
+     border: 0px;
+    margin:0 0 10px !important;
+  }
+  .left-col {
+    flex-direction: column;
+    margin:0 0 32px;
+  }
+  .text-button-large {
+     font-size:14px !important;
+  }
+  .zz-footer-link.left-con-richtext {
+     font-size:14px;
+  }
+  .zz-footer-link.left-con-richtext {
+    padding: 0px;
+  }
+  .pdp-marquee .feature-scroll-container-mf {
+     padding: 16px 0 !important;
+  }
+  .rating-text {
+    color: var(--black, #333);
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+}
+.rating-context {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.rating-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.rating-number {
+    color: var(--black, #333);
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+        letter-spacing: -1px;
+}
+
+.rating-wrapper {
+    display: inline-flex;
+    padding: 0 0 0 16px;
+}
+
+}
+{% endstylesheet %}
+
+
+  <div class="rating-wrapper">
+
+    <div class="rating-item">
+      
+      {% if section.settings.number != blank %}
+        <div class="rating-number">
+          {{ section.settings.number }}
+        </div>
+      {% endif %}
+      <div class="rating-context">
+
+      {% if section.settings.rating_image != blank %}
+          <img 
+            src="{{ section.settings.rating_image | image_url }}" 
+            alt="Rating"
+            loading="lazy"
+          >
+        
+      {% endif %}
+
+      {% if section.settings.text != blank %}
+        <div class="rating-text">
+          {{ section.settings.text }}
+        </div>
+      {% endif %}
+
+    </div>
+    </div>
+
+
+
+<div class="feature-scroll-container-mf sec-{{ section.id }} {% if section.settings.pdp %}pdp-marquee{% endif %}">
+        <div class="feature-scroll-track-mf">
+          {% comment %} Original set {% endcomment %}
+          {% for block in section.blocks %}
+            {% if block.type == 'feature' %}
+              <div class="feature-icon-item-mf">
+                {% if block.settings.icon %}
+                  <img src="{{  block.settings.icon | image_url }}" alt="{{ block.settings.icon.alt }}" width="50" height="39" loading="eager" fetchpriority="high">
+                {% endif %}
+                <span>{{ block.settings.title }}</span>
+              </div>
+            {% endif %}
+          {% endfor %}
+
+          {% comment %} Duplicate set 1 {% endcomment %}
+          {% for block in section.blocks %}
+            {% if block.type == 'feature' %}
+              <div class="feature-icon-item-mf">
+                {% if block.settings.icon %}
+                  <img src="{{  block.settings.icon | image_url }}" alt="{{ block.settings.icon.alt }}" width="50" height="39" loading="eager" fetchpriority="high">
+                {% endif %}
+                <span>{{ block.settings.title }}</span>
+              </div>
+            {% endif %}
+          {% endfor %}
+
+          {% comment %} Duplicate set 2 {% endcomment %}
+          {% for block in section.blocks %}
+            {% if block.type == 'feature' %}
+              <div class="feature-icon-item-mf">
+                {% if block.settings.icon %}
+                  <img src="{{  block.settings.icon | image_url }}" alt="{{ block.settings.icon.alt }}" width="50" height="39" loading="eager" fetchpriority="high">
+                {% endif %}
+                <span>{{ block.settings.title }}</span>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      </div>
+
+{% schema %}
+{
+  "name": "Scrolling Feature Icons",
+  "tag": "section",
+  "class": "scrolling-feature-icons",
+  "settings": [
+    {
+          "type": "checkbox",
+          "id": "hide",
+          "label": "Hide Desktop"
+    },
+    {
+          "type": "checkbox",
+          "id": "pdp",
+          "label": "Pdp Styling"
+    },
+    {
+      "type": "text",
+      "id": "number",
+      "label": "Number",
+      "default": "4.9"
+    },
+    {
+      "type": "image_picker",
+      "id": "rating_image",
+      "label": "Rating Image (stars image)"
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Description",
+      "default": "Based on 200+ reviews"
+    }
+    
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Feature Title",
+          "default": "Feature"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Scrolling Feature Icons",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}      

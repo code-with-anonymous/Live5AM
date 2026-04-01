@@ -1,0 +1,88 @@
+{%- style -%}
+.testimonial-container {
+    background-color: #F9FAE5;
+}
+.testimonial-container .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #F9FAE5;
+}
+.testimonial-title-container {
+    display: flex;
+    align-items: flex-start;
+    width: 50%;
+}
+.testimonial-title-container h2{
+    font-weight: 700;
+}
+.testimonial-name-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.testimonial-name-container h2 {
+    margin: 10px 0;
+    font-weight: 700;
+    font-size: 16px;
+}
+.testimonial-name-container p {
+    margin: 0;
+    font-size: 12px;
+}
+{%- endstyle -%}
+
+
+<section id="{{ section.id }}" class="testimonial-container">
+<div class="container">
+  <div class="testimonial-title-container">
+    <img src="{{ section.settings.quote | image_url: width: master }}">
+    <h2>{{ section.settings.message }}</h2>
+  </div>
+  <div class="testimonial-name-container">
+    <img src="{{ section.settings.rate | image_url: width: master }}">
+    <h2>{{ section.settings.name }}</h2>
+    <p>{{ section.settings.product }}</p>
+  </div>
+</div>
+</section>
+
+{% schema %}
+{
+  "name": "Testimonial Section",
+  "settings": [
+    {
+        "type": "image_picker",
+        "label": "Quote",
+        "id": "quote"
+    },
+  {
+      "type": "text",
+      "label": "Message",
+      "id": "message"
+  },
+  {
+    "type": "image_picker",
+    "label": "Rate",
+    "id": "rate"
+},
+  {
+    "type": "text",
+    "id": "name",
+    "label": "Name"
+}
+,
+  {
+    "type": "text",
+    "id": "product",
+    "label": "Product Message"
+}
+  ],
+  "presets": [
+    {
+      "name": "Testimonial Section"
+    }
+  ]
+}
+{% endschema %}

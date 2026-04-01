@@ -1,0 +1,739 @@
+{% comment %}
+  Shop the Collections Section
+{% endcomment %}
+
+  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+
+<section
+  class="shop-collections"
+  id="section-{{ section.id }}"
+>
+  <div class="page-width">
+    <!-- Heading -->
+    <h2 class="live-heading">{{ section.settings.heading }}</h2>
+
+    <!-- Tabs -->
+        <div class="collection-tabs">
+          
+          <div class="cs_tabs">
+            {% for block in section.blocks %}
+              <button
+                class="tab-button {% if forloop.first %}active{% endif %}"
+                data-index="{{ forloop.index0 }}"
+                data-target="collection-{{ block.id }}"
+              >
+                {{ block.settings.collection_name }}
+              </button>
+            {% endfor %}
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="tabs-progress">
+            <div class="tabs-progress-bar"></div>
+        </div>
+
+
+    <div class='collection-link'>
+       {% if section.settings.link_text != blank and section.settings.link_url != blank %}
+        <a href="{{ section.settings.link_url }}" class="view-link">
+          {{ section.settings.link_text }} 
+          {% comment %} {%  render 'collection-arrow' %} {% endcomment %}
+        </a>
+      {% endif %}
+
+    </div>
+
+    </div>
+
+  
+
+    <!-- Collections Wrapper -->
+    <div class="collections-wrapper">
+      {% for block in section.blocks %}
+        {% assign collection = collections[block.settings.collection] %}
+        <div
+          id="collection-{{ block.id }}"
+          class="collection-slider {% if forloop.first %}active{% endif %}"
+        >
+          <div class="swiper collection-swiper-{{ block.id }} mb-5">
+            <div class="swiper-wrapper">
+              {% for product in collection.products %}
+
+
+                <div class="swiper-slide product-card">
+
+                    <!-- Product Image -->
+                    <div class="dps-image">
+                        <img
+                        src="{{ product.featured_image | img_url: '480x480' }}"
+                        alt="{{ product.title }}"
+                        >
+                    </div>
+
+                    {% assign tags = collection.metafields.custom.collection_tags.value %}
+                      {% if tags != blank %}
+                        <div class="dps-tags">
+                          {% for item in tags %}
+                            <div class="dps-tag">
+                              <img src="{{ item.tag_image | image_url: width: 32 }}" alt="{{ item.tag_title }}">
+                              <span>{{ item.tag_title }}</span>
+                            </div>
+                          {% endfor %}
+                        </div>
+                    {% endif %}
+
+                    <!-- Rating (static like design) -->
+                    <div class="dps-rating">
+                         {%  render 'product-rating' %}
+                         <span>4 Stars (50 Reviews)</span>
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="dps-title">
+                        {{ product.title }}
+                    </h3>
+
+                    <!-- Description (metafield) -->
+                    <p class="dps-desc">
+                        {{ product.metafields.custom.product_card_description }}
+                    </p>
+
+                    <!-- Price -->
+                    <div class="dps-price">
+                        Starting at {{ product.price | money }}/mo
+                    </div>
+
+                    <!-- Add to Cart (KEEP your form but simplified UI text) -->
+                        <product-form class="product-form" data-hide-errors="{{ gift_card_recipient_feature_active }}">
+      <div class="product-form__error-message-wrapper" role="alert" hidden>
+        <svg
+          aria-hidden="true"
+          focusable="false"
+          class="icon icon-error"
+          viewBox="0 0 13 13"
+        >
+          <circle cx="6.5" cy="6.50049" r="5.5" stroke="white" stroke-width="2"/>
+          <circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width="0.7"/>
+          <path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white"/>
+          <path d="M5.87413 3.17832H5.51535L5.52424 3.537L5.6245 7.58083L5.63296 7.92216H5.97439H7.02713H7.36856L7.37702 7.58083L7.47728 3.537L7.48617 3.17832H7.12739H5.87413ZM6.50076 10.0109C7.06121 10.0109 7.5317 9.57872 7.5317 9.00504C7.5317 8.43137 7.06121 7.99918 6.50076 7.99918C5.94031 7.99918 5.46982 8.43137 5.46982 9.00504C5.46982 9.57872 5.94031 10.0109 6.50076 10.0109Z" fill="white" stroke="#EB001B" stroke-width="0.7">
+        </svg>
+        <span class="product-form__error-message"></span>
+      </div>
+
+      {%- form 'product',
+        product,
+        id: product_form_id,
+        class: 'form',
+        novalidate: 'novalidate',
+        data-type: 'add-to-cart-form'
+      -%}
+        <input
+          type="hidden"
+          name="id"
+          value="{{ product.selected_or_first_available_variant.id }}"
+          disabled
+          class="product-variant-id"
+        >
+
+        {%- if gift_card_recipient_feature_active -%}
+          {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
+        {%- endif -%}
+
+        <div class="product-form__buttons">
+          {%- liquid
+            assign check_against_inventory = true
+            if product.selected_or_first_available_variant.inventory_management != 'shopify' or  product.selected_or_first_available_variant.inventory_policy == 'continue'
+              assign check_against_inventory = false
+            endif
+            if product.selected_or_first_available_variant.quantity_rule.min > product.selected_or_first_available_variant.inventory_quantity and check_against_inventory
+              assign quantity_rule_soldout = true
+            endif
+          -%}
+          <button
+            id = "ProductSubmitButton-{{ section_id }}"
+            type="submit"
+            name="add"
+            class="cs-btn collection-add add-to-cart-button product-form__submit button button--full-width {% if show_dynamic_checkout %}button--secondary{% else %}button--primary{% endif %}"
+            {% if product.selected_or_first_available_variant.available == false or quantity_rule_soldout %}
+              disabled
+            {% endif %}
+          >
+            <div class="btn-contnet">
+            {%  render 'cart-icon' %}
+            <span>
+              {%- if product.selected_or_first_available_variant.available == false or quantity_rule_soldout -%}
+                {{ 'products.product.sold_out' | t }}
+              {%- else -%}
+                {{ 'products.product.add_to_cart' | t }}
+              {%- endif -%}
+            </span>
+          </div>
+            <div class="loading-overlay__spinner hidden">
+              <svg
+                aria-hidden="true"
+                focusable="false"
+                class="spinner"
+                viewBox="0 0 66 66"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+              </svg>
+            </div>
+          </button>
+          {%- if show_dynamic_checkout -%}
+            {{ form | payment_button }}
+          {%- endif -%}
+        </div>
+      {%- endform -%}
+    </product-form> 
+
+                    </div>
+              {% endfor %}
+            </div>
+
+            <!-- Swiper Controls -->
+            <div class="cs-pagination"></div>
+
+          </div>
+            {% comment %} <div class="slider-prev">{% render 'slide-prev' %}</div>
+            <div class="slider-next">{% render 'slide-next' %}</div> {% endcomment %}
+            
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <style>
+.shop-collections {
+  transition: all 0.4s ease;
+  padding-top: {{ section.settings.padding_top_desktop }}px;
+  padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  font-family: 'Poppins';
+}
+
+/* Mobile padding */
+@media (max-width: 767px) {
+  .shop-collections {
+    padding-top: {{ section.settings.padding_top_mobile }}px !important;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px !important;
+  }
+}
+
+/* ================= HEADING ================= */
+.collection-section-heading {
+  margin: 0 0 40px;
+  text-align: center;
+}
+
+.collection-section-heading p {
+  font-family: 'Poppins';
+  font-size: 34px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+
+.collection-section-heading strong {
+  font-family: "Ananda Black Personal Use";
+  font-size: 34px;
+  font-weight: 400;
+}
+
+/* ================= TABS ================= */
+.collection-tabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    max-width: max-content;
+    margin: 0 auto 32px;
+    gap: 12px;
+}
+
+.cs_tabs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+}
+.collection-tabs .tab-button {
+  color: #000;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  background:white;
+  border:0px;
+}
+
+/* Progress Track */
+.tabs-progress {
+  width: 100%;
+  height: 4px;
+  background: #F5F7F6;
+  border-radius: 60px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Active Bar */
+
+.tabs-progress-bar {
+  height: 100%;
+  width: 33.33%;
+  background: #00AEEF;
+  border-radius: 60px;
+  transition: width 0.4s ease; /* only width now */
+  display:block !important;
+}
+button.tab-button.active {
+   font-weight:600;
+}
+
+/* ================= GRID / SLIDER ================= */
+.collections-wrapper {
+  position: relative;
+}
+
+.collection-slider {
+  opacity: 0;
+  visibility: hidden;
+  height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.collection-slider.active {
+  opacity: 1;
+  visibility: visible;
+  height: auto;
+}
+
+.mb-5 {
+  padding-bottom: 40px;
+}
+
+/* ================= PRODUCT CARD ================= */
+#section-{{ section.id }} .product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+  flex-shrink: 0;
+  background: #FFF;
+}
+#section-{{ section.id }} .live-heading  {
+  margin:0 0 32px;
+}
+/* Image */
+#section-{{ section.id }} .dps-image {
+  margin-bottom: 16px;
+}
+
+#section-{{ section.id }} .dps-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius:8px;
+}
+
+/* Meta Tags */
+#section-{{ section.id }} .dps-tags {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 17px;
+}
+
+#section-{{ section.id }} .dps-tag {
+  padding: 6px 12px;
+  border-radius: 65px;
+  border: 1px solid #00AEEF;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width:max-content;
+}
+
+#section-{{ section.id }} .dps-tag  span {
+      color: #333;
+      font-family: Poppins;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 22px; /* 157.143% */
+}
+#section-{{ section.id }} .dps-tag img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Rating */
+#section-{{ section.id }} .dps-rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+#section-{{ section.id }} .dps-rating span {
+     color: rgba(51, 51, 51, 0.80);
+      font-family: Poppins;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 120%; /* 16.8px */
+}
+
+/* Title */
+#section-{{ section.id }} .dps-title {
+  color: var(--black, #333);
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: capitalize;
+  margin:0px;
+  min-height:53px;
+}
+
+/* Description */
+#section-{{ section.id }} .dps-desc {
+color: #333;
+font-family: Poppins;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin:0 0 17px;
+}
+
+/* Price */
+#section-{{ section.id }} .dps-price {
+  color: #333;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin:0 0 17px;
+}
+
+/* Button */
+#section-{{ section.id }} .dps-btn {
+  width: 100%;
+  background: #ff6a00;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 999px;
+  font-family: 'Poppins';
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#section-{{ section.id }} .dps-btn:hover {
+  background: #e65c00;
+}
+
+/* ================= SWIPER ================= */
+#section-{{ section.id }} .swiper-scrollbar-drag {
+  background: #00aaff;
+}
+
+#section-{{ section.id }}  product-form.product-form {
+    width: 100%;
+}
+/* Arrows */
+.slider-prev,
+.slider-next {
+  position: absolute;
+  top: 35%;
+  transform: translateY(-35%);
+  z-index: 10;
+  cursor: pointer;
+}
+.collection-add {
+    color: var(--Color-3, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15px !important;
+    text-transform: uppercase;
+    border-radius: 600px;
+    background: #F26522;
+    backdrop-filter: blur(17px);
+    display: flex !important;
+    padding: 16px 24px !important;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    min-width: 100%;
+    box-sizing: border-box;
+
+}
+.btn-contnet {
+    align-items: anchor-center;
+    display: flex;
+    gap: 8px;
+}
+#section-{{ section.id }} .product-form__buttons button.add-to-cart-button span {
+    color: var(--Color-3, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 15px;
+    text-transform: uppercase;
+}
+
+.slider-prev { left: -20px; }
+.slider-next { right: -20px; }
+  #section-{{ section.id }} .cs-pagination {
+     display:none;
+  }
+
+
+/* ================= MOBILE ================= */
+@media (max-width: 786px) {
+
+  .collection-section-heading p {
+    font-size: 28px;
+  }
+
+  .collection-tabs {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .cs_tabs {
+    overflow-x: auto;
+    width: 100%;
+    scrollbar-width: none;
+    gap:52px;
+  }
+
+  .cs_tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .collection-tabs .tab-button {
+    flex: 0 0 auto;
+    font-size:14px;
+    font-weight:400;s
+  }
+
+  .slider-prev,
+  .slider-next {
+    display: none;
+  }
+
+  .mb-5 {
+    padding-bottom: 0px;
+  }
+  #section-{{ section.id }} .live-heading  {
+    margin:0 0 16px;
+  }
+  #section-{{ section.id }} .dps-tags {
+    margin-bottom: 16px;
+  }
+  #section-{{ section.id }} .dps-title {
+    font-size:17px;
+  }
+  #section-{{ section.id }} .product-form__buttons button.add-to-cart-button span {
+    font-weight: 400;
+  }
+  #section-{{ section.id }} .cs-pagination {
+     display:flex;
+  }
+
+ #section-{{ section.id }}  .swiper-pagination-bullet-active {
+    background: black;
+  }
+  #section-{{ section.id }} .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+      position: static;
+      bottom: var(--swiper-pagination-bottom, -10px);
+      left: 0;
+      top: var(--swiper-pagination-top, auto);
+      width: 100%;
+      left: 50%;
+      display:flex;
+      justify-content:center;
+      padding:24px 0 0;
+  }
+  #section-{{ section.id }} .page-width {
+     padding-right:0px;
+  }
+   #section-{{ section.id }}  .swiper-pagination-bullet {
+    background: white;
+    border-radius: var(--swiper-pagination-bullet-border-radius, 50%);
+    display: inline-block;
+    height: var(--swiper-pagination-bullet-height, var(--swiper-pagination-bullet-size, 8px));
+    opacity: var(--swiper-pagination-bullet-inactive-opacity, .2);
+    width: var(--swiper-pagination-bullet-width, var(--swiper-pagination-bullet-size, 8px));
+    border: 1.4px solid black;
+    opacity: 1;
+}
+#section-{{ section.id }} span.swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: black !important;
+}
+  
+
+
+}
+
+  </style>
+
+
+
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Select all sections with the .shop-collections class
+  document.querySelectorAll(".shop-collections").forEach((section) => {
+    const tabButtons = section.querySelectorAll(".collection-tabs .tab-button");
+    const sliders = section.querySelectorAll(".collection-slider");
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        // Remove 'active' only within this section
+        tabButtons.forEach((b) => b.classList.remove("active"));
+        sliders.forEach((s) => s.classList.remove("active"));
+
+        btn.classList.add("active");
+        const target = btn.dataset.target;
+        const targetSlider = section.querySelector(`#${target}`);
+        if (targetSlider) targetSlider.classList.add("active");
+      });
+    });
+  });
+
+  // Initialize Swipers for each block
+  {% for block in section.blocks %}
+    new Swiper(".collection-swiper-{{ block.id }}", {
+      slidesPerView: 4,
+      spaceBetween: 16,
+      speed: 1000,
+      pagination: {
+        el: ".cs-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".slider-next",
+        prevEl: ".slider-prev",
+      },
+      breakpoints: {
+        320: { slidesPerView: 1.2, spaceBetween: 16 },
+        768: { slidesPerView: 2.2, spaceBetween: 16 },
+        1024: { slidesPerView: 4, spaceBetween: 30 },
+      },
+    });
+  {% endfor %}
+});
+
+{% comment %} document.addEventListener("DOMContentLoaded", function () {
+  const tabs = document.querySelectorAll(".tab-button");
+  const progressBar = document.querySelector(".tabs-progress-bar");
+
+  const totalTabs = tabs.length;
+  const width = 100 / totalTabs;
+
+  // set initial width
+  progressBar.style.width = width + "%";
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", function () {
+      
+      // remove active
+      tabs.forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+
+      // move progress bar
+      progressBar.style.transform = `translateX(${index * 100}%)`;
+    });
+  });
+}); {% endcomment %}
+
+document.addEventListener("DOMContentLoaded", function () {
+  const tabs = document.querySelectorAll(".tab-button");
+  const progressBar = document.querySelector(".tabs-progress-bar");
+
+  const totalTabs = tabs.length;
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", function () {
+
+      // Active state
+      tabs.forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+
+      // Calculate width (progress style)
+      const progressWidth = ((index + 1) / totalTabs) * 100;
+
+      progressBar.style.width = progressWidth + "%";
+    });
+  });
+
+  // ✅ Set initial width (first tab active)
+  if (tabs.length > 0) {
+    progressBar.style.width = (100 / totalTabs) + "%";
+  }
+});
+</script>
+
+{% schema %}
+{
+  "name": "Shop the Collections",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Section Heading",},
+    { "type": "range", "id": "padding_top_desktop", "min": 0, "max": 200, "step": 4, "unit": "px", "label": "Padding Top (Desktop)", "default": 80 },
+    { "type": "range", "id": "padding_bottom_desktop", "min": 0, "max": 200, "step": 4, "unit": "px", "label": "Padding Bottom (Desktop)", "default": 80 },
+    { "type": "range", "id": "padding_top_mobile", "min": 0, "max": 200, "step": 4, "unit": "px", "label": "Padding Top (Mobile)", "default": 40 },
+    { "type": "range", "id": "padding_bottom_mobile", "min": 0, "max": 200, "step": 4, "unit": "px", "label": "Padding Bottom (Mobile)", "default": 40 },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link Text",
+      "default": "View Collection"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link URL"
+    },
+    {
+       "type":"checkbox",
+       "id":"styling",
+       "default":false,
+       "label": "custom styling"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection_tab",
+      "name": "Collection Tab",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Select Collection" },
+        { "type": "text", "id": "collection_name", "label": "Tab Label", "default": "Collection Name" }
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "presets": [
+    { "name": "Shop the Collections", "category": "Custom" }
+  ]
+}
+{% endschema %}
